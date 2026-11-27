@@ -111,3 +111,7 @@ footer{background:#05070b;color:#9ba5b0;border-top:1px solid #242a34}
  .hero-product{left:0;bottom:0}
  .cat-image,.cat-image img{height:145px;min-height:145px}
 }
+
+/* Final hero compositing fix: allow the white photo field to blend with page backdrop */
+.hero-art{isolation:auto;background:transparent}
+.cart-img{mix-blend-mode:multiply;background:transparent;filter:contrast(1.04) brightness(1.04) drop-shadow(0 26px 32px #000b)}
