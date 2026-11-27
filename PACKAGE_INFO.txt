@@ -1,0 +1,4 @@
+3A Hijyen Web Demo
+140 katalog ürünü / ürün grubu
+3 kaynak PDF / ürün görselleri
+Başlatma: start-local.bat (Windows) veya ./start-local.sh (Mac/Linux)
