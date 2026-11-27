@@ -145,3 +145,26 @@ footer{background:#05070b;color:#9ba5b0;border-top:1px solid #242a34}
  .hero-product{gap:9px}
  .hero-product img{width:44px;height:52px;object-fit:contain}
 }
+
+/* Expanded catalogue detail presentation */
+.product-card .product-img img{object-fit:contain;background:#f5f7f8;padding:14px}
+.product-card .product-meta{min-height:54px;line-height:1.55}
+.detail-layout{display:grid;grid-template-columns:minmax(240px,.85fr) minmax(300px,1.15fr);gap:30px;align-items:start}
+.detail-image{background:#f3f5f6;border-radius:16px;min-height:300px;display:flex;align-items:center;justify-content:center;padding:22px;position:sticky;top:18px}
+.detail-image img{width:100%;max-height:480px;object-fit:contain}
+.detail-copy{min-width:0}
+.detail-copy h2{font-family:Manrope,sans-serif;font-size:clamp(25px,3vw,38px);line-height:1.12;margin:10px 0 14px;color:#17232d}
+.detail-copy>p{color:#53616d;line-height:1.75}
+.detail-code{display:flex;align-items:center;gap:12px;background:#f4f6f7;border:1px solid #e5e9ed;border-radius:10px;padding:10px 13px;margin:14px 0}
+.detail-code span{font-size:10px;letter-spacing:1px;color:#7b8791;font-weight:800}
+.detail-code b{font-size:14px;color:#17232d}
+.detail-features,.detail-specs{margin:20px 0}
+.detail-features h3,.detail-specs h3{font-size:13px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 10px;color:#26343f}
+.detail-features ul{padding-left:19px;margin:0;color:#53616d;line-height:1.8}
+.detail-specs table{width:100%;border-collapse:collapse;font-size:13px}
+.detail-specs th,.detail-specs td{padding:9px 10px;border-bottom:1px solid #e7ebee;text-align:left;vertical-align:top}
+.detail-specs th{width:42%;color:#687681;font-weight:600}
+.detail-specs td{color:#1e2b35;font-weight:600}
+.source-note{font-size:11px;line-height:1.7;color:#77838d;background:#f7f8f9;border-left:3px solid #d5dce1;padding:10px 12px;margin:18px 0}
+.detail-copy .text-link{display:inline-block;margin:0 0 16px}
+@media(max-width:720px){.detail-layout{grid-template-columns:1fr;gap:18px}.detail-image{position:static;min-height:220px;max-height:300px}.detail-image img{max-height:250px}.detail-copy h2{font-size:26px}.detail-specs th,.detail-specs td{font-size:12px;padding:8px 7px}}
