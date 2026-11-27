@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 257">
+<defs>
+ <filter id="cutout" color-interpolation-filters="sRGB">
+  <feColorMatrix in="SourceGraphic" type="matrix" values="
+   0.2126 0.7152 0.0722 0 0
+   0.2126 0.7152 0.0722 0 0
+   0.2126 0.7152 0.0722 0 0
+   0.2126 0.7152 0.0722 0 0"/>
+  <feComponentTransfer>
+   <feFuncA type="table" tableValues="1 1 1 1 1 1 1 0.8 0.15 0"/>
+  </feComponentTransfer>
+ </filter>
+</defs>
+<image href="hero-cart.jpg" width="282" height="257" preserveAspectRatio="none" filter="url(#cutout)"/>
+</svg>
