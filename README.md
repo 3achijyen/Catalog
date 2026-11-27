@@ -11,7 +11,7 @@ Alternatif: `python -m http.server 8000` komutunu çalıştırıp `http://localh
 
 ## Demo özellikleri
 - 3A turuncu ve antrasit tasarım dili; masaüstü ve mobil uyum
-- 140 ürün / ürün grubu kaydı; ürün arama, marka ve kategori filtreleri
+- 164 ürün / ürün grubu kaydı; ürün arama, marka ve kategori filtreleri
 - Ürün detay penceresi; katalog sayfa referansı, ürün açıklaması, kod ve ambalaj bilgileri
 - Teklif listesine ürün ekleme ve çıkarma
 - Teklif talebini TXT dosyası olarak indirme
