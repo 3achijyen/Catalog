@@ -1,7 +1,7 @@
 let products=[],selected=[],currentChip='all',visible=24;
 const grid=document.getElementById('productGrid'),$=id=>document.getElementById(id);
 const groups={'Kimyasal Ürünler':['Mutfak Hijyeni','Kişisel Hijyen','Genel Alan Hijyeni','Tekstil Hijyeni','Genel Temizlik'],'Kağıt ve WC Sarf':['Kağıt Havlular','Tuvalet Kağıtları','Peçeteler','WC Sarf','Endüstriyel Havlular','Temizlik Bezleri'],'Dispenser Sistemleri':['Dispenserler'],'Temizlik Ekipmanları':['Temizlik Ekipmanları','Kat Arabaları','Atık Kovaları','Çöp Kovaları','Buklet Ürünleri']};
-const imageOverrides={'Tork Matic® Hareketli Havlu Dispenseri':'https://tork-images.essity.com/images-c5/895/123895/optimized-AzureJPG2K/551000-01-ec.jpg?h=3840&imPolicy=dynamic&w=3840','Tork Reflex Dispenseri':'https://tork-images.essity.com/images-c5/969/180969/optimized-AzureJPG2K/180969.jpg?h=1920&imPolicy=dynamic&w=1920'};
+const imageOverrides={'Tork Matic® Hareketli Havlu Dispenseri':'https://tork-images.essity.com/images-c5/895/123895/optimized-AzureJPG2K/551000-01-ec.jpg?h=3840&imPolicy=dynamic&w=3840','Tork Reflex Dispenseri':'https://tork-images.essity.com/images-c5/969/180969/optimized-AzureJPG2K/180969.jpg?h=1920&imPolicy=dynamic&w=1920','Tork Peakserve™ Mini Havlu Dispenseri':'https://tork-images.essity.com/images-c5/384/266384/preview/55255000-01.jpg?h=1920&imPolicy=dynamic&w=1920'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>(s||'').toLocaleLowerCase('tr-TR');
 function img(p){return p.imageUrl||imageOverrides[p.name]||(p.img?'assets/site/'+encodeURIComponent(p.img):'assets/site/tork-paper-rolls.jpg')}
