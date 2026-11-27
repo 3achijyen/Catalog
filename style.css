@@ -216,3 +216,19 @@ footer{background:#05070b;color:#9ba5b0;border-top:1px solid #242a34}
  .proof b{font-size:26px;line-height:1}
  .proof span{font-size:12px;line-height:1.35}
 }
+
+
+/* Modal detail contrast fix: dark theme needs light typography in every detail section */
+.modal .detail-copy h2{color:#f3f5f7!important}
+.modal .detail-copy label{color:#ff922e}
+.modal .detail-copy>p{color:#c0c9d3!important}
+.modal .detail-features h3,.modal .detail-specs h3{color:#e9edf2!important}
+.modal .detail-features ul{color:#c4cdd6!important}
+.modal .detail-specs th{color:#b3bec9!important;border-color:#39424f}
+.modal .detail-specs td{color:#f0f3f6!important;border-color:#39424f}
+.modal .detail-code{background:#202833;border-color:#3b4654}
+.modal .detail-code span{color:#b4bec9}
+.modal .detail-code b{color:#f3f5f7}
+.modal .detail-meta{background:#202833;color:#e0e6ec}
+.modal .source-note{background:#1c2530;color:#b6c0cb;border-left-color:#f47a0b}
+.modal .detail-copy .text-link{color:#ff9b42}
