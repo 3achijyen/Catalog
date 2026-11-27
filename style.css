@@ -196,3 +196,23 @@ footer{background:#05070b;color:#9ba5b0;border-top:1px solid #242a34}
  .hero-art{height:185px!important;min-height:185px!important}
  .hero-product{gap:9px}
 }
+
+
+/* Hero cleanup: no floating badge/product card without a hero photo */
+.hero{min-height:540px}
+.hero-grid{display:block;min-height:540px;padding:0}
+.hero-copy{max-width:780px;padding:95px 0 0}
+.hero-points{margin-top:32px;gap:18px 28px;font-size:12px}
+.hero-art{display:none!important}
+@media(max-width:760px){
+ .hero{min-height:0}
+ .hero-grid{min-height:0;padding:0 0 28px}
+ .hero-copy{max-width:none;padding:42px 0 0}
+ .hero-copy p{font-size:15px;line-height:1.7}
+ .hero-actions{flex-wrap:wrap;gap:10px}
+ .hero-points{display:flex!important;position:static;margin:26px 0 0;gap:13px 18px;font-size:11px}
+ .proof{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;padding:28px 0}
+ .proof div{padding:0!important;border:0;align-items:flex-start}
+ .proof b{font-size:26px;line-height:1}
+ .proof span{font-size:12px;line-height:1.35}
+}
