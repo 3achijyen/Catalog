@@ -3,36 +3,36 @@
 Son güncelleme: 28 Kasım 2026
 
 ## Katalog envanteri
-- Ürün sayısı: 164
-- Nilco: 98
-- Tork: 50
-- 3A / diğer markalar: 16
-- Ürün görseli URL alanı dolu: 163
-- Doğrudan HTTP(S) görsel URL'si olan: 46
-- Temsili konsept SVG kullanan: 107
-- Yerel assets yoluna işaret eden: 117 (bu yolların bir bölümü mevcut depoda yok)
-- Görsel URL'si olmayan: 1
+- Web kataloğu: 164 kayıt
+- Nilco: 98 kayıt; bunlardan RINSE ULTRA, üç PDF'nin dışında üretici web sayfasından geliyor
+- Tork: 50 kayıt
+- 3A / Kiehl / karma ürün grupları: 16 kayıt
 
-## Bu oturumda yapılan
-- Katalog JSON'ları ve 164 ürünün görsel alanları incelendi.
-- Nilco ve Tork üretici kaynaklarında ürün görselleri için web araştırması yapıldı.
-- `app.js` içindeki boş `img()` ve `productImage()` fonksiyonları düzeltildi.
-- Doğrudan doğrulanabilir HTTP(S) görsel URL'leri ve mevcut Tork görsel override'ları artık ürün kartında, detay penceresinde ve teklif listesinde gösteriliyor.
-- Görsel URL'si bulunmayan veya konsept SVG kullanan ürünlerde sahte ürün fotoğrafı yerine açık eksik-görsel mesajı gösteriliyor.
+## PDF görsel eşleştirme — ilk çalışma
+- Nilco: 97 ürün fotoğrafı ayrıştırıldı ve ürün başlıklarıyla eşleştirildi
+- Tork: 50 ürün/ürün ailesi görseli ayrıştırıldı; bazı renk/ambalaj varyantlarında son doğrulama gerekiyor
+- 3A WC Sarf: 16 kayıt için ürün veya ürün grubu görseli hazırlandı
+- Toplam: 163 adet 16:9 JPEG aday görsel
+- RINSE ULTRA: kaynak PDF'lerde bulunmadığı için PDF fotoğrafı eşleştirilmedi
 
-## Aşamalar
+## Görsel kuralları
+- 1600x900 piksel, 16:9
+- Kaynak PDF'deki ambalaj/ürün üzerindeki yazı ve marka pikselleri korunur
+- Katalog açıklama metinleri ve başlıkları ürün fotoğrafına eklenmez
+- Ürün grubu kayıtları için sayfadaki ilgili görsellerden grup kolajı hazırlanır
+- Ürün varyantı kesin değilse eşleştirme CSV'sinde uyarı bulunur
 
-| Aşama | Durum |
-|---|---|
-| 164 ürünün marka/kategori/görsel alanı denetimi | Tamamlandı |
-| Görsel gösterim fonksiyonunun onarılması | Tamamlandı |
-| Mevcut doğrudan ürün fotoğrafı URL'lerinin arayüzde gösterilmesi | Kodlandı |
-| 107 konsept görsel için gerçek ürün fotoğrafı bulma | Devam edecek |
-| 164 ürünün tamamında tekil fotoğraf doğrulaması | Bekliyor |
-| Fotoğrafları `assets/` klasörüne indirip yerelleştirme | Bekliyor |
-| Tüm görselleri arayüzde son kontrol | Bekliyor |
+## Çıktı
+- ZIP: `3A_Hijyen_Eslestirilmis_Urun_Gorselleri.zip`
+- CSV: `urun_gorsel_eslestirme.csv`
+- Görseller şu anda ZIP paketinde; henüz GitHub deposundaki `assets/` klasörüne yüklenmedi.
+- Web kataloğunun `imageUrl` alanları bu dosyalar yüklenmeden yeni asset yollarına çevrilmedi; böylece bozuk görsel bağlantısı oluşturulmadı.
 
-## Kaynak ve kalite notu
-Ürün adıyla eşleşmesi doğrulanmayan benzer ürün fotoğrafı kullanılmayacaktır. Üretici/marka kaynağı önceliklidir. Ürün fotoğrafı bulunamayan ürünler açıkça eksik olarak işaretlenecektir. Şu anki depoda `Assets` adlı boş bir dosya bulunuyor; henüz 164 görselin yer aldığı bir assets klasörü mevcut değil.
+## Sonraki adımlar
+1. Tork görsellerindeki renk ve ambalaj varyantlarını kontrol et.
+2. RINSE ULTRA için üretici sayfasından ayrı bir ürün görseli edin.
+3. ZIP içindeki görselleri `assets/` klasörüne yükle.
+4. `data/products.json` ve `data/catalog-expansion.json` içindeki görsel yollarını yeni dosya adlarıyla eşleştir.
+5. Canlı sayfada kart, detay ve teklif listesi görsellerini kontrol et.
 
-Bu takip dosyası yalnızca gerçekten yapılan işlemleri kaydeder; arka planda otomatik ilerleme sağlamaz.
+Bu dosya yalnızca yapılan işleri kaydeder; arka planda otomatik ilerleme sağlamaz.
