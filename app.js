@@ -3,7 +3,7 @@
 const CONFIG = {
   email: 'info@3ahijyen.com',
   whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
-  dataVersion: '36'
+  dataVersion: '37'
 };
 
 const GROUPS = {
@@ -15,11 +15,12 @@ const GROUPS = {
 };
 
 const SLIDES = [
-  { name: 'Tork Peakserve™ Havlu Dispenseri', art: 'TORK_07_TORK_PEAKSERVETM_HAVLU_DISPENSERI', kicker: 'Kağıt ve WC sarf', title: 'Yoğun saatlerde bile <em>kesintisiz havlu.</em>' },
-  { name: 'Kiehl SanEco Konzentrat', art: 'KIEHL_16_SANECO_KONZENTRAT', kicker: 'Banyo hijyeni', title: 'Fayanstan armatüre <em>parlak banyo.</em>' },
-  { name: 'Nilco Kartuşlu Sensörlü Dispenser', art: 'NILCO_18_KARTUSLU_SENSORLU_DISPENSER', kicker: 'Dispenser ve dozaj', title: 'Dokunmadan, <em>doğru dozda.</em>' },
-  { name: 'Kiehl Econa-Konzentrat', art: 'KIEHL_17_ECONA_KONZENTRAT', kicker: 'Genel temizlik', title: 'Az ürünle <em>çok yüzey.</em>' },
-  { name: 'Otel Misafir Bakım Seti', art: 'misafir-bakim-seti', kicker: 'Otel ve buklet', title: 'Misafirleriniz için <em>eksiksiz oda.</em>' }
+  { name: 'Tork Peakserve™ Havlu Dispenseri', art: 'TORK_07_TORK_PEAKSERVETM_HAVLU_DISPENSERI', kicker: 'Havlu dispenseri', title: 'Yoğun saatlerde bile <em>kesintisiz havlu.</em>' },
+  { name: 'Tork SmartOne Dispenseri', art: 'TORK_12_TORK_SMARTONE_DISPENSERI', kicker: 'Tuvalet kağıdı dispenseri', title: 'Her çekişte <em>tek yaprak.</em>' },
+  { name: 'Tork Matic® Hareketli Havlu Dispenseri', art: 'TORK_06_TORK_MATIC_HAREKETLI_HAVLU_DISPENSERI', kicker: 'Rulo havlu dispenseri', title: 'Dokunduğunuz kadar <em>havlu.</em>' },
+  { name: 'Tork Sabun Dispenseri S4', art: 'TORK_13_TORK_SABUN_VE_DEZENFEKTAN_DISPENSERI_S4', kicker: 'Sabun dispenseri', title: 'Hijyenik, kapalı <em>sabun sistemi.</em>' },
+  { name: 'Tork Xpressnap Fit® Masaüstü Peçete Dispenseri N14', art: 'TORK_16_TORK_XPRESSNAP_FIT_MASAUSTU_PECETE_DISPENSERI_N14', kicker: 'Peçete dispenseri', title: 'Masada tek tek, <em>daha az israf.</em>' },
+  { name: 'Tork Xpress® Z Katlı Havlu Dispenseri', art: 'TORK_08_TORK_XPRESS_Z_KATLI_HAVLU_DISPENSERI', kicker: 'Z katlı havlu dispenseri', title: 'Şık tasarım, <em>kolay dolum.</em>' }
 ];
 
 const TOP10 = ['Tork Peakserve™ Havlu Dispenseri', 'FIX POWER', 'Tork Xpress® Z Katlı Havlu', 'HANDY FOAM', 'GREEN MIX 10', 'ULTRA MATİK', 'Tork SmartOne İçten Çekmeli Tuvalet Kağıdı', 'PROCART 65', 'Otel Misafir Bakım Seti', 'Nilco Kartuşlu Sensörlü Dispenser'];
