@@ -3,7 +3,7 @@
 const CONFIG = {
   email: 'info@3ahijyen.com',
   whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
-  dataVersion: '37'
+  dataVersion: '38'
 };
 
 const GROUPS = {
@@ -19,7 +19,7 @@ const SLIDES = [
   { name: 'Tork SmartOne Dispenseri', art: 'TORK_12_TORK_SMARTONE_DISPENSERI', kicker: 'Tuvalet kağıdı dispenseri', title: 'Her çekişte <em>tek yaprak.</em>' },
   { name: 'Tork Matic® Hareketli Havlu Dispenseri', art: 'TORK_06_TORK_MATIC_HAREKETLI_HAVLU_DISPENSERI', kicker: 'Rulo havlu dispenseri', title: 'Dokunduğunuz kadar <em>havlu.</em>' },
   { name: 'Tork Sabun Dispenseri S4', art: 'TORK_13_TORK_SABUN_VE_DEZENFEKTAN_DISPENSERI_S4', kicker: 'Sabun dispenseri', title: 'Hijyenik, kapalı <em>sabun sistemi.</em>' },
-  { name: 'Tork Xpressnap Fit® Masaüstü Peçete Dispenseri N14', art: 'TORK_16_TORK_XPRESSNAP_FIT_MASAUSTU_PECETE_DISPENSERI_N14', kicker: 'Peçete dispenseri', title: 'Masada tek tek, <em>daha az israf.</em>' },
+  { name: 'Tork Klozet Kapak Örtüsü Dispenseri', art: 'TORK_23_TORK_KLOZET_KAPAK_ORTUSU_DISPENSERI', kicker: 'Klozet kapak örtüsü dispenseri', title: 'Her kullanımda <em>temiz oturum.</em>' },
   { name: 'Tork Xpress® Z Katlı Havlu Dispenseri', art: 'TORK_08_TORK_XPRESS_Z_KATLI_HAVLU_DISPENSERI', kicker: 'Z katlı havlu dispenseri', title: 'Şık tasarım, <em>kolay dolum.</em>' }
 ];
 
