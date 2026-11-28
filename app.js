@@ -56,7 +56,7 @@ const store = {
 let products = [], byName = new Map(), basket = [], visible = 24, filter = { q: '', brand: 'all', cat: 'all', chip: 'all' };
 
 function groupOf(cat) { return Object.keys(GROUPS).find(g => GROUPS[g].includes(cat)) || 'Diğer'; }
-function imgSrc(p) { const s = String(p.imageUrl || ''); return /^assets\//i.test(s) ? s : ''; }
+function imgSrc(p) { const s = String(p.imageUrl || ''); return /^assets\//i.test(s) ? s + '?v=' + CONFIG.dataVersion : ''; }
 function shortMeta(p) {
   const m = String(p.meta || '').split('·').map(x => x.trim()).filter(Boolean);
   return m.slice(0, 2).join(' · ');
