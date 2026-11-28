@@ -31,7 +31,7 @@
         "Değer": "T8"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/474/208474/preview/680000-06.jpg?h=1920&imPolicy=dynamic&w=1920",
+    "imageUrl": "assets/TORK_12_TORK_SMARTONE_DISPENSERI.jpg",
     "sourceUrl": "https://www.torkglobal.com/gb/en/product/toilet-paper/dispensers/smartone/680000",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
@@ -75,7 +75,7 @@
         "Değer": "T9"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/630/81630/preview/681000-00-angled.jpg?h=1920&imPolicy=dynamic&w=1920",
+    "imageUrl": "assets/TORK_12_TORK_SMARTONE_MINI_DISPENSERI.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/tuvalet-kagitlari/dispenserler/smartone-rulo-dispenserleri/681000",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
@@ -119,7 +119,7 @@
         "Değer": "T9"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/638/81638/optimized-AzureJPG2K/682000-00-angled.jpg?h=1920&imPolicy=dynamic&w=1920",
+    "imageUrl": "assets/TORK_12_TORK_SMARTONE_TWIN_MINI_DISPENSERI.jpg",
     "sourceUrl": "https://www.torkglobal.com/gb/en/product/toilet-paper/dispensers/smartone-roll-dispensers/682000",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
@@ -174,7 +174,7 @@
         "Değer": "6 rulo"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/44/274044/preview/472242-e-com-1b-7322540656152-eu.jpg?h=640&imPolicy=dynamic&w=640",
+    "imageUrl": "assets/TORK_12_TORK_SMARTONE_ICTEN_CEKMELI_TUVALET_KAGIDI.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/tuvalet-kagitlari/urunler/smartone-rulolar/472242",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -228,7 +228,7 @@
         "Değer": "12 rulo"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/42/274042/preview/472193-e-com-1b-7322540656299-eu.jpg?h=640&imPolicy=dynamic&w=640",
+    "imageUrl": "assets/TORK_12_TORK_SMARTONE_MINI_ICTEN_CEKMELI_TUVALET_KAGIDI.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/tuvalet-kagitlari/urunler/smartone-rulolar/472193",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -276,7 +276,7 @@
         "Değer": "S5"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/46/518046/optimized-AzureJPG2K/565200-01.jpg?h=1920&imPolicy=dynamic&w=1920",
+    "imageUrl": "assets/TORK_13_TORK_SABUN_DISPENSERI_MINI_S5.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/dispenserler/sabun-ve-dezenfektan-dispenserleri/565200",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
@@ -327,7 +327,7 @@
         "Değer": "S4"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/411/450411/optimized-AzureJPG2K/424661-e-com-1b-7322542094594-eu.jpg?h=3840&imPolicy=dynamic&w=3840",
+    "imageUrl": "assets/TORK_14_TORK_LUKS_SAC_VE_VUCUT_SAMPUANI_3_U_1_ARADA.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/dus-kremi-urunleri/424661",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -377,7 +377,7 @@
         "Değer": "S4"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/75/405075/preview/424401-e-com-1b-7322541284170-eu.jpg?h=640&imPolicy=dynamic&w=640",
+    "imageUrl": "assets/TORK_14_TORK_YAG_VE_KIR_SOKUCU_SABUN.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/sabun-urunleri/424401",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -423,7 +423,7 @@
         "Değer": "S5"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/624/520624/preview/525502-e-com-1b-7322542322567-eu.jpg?h=128&imPolicy=dynamic&w=128",
+    "imageUrl": "assets/TORK_14_TORK_MILD_KOPUK_SABUN_MINI.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/sabun-urunleri/525502",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -473,7 +473,7 @@
         "Değer": "S5"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/618/520618/preview/425662-e-com-1b-7322541450575-eu.jpg?h=128&imPolicy=dynamic&w=128",
+    "imageUrl": "assets/TORK_14_TORK_LUKS_SAC_VE_VUCUT_SAMPUANI_MINI.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/dus-kremi-urunleri/425662",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -527,7 +527,7 @@
         "Değer": "S1"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/261/379261/preview/420601-e-com-1d-7322540394320-eu.jpg?h=640&imPolicy=dynamic&w=640",
+    "imageUrl": "assets/TORK_14_TORK_SAC_VE_VUCUT_SAMPUANI_3_U_1_ARADA_S1.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/dus-kremi-urunleri/420601",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -581,7 +581,7 @@
         "Değer": "S1"
       }
     ],
-    "imageUrl": "https://tork-images.essity.com/images-c5/259/379259/preview/420401-e-com-1d-7322540394061-eu.jpg?h=128&imPolicy=dynamic&w=128",
+    "imageUrl": "assets/TORK_14_TORK_YAG_VE_KIR_SOKUCU_SIVI_SABUN_S1.jpg",
     "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/sabun-urunleri/420401",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
@@ -631,7 +631,7 @@
         "Değer": "S2"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#tork-sac-ve-vucut-sampuani-mini-s2",
+    "imageUrl": "assets/TORK_14_TORK_SAC_VE_VUCUT_SAMPUANI_MINI_S2.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -684,7 +684,7 @@
         "Değer": "4.320"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#tork-xpressnap-fit-beyaz-pecete",
+    "imageUrl": "assets/TORK_16_TORK_XPRESSNAP_FIT_BEYAZ_PECETE.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -737,7 +737,7 @@
         "Değer": "W1"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#tork-endustriyel-agir-kirler-silme-kagidi",
+    "imageUrl": "assets/TORK_19_TORK_ENDUSTRIYEL_AGIR_KIRLER_SILME_KAGIDI.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -786,7 +786,7 @@
         "Değer": "W1"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#tork-nonwoven-dusuk-havli-temizlik-bezi",
+    "imageUrl": "assets/TORK_21_TORK_NONWOVEN_DUSUK_HAVLI_TEMIZLIK_BEZI.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -823,7 +823,7 @@
         "Değer": "PDF’de belirtilmemiş"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#mop-ve-mikrofiber-temizlik-bezleri",
+    "imageUrl": "assets/3A_21_MOP_VE_MIKROFIBER_TEMIZLIK_BEZLERI.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
@@ -859,7 +859,7 @@
         "Değer": "PDF’de belirtilmemiş"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#temizlik-saplari-mop-tutucular-ve-fircalar",
+    "imageUrl": "assets/3A_21_TEMIZLIK_SAPLARI_MOP_TUTUCULAR_VE_FIRCALAR.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
@@ -896,7 +896,7 @@
         "Değer": "PDF’de belirtilmemiş"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#renk-kodlu-atik-ve-cop-torbalari",
+    "imageUrl": "assets/3A_22_RENK_KODLU_ATIK_VE_COP_TORBALARI.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
@@ -936,7 +936,7 @@
         "Değer": "20 kg"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#atik-ayristirma-istasyonlari-ve-pedalli-kovalar",
+    "imageUrl": "assets/3A_26_ATIK_AYRISTIRMA_ISTASYONLARI_VE_PEDALLI_KOVALAR.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
@@ -972,7 +972,7 @@
         "Değer": "2×125 L"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#camasir-ve-tekstil-toplama-arabalari",
+    "imageUrl": "assets/3A_25_CAMASIR_VE_TEKSTIL_TOPLAMA_ARABALARI.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
@@ -1011,7 +1011,7 @@
         "Değer": "PDF’de belirtilmemiş"
       }
     ],
-    "imageUrl": "assets/products-concept/sprite.svg#otel-buklet-ve-misafir-sarf-urunleri",
+    "imageUrl": "assets/3A_29_OTEL_BUKLET_VE_MISAFIR_SARF_URUNLERI.jpg",
     "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
