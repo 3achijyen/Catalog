@@ -3,7 +3,7 @@
 const CONFIG = {
   email: 'info@3ahijyen.com',
   whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
-  dataVersion: '33'
+  dataVersion: '35'
 };
 
 const GROUPS = {
