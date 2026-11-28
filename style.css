@@ -306,3 +306,8 @@ body.modal-open{overflow:hidden}
 .detail-specs td{color:#f0f3f6;border-color:#39424f}
 @media(max-width:760px){.product-grid{gap:10px}.product-card .product-img{height:150px;margin:8px 8px 0}.product-content{padding:11px}.product-content h3{font-size:12px}.product-card .visual-note{font-size:6px;top:7px;right:6px}.product-card .brand-tag{top:7px;left:7px;font-size:7px}}
 @media(max-width:420px){.product-card .product-img{height:125px}.product-content{padding:9px}.product-actions button{min-height:35px}}
+
+/* e-katalog: tum urun gorselleri 1500x1500 beyaz zemin */
+.product-card .product-img{background:#fff}
+.product-card .product-img img{padding:6px}
+.detail-image{background:#fff}
