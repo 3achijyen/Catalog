@@ -3,7 +3,7 @@
 const CONFIG = {
   email: 'info@3ahijyen.com',
   whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
-  dataVersion: '38'
+  dataVersion: '39'
 };
 
 const GROUPS = {
@@ -216,9 +216,17 @@ function matches(p) {
   const hay = norm([p.name, p.brand, p.cat, p._group, p.desc, p.meta, p.code, (p.productCodes || []).join(' '), (p.features || []).join(' ')].join(' '));
   return q.split(/\s+/).every(w => hay.includes(w));
 }
+/* "Tümü" görünümünde grupları sırayla karıştırarak çeşitliliği öne çıkar */
+function mixGroups(list) {
+  const buckets = Object.keys(GROUPS).concat('Diğer').map(g => list.filter(p => p._group === g)).filter(b => b.length);
+  const out = [];
+  for (let k = 0; out.length < list.length; k++) buckets.forEach(b => { if (b[k]) out.push(b[k]); });
+  return out;
+}
 function renderGrid() {
   if (!products.length) return;
-  const list = products.filter(matches);
+  let list = products.filter(matches);
+  if (filter.cat === 'all' && filter.brand === 'all' && filter.chip === 'all' && !filter.q.trim()) list = mixGroups(list);
   $('resultCount').textContent = list.length + ' ürün' + (list.length !== products.length ? ' · toplam ' + products.length : '');
   $('productGrid').innerHTML = list.slice(0, visible).map(p => card(p)).join('') || '<div class="empty">Aramanızla eşleşen ürün bulunamadı. Farklı bir kelime ya da ürün kodu deneyin.</div>';
   $('loadMore').hidden = list.length <= visible;
