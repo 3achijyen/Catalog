@@ -1,2 +1,2 @@
-/* Teklif sunucusunun (Cloudflare Worker) adresi. Kurulumdan sonra doldurulur, ör. 'https://3a-teklif.hesap.workers.dev' */
-window.API_URL = '';
+/* Teklif sunucusunun (Cloudflare Worker) adresi */
+window.API_URL = 'https://3a-teklif.hunempirez.workers.dev';
