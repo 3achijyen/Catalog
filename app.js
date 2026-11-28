@@ -1,26 +1,367 @@
-let products=[],selected=[],currentChip='all',visible=24;
-const grid=document.getElementById('productGrid'),$=id=>document.getElementById(id);
-const groups={'Kimyasal Ürünler':['Mutfak Hijyeni','Kişisel Hijyen','Genel Alan Hijyeni','Tekstil Hijyeni','Genel Temizlik'],'Kağıt ve WC Sarf':['Kağıt Havlular','Tuvalet Kağıtları','Peçeteler','WC Sarf','Endüstriyel Havlular','Temizlik Bezleri'],'Dispenser Sistemleri':['Dispenserler','Dozaj Sistemleri'],'Temizlik Ekipmanları':['Temizlik Ekipmanları','Kat Arabaları','Atık Kovaları','Çöp Kovaları','Buklet Ürünleri']};
-const imageOverrides={};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm=s=>(s||'').toLocaleLowerCase('tr-TR');
-function img(p){const src=String(p.imageUrl||'');if(/^assets\//i.test(src))return src;const override=imageOverrides[p.name];if(override)return override;return /^https?:\/\//i.test(src)?src:''}
-function productImage(p,alt){const src=img(p);if(!src)return '<div class="no-product-image" role="img" aria-label="'+esc(alt||p.name)+'">Bu ürünün doğrulanmış fotoğrafı henüz eklenmedi</div>';return '<img class="catalog-product-photo" src="'+esc(src)+'" alt="'+esc(alt||p.name)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement(\'div\'),{className:\'no-product-image\',textContent:\'Ürün fotoğrafı kaynağına erişilemedi\'}))">'}
-function filters(){let brands=[...new Set(products.map(p=>p.brand))].sort((a,b)=>a.localeCompare(b,'tr'));$('brandFilter').innerHTML='<option value="all">Tüm markalar</option>'+brands.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join('');let cats=[...new Set(products.map(p=>p.cat))].sort((a,b)=>a.localeCompare(b,'tr'));$('categoryFilter').innerHTML='<option value="all">Tüm kategoriler</option>'+Object.keys(groups).map(x=>'<option value="'+x+'">'+x+'</option>').join('')+'<optgroup label="Alt kategoriler">'+cats.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join('')+'</optgroup>'}
-function categoryMatch(p,c){return c==='all'||(groups[c]?groups[c].includes(p.cat):p.cat===c)}
-const appBase=new URL('.',document.currentScript.src);
-Promise.all([fetch(new URL('data/products.json?v=23',appBase),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Ana ürün dosyası HTTP '+r.status);return r.json()}),fetch(new URL('data/catalog-expansion.json?v=23',appBase),{cache:'no-store'}).then(r=>r.ok?r.json():[])]).then(([base,extra])=>{if(!Array.isArray(base)||!Array.isArray(extra))throw new Error('Ürün verisi beklenen formatta değil');products=[...base,...extra];filters();render()}).catch(error=>{console.error('3A katalog yükleme hatası:',error);$('resultCount').textContent='Ürün verisi yüklenemedi';grid.innerHTML='<div class="no-results">Ürün kataloğu yüklenemedi. Bağlantıyı yenileyin veya daha sonra tekrar deneyin.</div>'});
-function render(){if(!products.length)return;let q=norm($('searchInput').value),brand=$('brandFilter').value,cat=$('categoryFilter').value;let list=products.filter(p=>categoryMatch(p,cat)&&(brand==='all'||p.brand===brand)&&(currentChip==='all'||p.cat===currentChip)&&norm([p.name,p.brand,p.cat,p.desc,p.meta,p.code,(p.features||[]).join(' ')].join(' ')).includes(q));$('resultCount').textContent=list.length+' ürün bulundu · '+products.length+' kayıtlı ürün';grid.innerHTML=list.slice(0,visible).map(p=>{let i=products.indexOf(p);return '<article class="product-card"><div class="product-img"><span class="brand-tag">'+esc(p.brand)+'</span><span class="visual-note">'+(img(p)?'ÜRÜN FOTOĞRAFI':'FOTOĞRAF BEKLENİYOR')+'</span>'+productImage(p,p.name)+'</div><div class="product-content"><span class="type">'+esc(p.cat.toLocaleUpperCase('tr-TR'))+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p><div class="product-meta">'+esc(p.meta||'Teknik bilgi için katalog kaynağına bakınız.')+'</div><div class="product-actions"><button class="details" onclick="detail('+i+')">ÜRÜN DETAYI</button><button class="add" onclick="add('+i+')">+ TEKLİF AL</button></div></div></article>'}).join('')||'<div class="no-results">Aramanızla eşleşen ürün bulunamadı.</div>';$('loadMore').style.display=list.length>visible?'inline-flex':'none';$('loadMore').onclick=()=>{visible+=24;render()}}
-$('searchInput').addEventListener('input',()=>{visible=24;render()});$('brandFilter').addEventListener('change',()=>{visible=24;render()});$('categoryFilter').addEventListener('change',()=>{currentChip='all';document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('selected',x.dataset.chip==='all'));visible=24;render()});
-document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');currentChip=b.dataset.chip;$('categoryFilter').value='all';visible=24;render()}));
-document.querySelectorAll('.category-card').forEach(b=>b.addEventListener('click',()=>{$('categoryFilter').value=b.dataset.category==='Kimyasal Ürünler'?'Kimyasal Ürünler':b.dataset.category==='Kağıt ve WC Sarf'?'Kağıt ve WC Sarf':b.dataset.category==='Dispenser Sistemleri'?'Dispenser Sistemleri':'Temizlik Ekipmanları';currentChip='all';document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('selected',x.dataset.chip==='all'));visible=24;render();$('catalog').scrollIntoView({behavior:'smooth'})}));
-function detail(i){let p=products[i],features=(p.features||[p.desc]).map(x=>'<li>'+esc(x)+'</li>').join(''),specs=(p.specs||[{Özellik:'Katalog bilgisi',Değer:p.meta||'Belirtilmemiş'}]).map(x=>'<tr><th>'+esc(x.Özellik||'Bilgi')+'</th><td>'+esc(x.Değer||'Belirtilmemiş')+'</td></tr>').join(''),source='';$('productDetail').innerHTML='<div class="detail-layout"><div class="detail-image">'+productImage(p,p.name)+'</div><div class="detail-copy"><label>'+esc(p.brand)+' · '+esc(p.cat)+'</label><h2>'+esc(p.name)+'</h2>'+(p.code?'<div class="detail-code"><span>ÜRÜN KODU</span><b>'+esc(p.code)+'</b></div>':'')+'<p>'+esc(p.desc)+'</p><div class="detail-features"><h3>Ürün özellikleri</h3><ul>'+features+'</ul></div><div class="detail-specs"><h3>Teknik bilgiler</h3><table>'+specs+'</table></div><div class="detail-meta"><b>Katalog özeti</b><br>'+esc(p.meta||'Katalogda ayrıca teknik bilgi belirtilmemiştir.')+'</div><div class="detail-specs"><h3>Ürün sınıflandırması</h3><table><tr><th>Kayıt türü</th><td>'+esc(p.recordType||'Ürün')+'</td></tr><tr><th>Üretici markası</th><td>'+esc(p.manufacturer||p.brand)+'</td></tr>'+(p.supplier?'<tr><th>Tedarik / portföy</th><td>'+esc(p.supplier)+'</td></tr>':'')+'<tr><th>Ürün ailesi</th><td>'+esc(p.productFamily||p.cat)+'</td></tr><tr><th>Varyant</th><td>'+esc(p.variant||'Belirtilmemiş')+'</td></tr><tr><th>Ürün kodu durumu</th><td>'+esc(p.productCodeStatus||'Kontrol gerekli')+'</td></tr></table></div><div class="source-note">Bu ürün 3A Endüstriyel Hijyen Pazarlama Sanayi ve Ticaret A.Ş. stoğunda satışa hazırdır.<br>Fiyat ve teslimat bilgisi için teklif listenize ekleyerek talep oluşturabilirsiniz.</div>'+source+'<button class="btn primary" onclick="add('+i+');closeModal(\'productModal\')">Teklif listesine ekle ↗</button></div></div>';openModal('productModal')}
-function add(i){if(!selected.includes(i))selected.push(i);$('basketCount').textContent=selected.length;renderBasket()}
-function remove(i){selected=selected.filter(x=>x!==i);$('basketCount').textContent=selected.length;renderBasket()}
-function renderBasket(){let el=$('basketItems');if(!selected.length){el.innerHTML='<div class="empty-basket">Teklif listeniz henüz boş. Katalogdan ürün ekleyebilirsiniz.</div>';return}el.innerHTML=selected.map(i=>{let p=products[i];return '<div class="basket-row">'+productImage(p,p.name)+'<div><b>'+esc(p.name)+'</b><small>'+esc(p.brand)+' · '+esc(p.cat)+'</small></div><button onclick="remove('+i+')">Kaldır</button></div>'}).join('')}
-function openModal(id){$(id).classList.add('open');document.body.classList.add('modal-open')}function closeModal(id){$(id).classList.remove('open');if(!document.querySelector('.modal-backdrop.open'))document.body.classList.remove('modal-open')}
-$('openBasket').addEventListener('click',()=>{renderBasket();openModal('basketModal')});$('contactQuote').addEventListener('click',()=>{renderBasket();openModal('basketModal')});document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));document.querySelectorAll('.modal-backdrop').forEach(b=>b.addEventListener('click',e=>{if(e.target===b)closeModal(b.id)}));
-$('downloadQuote').addEventListener('click',()=>{let name=$('customerName').value||'Belirtilmedi',contact=$('customerContact').value||'Belirtilmedi',note=$('customerNote').value||'Yok',lines=['3A HIJYEN - TEKLIF TALEBI','Tarih: '+new Date().toLocaleDateString('tr-TR'),'Firma / Ad Soyad: '+name,'Iletisim: '+contact,'','Talep edilen urunler:',...selected.map((i,n)=>(n+1)+'. '+products[i].name+' | '+products[i].brand+' | '+(products[i].code||products[i].meta)),'','Not: '+note,'','Bu dosya 3A Hijyen dijital katalog arayuzunden olusturulmustur.'];let blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='3a-hijyen-teklif-talebi.txt';a.click();URL.revokeObjectURL(url)});
-$('mobileMenu').addEventListener('click',()=>{let opened=$('navLinks').classList.toggle('open');$('mobileMenu').setAttribute('aria-expanded',String(opened))});document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>{$('navLinks').classList.remove('open');$('mobileMenu').setAttribute('aria-expanded','false')}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal-backdrop.open').forEach(m=>closeModal(m.id));$('navLinks').classList.remove('open');$('mobileMenu').setAttribute('aria-expanded','false')}});
-window.detail=detail;window.add=add;window.remove=remove;window.closeModal=closeModal;
+'use strict';
+/* 3A Hijyen dijital katalog */
+const CONFIG = {
+  email: 'info@3ahijyen.com',
+  whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
+  dataVersion: '30'
+};
+
+const GROUPS = {
+  'Kimyasal Ürünler': ['Mutfak Hijyeni', 'Kişisel Hijyen', 'Genel Alan Hijyeni', 'Tekstil Hijyeni', 'Genel Temizlik'],
+  'Kağıt ve WC Sarf': ['Kağıt Havlular', 'Tuvalet Kağıtları', 'Peçeteler', 'WC Sarf', 'Endüstriyel Havlular', 'Temizlik Bezleri', 'Sabunlar'],
+  'Dispenser ve Dozaj': ['Dispenserler', 'Dozaj Sistemleri'],
+  'Temizlik Ekipmanları': ['Temizlik Ekipmanları', 'Kat Arabaları', 'Çöp ve Atık Kovaları'],
+  'Otel ve Buklet': ['Buklet Ürünleri']
+};
+
+const SLIDES = [
+  { name: 'Tork Peakserve™ Havlu Dispenseri', art: 'TORK_07_TORK_PEAKSERVETM_HAVLU_DISPENSERI', kicker: 'Kağıt ve WC sarf', title: 'Yoğun saatlerde bile <em>kesintisiz havlu.</em>' },
+  { name: 'FIX POWER', art: 'NILCO_07_FIX_POWER', kicker: 'Mutfak hijyeni', title: 'Yağa karşı <em>konsantre güç.</em>' },
+  { name: 'Nilco Kartuşlu Sensörlü Dispenser', art: 'NILCO_18_KARTUSLU_SENSORLU_DISPENSER', kicker: 'Dispenser ve dozaj', title: 'Dokunmadan, <em>doğru dozda.</em>' },
+  { name: 'Kiehl Econa-Konzentrat', art: 'KIEHL_17_ECONA_KONZENTRAT', kicker: 'Genel temizlik', title: 'Az ürünle <em>çok yüzey.</em>' },
+  { name: 'Otel Misafir Bakım Seti', art: 'misafir-bakim-seti', kicker: 'Otel ve buklet', title: 'Misafirleriniz için <em>eksiksiz oda.</em>' }
+];
+
+const TOP10 = ['Tork Peakserve™ Havlu Dispenseri', 'FIX POWER', 'Tork Xpress® Z Katlı Havlu', 'HANDY FOAM', 'GREEN MIX 10', 'ULTRA MATİK', 'Tork SmartOne İçten Çekmeli Tuvalet Kağıdı', 'PROCART 65', 'Otel Misafir Bakım Seti', 'Nilco Kartuşlu Sensörlü Dispenser'];
+
+const BUNDLES = [
+  { title: 'Ofis WC paketi', text: 'Havlu, tuvalet kağıdı, sabun ve klozet örtüsü sistemleri tek listede.', items: ['Tork Peakserve™ Havlu Dispenseri', 'Tork Peakserve™ Havlu Sistemi', 'Tork SmartOne Dispenseri', 'Tork SmartOne İçten Çekmeli Tuvalet Kağıdı', 'Tork Sabun Dispenseri S4', 'Tork Mild Köpük Sabun', 'Tork Klozet Kapak Örtüsü Dispenseri', 'Tork Klozet Kapak Örtüsü', 'WC CLEANER'] },
+  { title: 'Restoran mutfak paketi', text: 'Bulaşık makinesi, yağ çözücü, dezenfektan ve peçete sistemi.', items: ['FIX POWER', 'FIX MATİK', 'RINSE ULTRA', 'GREASE POWER', 'DESQUART 620', 'Tork Xpressnap Fit® Masaüstü Peçete Dispenseri N14', 'Tork Xpressnap Fit Beyaz Peçete'] },
+  { title: 'Otel açılış paketi', text: 'Oda buklet ürünleri, kat arabası ve çamaşırhane deterjanı.', items: ['Otel Kettle', 'Otel Servis Tepsisi', 'Otel Şampuanı', 'Otel Misafir Sabunu', 'Otel Terliği', 'Otel Misafir Bakım Seti', 'PROCART 65', 'ULTRA MATİK'] },
+  { title: 'Çamaşırhane paketi', text: 'Ana yıkama, ağartma, yumuşatma ve otomatik dozaj.', items: ['LS N-POWER', 'LS 505', 'LS 600', 'OXY', 'SOFT KONSANTRE', 'Nilco Sıvı Sistem Dozaj Üniteleri (Çamaşırhane)'] },
+  { title: 'Atölye ve sanayi paketi', text: 'Ağır kir için silme kağıtları, dispenserler ve el temizleyici.', items: ['Tork Reflex Dispenseri', 'Tork Reflex Havlu', 'Tork Endüstriyel Havlu Dispenseri – Seyyar W1', 'Tork Endüstriyel Ağır Kirler Silme Kağıdı', 'Tork Yağ ve Kir Sökücü Sabun', 'Tork Çöp Kovası 50 Litre'] }
+];
+
+const ROWS = [
+  { title: 'Mutfak hijyeni', cat: 'Mutfak Hijyeni' },
+  { title: 'Genel alan hijyeni', cat: 'Genel Alan Hijyeni' },
+  { title: 'Dispenserler', cat: 'Dispenserler' },
+  { title: 'Kağıt havlu, tuvalet kağıdı ve peçete', cats: ['Kağıt Havlular', 'Tuvalet Kağıtları', 'Peçeteler', 'Endüstriyel Havlular', 'Temizlik Bezleri', 'WC Sarf'], group: 'Kağıt ve WC Sarf' },
+  { title: 'Çamaşırhane ve tekstil', cat: 'Tekstil Hijyeni' },
+  { title: 'El sabunu ve kişisel hijyen', cats: ['Kişisel Hijyen', 'Sabunlar'] },
+  { title: 'Dozaj sistemleri', cat: 'Dozaj Sistemleri' },
+  { title: 'Otel ve buklet', cat: 'Buklet Ürünleri', group: 'Otel ve Buklet' },
+  { title: 'Temizlik ekipmanları', group: 'Temizlik Ekipmanları' },
+  { title: 'Kiehl ve genel temizlik', cat: 'Genel Temizlik' }
+];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => String(s || '').toLocaleLowerCase('tr-TR');
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* depolama yok */ } }
+};
+
+let products = [], byName = new Map(), basket = [], visible = 24, filter = { q: '', brand: 'all', cat: 'all', chip: 'all' };
+
+function groupOf(cat) { return Object.keys(GROUPS).find(g => GROUPS[g].includes(cat)) || 'Diğer'; }
+function imgSrc(p) { const s = String(p.imageUrl || ''); return /^assets\//i.test(s) ? s : ''; }
+function shortMeta(p) {
+  const m = String(p.meta || '').split('·').map(x => x.trim()).filter(Boolean);
+  return m.slice(0, 2).join(' · ');
+}
+function photo(p, cls) {
+  const s = imgSrc(p);
+  return s ? '<img class="' + (cls || '') + '" src="' + esc(s) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async">'
+           : '<div class="noimg">' + esc(p.brand) + '</div>';
+}
+
+/* ---------- veri ---------- */
+const base = new URL('.', document.currentScript.src);
+Promise.all([
+  fetch(new URL('data/products.json?v=' + CONFIG.dataVersion, base), { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+  fetch(new URL('data/catalog-expansion.json?v=' + CONFIG.dataVersion, base), { cache: 'no-store' }).then(r => r.ok ? r.json() : [])
+]).then(([a, b]) => {
+  products = [...a, ...b];
+  products.forEach((p, i) => { p._i = i; p._group = groupOf(p.cat); byName.set(p.name, i); });
+  basket = store.get('3a-quote', []).map(x => ({ i: byName.get(x.n), q: x.q })).filter(x => x.i !== undefined);
+  $('statProducts').textContent = products.length;
+  buildBillboard(); buildRows(); buildFilters(); renderGrid(); updateCount();
+}).catch(err => {
+  console.error('3A katalog yükleme hatası:', err);
+  $('resultCount').textContent = 'Ürün verisi yüklenemedi. Sayfayı yenileyin.';
+});
+
+/* ---------- vitrin ---------- */
+let bbIndex = 0, bbTimer = null, bbPaused = false;
+const BB_MS = 7000;
+function buildBillboard() {
+  const slides = SLIDES.map(s => ({ ...s, p: products[byName.get(s.name)] })).filter(s => s.p);
+  $('bbSlides').innerHTML = slides.map((s, k) => {
+    const p = s.p, facts = (p.specs || []).filter(x => /pH|Ambalaj|Ürün kodu|Ebat|Kapasite|Renk/i.test(x.Özellik)).slice(0, 3);
+    return '<article class="bb-slide' + (k ? '' : ' on') + '" aria-hidden="' + (k ? 'true' : 'false') + '">' +
+      '<div class="bb-art"><div class="bb-glow"></div><img src="assets/hero/' + esc(s.art) + '.webp" alt="' + esc(p.name) + '"' + (k ? ' loading="lazy"' : '') + '></div>' +
+      '<div class="wrap bb-copy"><span class="kicker">' + esc(s.kicker) + ' · ' + esc(p.brand) + '</span>' +
+      '<h1>' + s.title + '</h1><h3>' + esc(p.name) + '</h3><p>' + esc(p.desc) + '</p>' +
+      (facts.length ? '<div class="bb-facts">' + facts.map(f => '<span><small>' + esc(f.Özellik) + '</small>' + esc(f.Değer) + '</span>').join('') + '</div>' : '') +
+      '<div class="bb-actions"><button class="btn light" data-detail="' + p._i + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>Ürünü incele</button>' +
+      '<button class="btn glass" data-add="' + p._i + '">+ Teklife ekle</button></div></div></article>';
+  }).join('');
+  $('bbDots').innerHTML = slides.map((s, k) => '<button role="tab" aria-label="' + esc(s.p.name) + '" aria-selected="' + (k ? 'false' : 'true') + '" class="' + (k ? '' : 'on') + '"><i></i></button>').join('');
+  $('bbDots').querySelectorAll('button').forEach((b, k) => b.addEventListener('click', () => goSlide(k, true)));
+  const bb = document.querySelector('.billboard');
+  bb.addEventListener('mouseenter', () => { bbPaused = true; bb.classList.add('paused'); });
+  bb.addEventListener('mouseleave', () => { bbPaused = false; bb.classList.remove('paused'); });
+  let x0 = null;
+  bb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  bb.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) goSlide(bbIndex + (dx < 0 ? 1 : -1), true); x0 = null; });
+  restartTimer();
+}
+function goSlide(k, user) {
+  const s = document.querySelectorAll('.bb-slide'), d = $('bbDots').querySelectorAll('button');
+  if (!s.length) return;
+  bbIndex = (k + s.length) % s.length;
+  s.forEach((el, n) => { el.classList.toggle('on', n === bbIndex); el.setAttribute('aria-hidden', n === bbIndex ? 'false' : 'true'); });
+  d.forEach((el, n) => { el.classList.toggle('on', n === bbIndex); el.setAttribute('aria-selected', n === bbIndex ? 'true' : 'false'); });
+  if (user) restartTimer();
+}
+function restartTimer() {
+  clearInterval(bbTimer);
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  bbTimer = setInterval(() => { if (!bbPaused && !document.hidden) goSlide(bbIndex + 1); }, BB_MS);
+}
+
+/* ---------- kartlar ---------- */
+function card(p, opts) {
+  opts = opts || {};
+  const inQuote = basket.some(x => x.i === p._i);
+  return '<article class="card' + (opts.rank ? ' ranked' : '') + '" data-i="' + p._i + '">' +
+    (opts.rank ? '<span class="rank" aria-hidden="true">' + opts.rank + '</span>' : '') +
+    '<div class="card-box"><button class="card-hit" data-detail="' + p._i + '" aria-label="' + esc(p.name) + ' detayı">' +
+      '<div class="card-img">' + photo(p) + '<span class="tag">' + esc(p.brand) + '</span>' + (p.addedFrom ? '<span class="tag new">Yeni</span>' : '') + '</div>' +
+      '<div class="card-txt"><b>' + esc(p.name) + '</b><small>' + esc(p.cat) + '</small></div></button>' +
+      '<div class="card-more"><p>' + esc(shortMeta(p) || p.desc) + '</p><div class="card-acts">' +
+        '<button class="round add' + (inQuote ? ' done' : '') + '" data-add="' + p._i + '" aria-label="Teklife ekle">' + (inQuote ? '✓' : '+') + '</button>' +
+        '<button class="round" data-detail="' + p._i + '" aria-label="Detay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
+      '</div></div></div></article>';
+}
+
+function row(title, items, opts) {
+  opts = opts || {};
+  if (!items.length) return '';
+  const id = 'r' + Math.random().toString(36).slice(2, 8);
+  return '<section class="row' + (opts.cls ? ' ' + opts.cls : '') + '" aria-label="' + esc(title.replace(/<[^>]+>/g, '')) + '">' +
+    '<div class="row-head"><h2>' + title + '</h2>' + (opts.all ? '<button class="see-all" ' + opts.all + '>Tümünü gör ›</button>' : '') + '</div>' +
+    '<div class="row-body"><button class="arrow l" data-scroll="' + id + '" data-dir="-1" aria-label="Geri">‹</button>' +
+    '<div class="track" id="' + id + '">' + items.join('') + '</div>' +
+    '<button class="arrow r" data-scroll="' + id + '" data-dir="1" aria-label="İleri">›</button></div></section>';
+}
+
+function bundleCard(b, k) {
+  const ps = b.items.map(n => products[byName.get(n)]).filter(Boolean);
+  return '<article class="bundle" data-bundle="' + k + '"><button class="bundle-hit" data-bundle="' + k + '">' +
+    '<div class="bundle-imgs">' + ps.slice(0, 4).map(p => '<span>' + photo(p) + '</span>').join('') + '</div>' +
+    '<div class="bundle-txt"><span class="kicker">Hazır paket · ' + ps.length + ' ürün</span><b>' + esc(b.title) + '</b><small>' + esc(b.text) + '</small></div></button></article>';
+}
+
+function buildRows() {
+  const pick = names => names.map(n => products[byName.get(n)]).filter(Boolean);
+  let html = '';
+  html += row('<span class="t10">TOP 10</span> 3A’nın öne çıkan ürünleri', pick(TOP10).map((p, k) => card(p, { rank: k + 1 })), { cls: 'row-top' });
+  const fresh = products.filter(p => p.addedFrom);
+  html += row('Yeni eklenenler', fresh.map(p => card(p)), { all: 'data-chip="new"' });
+  html += row('Hazır paketler', BUNDLES.map(bundleCard), { cls: 'row-bundles' });
+  ROWS.forEach(r => {
+    const list = products.filter(p => r.cats ? r.cats.includes(p.cat) : r.cat ? p.cat === r.cat : p._group === r.group);
+    const all = r.group && !r.cat ? 'data-group="' + esc(r.group) + '"' : r.cat ? 'data-cat="' + esc(r.cat) + '"' : 'data-group="' + esc(r.group || groupOf(r.cats[0])) + '"';
+    html += row(esc(r.title) + ' <small>' + list.length + '</small>', list.map(p => card(p)), { all });
+  });
+  $('rowsWrap').innerHTML = html;
+  updateArrows();
+}
+
+function updateArrows() {
+  document.querySelectorAll('.track').forEach(t => {
+    const body = t.parentElement;
+    body.classList.toggle('at-start', t.scrollLeft < 8);
+    body.classList.toggle('at-end', t.scrollLeft + t.clientWidth > t.scrollWidth - 8);
+  });
+}
+document.addEventListener('scroll', e => { if (e.target.classList && e.target.classList.contains('track')) updateArrows(); }, true);
+window.addEventListener('resize', updateArrows);
+
+/* ---------- katalog ızgarası ---------- */
+function buildFilters() {
+  const brands = [...new Set(products.map(p => p.brand))].sort((a, b) => a.localeCompare(b, 'tr'));
+  $('brandFilter').innerHTML = '<option value="all">Tüm markalar</option>' + brands.map(b => '<option value="' + esc(b) + '">' + esc(b) + '</option>').join('');
+  $('categoryFilter').innerHTML = '<option value="all">Tüm kategoriler</option>' + Object.keys(GROUPS).map(g =>
+    '<optgroup label="' + esc(g) + '"><option value="g:' + esc(g) + '">' + esc(g) + ' (tümü)</option>' +
+    GROUPS[g].filter(c => products.some(p => p.cat === c)).map(c => '<option value="' + esc(c) + '">' + esc(c) + '</option>').join('') + '</optgroup>').join('');
+  $('chips').innerHTML = '<button class="chip on" data-chip="all">Tümü</button>' + Object.keys(GROUPS).map(g => '<button class="chip" data-chip="g:' + esc(g) + '">' + esc(g) + '</button>').join('') + '<button class="chip" data-chip="new">Yeni eklenenler</button>';
+  $('chips').querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => setChip(c.dataset.chip)));
+  $('searchInput').addEventListener('input', () => { filter.q = $('searchInput').value; visible = 24; renderGrid(); });
+  $('brandFilter').addEventListener('change', () => { filter.brand = $('brandFilter').value; visible = 24; renderGrid(); });
+  $('categoryFilter').addEventListener('change', () => { filter.cat = $('categoryFilter').value; filter.chip = 'all'; syncChips(); visible = 24; renderGrid(); });
+  $('loadMore').addEventListener('click', () => { visible += 24; renderGrid(); });
+}
+function syncChips() {
+  const active = filter.chip !== 'all' ? filter.chip : (filter.cat.startsWith('g:') ? filter.cat : (filter.cat === 'all' ? 'all' : ''));
+  $('chips').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.chip === active));
+}
+function setChip(ch) {
+  filter.chip = ch === 'new' ? 'new' : 'all';
+  filter.cat = ch.startsWith('g:') ? ch : 'all';
+  $('categoryFilter').value = filter.cat;
+  syncChips(); visible = 24; renderGrid();
+}
+function matches(p) {
+  if (filter.brand !== 'all' && p.brand !== filter.brand) return false;
+  if (filter.chip === 'new' && !p.addedFrom) return false;
+  if (filter.cat.startsWith('g:')) { if (p._group !== filter.cat.slice(2)) return false; }
+  else if (filter.cat !== 'all' && p.cat !== filter.cat) return false;
+  const q = norm(filter.q).trim();
+  if (!q) return true;
+  const hay = norm([p.name, p.brand, p.cat, p._group, p.desc, p.meta, p.code, (p.productCodes || []).join(' '), (p.features || []).join(' ')].join(' '));
+  return q.split(/\s+/).every(w => hay.includes(w));
+}
+function renderGrid() {
+  if (!products.length) return;
+  const list = products.filter(matches);
+  $('resultCount').textContent = list.length + ' ürün' + (list.length !== products.length ? ' · toplam ' + products.length : '');
+  $('productGrid').innerHTML = list.slice(0, visible).map(p => card(p)).join('') || '<div class="empty">Aramanızla eşleşen ürün bulunamadı. Farklı bir kelime ya da ürün kodu deneyin.</div>';
+  $('loadMore').hidden = list.length <= visible;
+}
+function showInCatalog(opt) {
+  filter = { q: '', brand: 'all', cat: 'all', chip: 'all' };
+  if (opt.group) filter.cat = 'g:' + opt.group;
+  if (opt.cat) filter.cat = opt.cat;
+  if (opt.chip === 'new') filter.chip = 'new';
+  $('searchInput').value = ''; $('brandFilter').value = 'all'; $('categoryFilter').value = filter.cat;
+  syncChips(); visible = 24; renderGrid();
+  $('catalog').scrollIntoView({ behavior: 'smooth' });
+}
+
+/* ---------- detay ---------- */
+function detail(i) {
+  const p = products[i];
+  if (!p) return;
+  const specs = (p.specs || []).filter(x => x.Değer && !/kontrol|belirtilmemiş/i.test(x.Değer));
+  const feats = (p.features || []).filter(Boolean);
+  const similar = products.filter(x => x.cat === p.cat && x._i !== i).slice(0, 14);
+  const inQ = basket.find(x => x.i === i);
+  $('productDetail').innerHTML =
+    '<div class="d-top"><div class="d-img">' + photo(p) + '</div><div class="d-info">' +
+      '<span class="kicker">' + esc(p.brand) + ' · ' + esc(p.cat) + '</span><h2>' + esc(p.name) + '</h2>' +
+      (p.code ? '<div class="d-code"><small>Ürün kodu</small><b>' + esc(p.code) + '</b></div>' : '') +
+      '<p class="d-desc">' + esc(p.desc) + '</p>' +
+      '<div class="d-stock"><i></i>Stokta, satışa hazır</div>' +
+      '<div class="d-buy"><div class="qty" aria-label="Adet"><button data-q="-1" aria-label="Azalt">−</button><input id="dQty" type="number" min="1" value="' + (inQ ? inQ.q : 1) + '" aria-label="Adet"><button data-q="1" aria-label="Artır">+</button></div>' +
+      '<button class="btn primary" id="dAdd" data-i="' + i + '">' + (inQ ? 'Listede · adedi güncelle' : 'Teklif listesine ekle') + '</button></div>' +
+    '</div></div>' +
+    '<div class="d-body">' +
+      (specs.length ? '<div class="d-specs"><h3>Teknik bilgiler</h3><table>' + specs.map(s => '<tr><th>' + esc(s.Özellik) + '</th><td>' + esc(s.Değer) + '</td></tr>').join('') + '</table></div>' : '') +
+      (feats.length ? '<div class="d-feats"><h3>Öne çıkan özellikler</h3><ul>' + feats.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>' : '') +
+    '</div>' +
+    (similar.length ? '<div class="d-similar">' + row('Benzer ürünler', similar.map(x => card(x)), { cls: 'row-in-modal' }) + '</div>' : '');
+  const sheet = document.querySelector('#productModal .sheet');
+  sheet.scrollTop = 0;
+  openModal('productModal');
+  updateArrows();
+  $('productDetail').querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => { const el = $('dQty'); el.value = Math.max(1, (+el.value || 1) + (+b.dataset.q)); }));
+  $('dAdd').addEventListener('click', () => { add(i, Math.max(1, +$('dQty').value || 1), true); $('dAdd').textContent = 'Listede · adedi güncelle'; });
+}
+
+function bundle(k) {
+  const b = BUNDLES[k], ps = b.items.map(n => products[byName.get(n)]).filter(Boolean);
+  $('bundleDetail').innerHTML = '<span class="kicker">Hazır paket · ' + ps.length + ' ürün</span><h2 class="sheet-title">' + esc(b.title) + '</h2><p class="muted">' + esc(b.text) + '</p>' +
+    '<div class="b-list">' + ps.map(p => '<div class="b-item"><button class="b-img" data-detail="' + p._i + '">' + photo(p) + '</button><div><b>' + esc(p.name) + '</b><small>' + esc(p.brand) + ' · ' + esc(p.cat) + '</small></div></div>').join('') + '</div>' +
+    '<button class="btn primary full" id="bAddAll">Paketin tamamını teklife ekle</button>';
+  $('bAddAll').addEventListener('click', () => { ps.forEach(p => add(p._i, null, false)); toast(b.title + ': ' + ps.length + ' ürün teklif listenize eklendi'); closeModal('bundleModal'); });
+  openModal('bundleModal');
+}
+
+/* ---------- teklif listesi ---------- */
+function save() { store.set('3a-quote', basket.map(x => ({ n: products[x.i].name, q: x.q }))); }
+function add(i, q, notify) {
+  const ex = basket.find(x => x.i === i);
+  if (ex) { if (q) ex.q = q; } else basket.push({ i, q: q || 1 });
+  save(); updateCount(); refreshAddButtons();
+  if (notify !== false) toast(products[i].name + ' teklif listenize eklendi');
+}
+function removeItem(i) { basket = basket.filter(x => x.i !== i); save(); updateCount(); refreshAddButtons(); renderBasket(); }
+function updateCount() {
+  const n = basket.length;
+  $('basketCount').textContent = n; $('quoteBarCount').textContent = n;
+  $('quoteBar').hidden = n === 0;
+}
+function refreshAddButtons() {
+  document.querySelectorAll('.round.add').forEach(b => { const on = basket.some(x => x.i === +b.dataset.add); b.classList.toggle('done', on); b.textContent = on ? '✓' : '+'; });
+}
+function renderBasket() {
+  const el = $('basketItems');
+  $('basketForm').hidden = !basket.length;
+  if (!basket.length) { el.innerHTML = '<div class="empty">Teklif listeniz boş. Ürün kartlarındaki <b>+</b> düğmesiyle ürün ekleyebilirsiniz.</div>'; return; }
+  el.innerHTML = basket.map(x => { const p = products[x.i]; return '<div class="q-row"><div class="q-img">' + photo(p) + '</div><div class="q-txt"><b>' + esc(p.name) + '</b><small>' + esc(p.brand) + (p.code ? ' · ' + esc(p.code) : '') + '</small></div>' +
+    '<input class="q-qty" type="number" min="1" value="' + x.q + '" data-qi="' + x.i + '" aria-label="' + esc(p.name) + ' adedi"><button class="q-del" data-del="' + x.i + '" aria-label="Kaldır">×</button></div>'; }).join('');
+  el.querySelectorAll('.q-qty').forEach(inp => inp.addEventListener('change', () => { const it = basket.find(x => x.i === +inp.dataset.qi); if (it) { it.q = Math.max(1, +inp.value || 1); inp.value = it.q; save(); } }));
+  el.querySelectorAll('[data-del]').forEach(b => b.addEventListener('click', () => removeItem(+b.dataset.del)));
+}
+function quoteText() {
+  const name = $('customerName').value.trim(), contact = $('customerContact').value.trim(), note = $('customerNote').value.trim();
+  return ['Merhaba, aşağıdaki ürünler için fiyat ve teslimat bilgisi rica ediyorum.', '',
+    ...basket.map((x, n) => { const p = products[x.i]; return (n + 1) + '. ' + p.name + ' (' + p.brand + (p.code ? ', kod ' + p.code : '') + ') — ' + x.q + ' adet'; }),
+    '', 'Firma / ad soyad: ' + (name || '-'), 'İletişim: ' + (contact || '-'), note ? 'Not: ' + note : '', '', '3A Hijyen dijital katalog üzerinden gönderilmiştir.'].filter((l, k, a) => !(l === '' && a[k - 1] === '')).join('\n');
+}
+$('sendMail').addEventListener('click', () => {
+  if (!basket.length) return;
+  location.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('Teklif talebi - ' + ($('customerName').value.trim() || 'dijital katalog')) + '&body=' + encodeURIComponent(quoteText());
+});
+if (CONFIG.whatsapp) { $('sendWa').hidden = false; $('sendWa').addEventListener('click', () => window.open('https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(quoteText()), '_blank', 'noopener')); }
+$('copyQuote').addEventListener('click', () => {
+  const t = quoteText();
+  const done = () => toast('Teklif metni kopyalandı');
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
+  function fallback() { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) { toast('Kopyalanamadı, metni elle seçin'); } ta.remove(); }
+});
+
+/* ---------- pencereler ---------- */
+let lastFocus = null;
+function openModal(id) {
+  if (!document.querySelector('.modal.open')) lastFocus = document.activeElement;
+  $(id).classList.add('open'); document.body.classList.add('lock');
+  const c = $(id).querySelector('.sheet'); if (c) c.focus({ preventScroll: true });
+}
+function closeModal(id) {
+  $(id).classList.remove('open');
+  if (!document.querySelector('.modal.open')) { document.body.classList.remove('lock'); if (lastFocus) lastFocus.focus({ preventScroll: true }); }
+}
+function openBasket() { renderBasket(); openModal('basketModal'); }
+let toastT = null;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+
+/* ---------- olay yönlendirme ---------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-detail],[data-add],[data-bundle],[data-scroll],[data-group],[data-cat],[data-chip],[data-open-group],[data-close]');
+  if (!t) return;
+  if (t.matches('.modal')) return;
+  if (t.dataset.close) { closeModal(t.dataset.close); return; }
+  if (t.dataset.add !== undefined) { e.preventDefault(); const i = +t.dataset.add; if (basket.some(x => x.i === i)) { removeItem(i); toast(products[i].name + ' listeden çıkarıldı'); } else add(i); return; }
+  if (t.dataset.detail !== undefined) { e.preventDefault(); if ($('bundleModal').classList.contains('open')) closeModal('bundleModal'); detail(+t.dataset.detail); return; }
+  if (t.dataset.bundle !== undefined) { bundle(+t.dataset.bundle); return; }
+  if (t.dataset.scroll) { const tr = $(t.dataset.scroll); tr.scrollBy({ left: +t.dataset.dir * tr.clientWidth * 0.85, behavior: 'smooth' }); return; }
+  if (t.closest('.chips')) return;
+  if (t.dataset.openGroup) { showInCatalog({ group: t.dataset.openGroup }); return; }
+  if (t.dataset.group) { e.preventDefault(); closeMenu(); showInCatalog({ group: t.dataset.group }); return; }
+  if (t.dataset.cat) { showInCatalog({ cat: t.dataset.cat }); return; }
+  if (t.dataset.chip === 'new') { showInCatalog({ chip: 'new' }); }
+});
+document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeModal(m.id); }));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { const open = [...document.querySelectorAll('.modal.open')].pop(); if (open) closeModal(open.id); closeMenu(); }
+  if (document.querySelector('.billboard') && !document.querySelector('.modal.open') && document.activeElement.tagName !== 'INPUT') {
+    if (e.key === 'ArrowRight' && window.scrollY < innerHeight * 0.6) goSlide(bbIndex + 1, true);
+    if (e.key === 'ArrowLeft' && window.scrollY < innerHeight * 0.6) goSlide(bbIndex - 1, true);
+  }
+});
+$('openBasket').addEventListener('click', openBasket);
+$('contactQuote').addEventListener('click', openBasket);
+$('quoteBar').addEventListener('click', openBasket);
+$('navSearch').addEventListener('click', () => { $('catalog').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => $('searchInput').focus({ preventScroll: true }), 450); });
+function closeMenu() { $('navLinks').classList.remove('open'); $('mobileMenu').setAttribute('aria-expanded', 'false'); }
+$('mobileMenu').addEventListener('click', () => { const o = $('navLinks').classList.toggle('open'); $('mobileMenu').setAttribute('aria-expanded', String(o)); });
+$('navLinks').querySelectorAll('a:not([data-group])').forEach(a => a.addEventListener('click', closeMenu));
+const nav = $('nav');
+const onScroll = () => nav.classList.toggle('solid', window.scrollY > 30);
+window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+$('year').textContent = new Date().getFullYear();

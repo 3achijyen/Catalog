@@ -4811,7 +4811,7 @@
   {
     "name": "Tork Çöp Kovası 50 Litre",
     "brand": "TORK",
-    "cat": "Çöp Kovaları",
+    "cat": "Çöp ve Atık Kovaları",
     "desc": "B1 sistem kodlu 50 litrelik çöp kovası.",
     "meta": "563000 beyaz · 563008 siyah · 629×389×289 mm · Sistem B1",
     "img": "tork-bins.jpg",
@@ -4869,7 +4869,7 @@
   {
     "name": "Tork Mini Çöp Kovası 5 Litre",
     "brand": "TORK",
-    "cat": "Çöp Kovaları",
+    "cat": "Çöp ve Atık Kovaları",
     "desc": "B3 sistem kodlu 5 litrelik mini çöp kovası.",
     "meta": "564000 beyaz · 564008 siyah · 380×194×160 mm · Sistem B3",
     "img": "tork-bins.jpg",
@@ -5076,7 +5076,7 @@
   },
   {
     "name": "Elektriksiz ve Pilsiz Dispenser Çözümleri",
-    "brand": "TORK / 3A",
+    "brand": "3A",
     "cat": "Genel Temizlik",
     "desc": "3A tanıtımında kontrollü tüketim, hijyen, yüksek emiş gücü, depolama avantajı ve iş verimliliği başlıklarıyla sunulur.",
     "meta": "Teknik detaylar ilgili Tork sistem sayfalarında.",
@@ -7365,7 +7365,7 @@
   {
     "name": "Tıbbi Atık Taşıma Konteyneri",
     "brand": "3A",
-    "cat": "Atık Kovaları",
+    "cat": "Çöp ve Atık Kovaları",
     "desc": "Tıbbi atık taşıma konteyneri grubu.",
     "meta": "120 L – 240 L seçenekleri tanıtımda belirtilmiştir.",
     "img": "3A_27_TIBBI_ATIK_TASIMA_KONTEYNERI.webp",
@@ -7386,7 +7386,7 @@
   {
     "name": "Evsel / Tıbbi / Ambalaj Atık Taşıma Konteyneri",
     "brand": "3A",
-    "cat": "Atık Kovaları",
+    "cat": "Çöp ve Atık Kovaları",
     "desc": "Evsel, tıbbi ve ambalaj atıkları için taşıma konteyneri.",
     "meta": "700 L kapasite tanıtımda belirtilmiştir.",
     "img": "3a-waste-bin.jpg",
@@ -7427,7 +7427,7 @@
   },
   {
     "name": "Kağıt ve Sabun Kullanım Aparatları",
-    "brand": "3A / TORK",
+    "brand": "3A",
     "cat": "Genel Temizlik",
     "desc": "SmartOne tuvalet kağıdı, katlamalı tuvalet kağıdı, sıvı/köpük el sabunu-şampuan, Tork Reflex içten çekmeli havlu ve el havlusu kullanım aparatları.",
     "meta": "3A tanıtımında grup olarak listelenmiştir.",
