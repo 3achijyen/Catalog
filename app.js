@@ -3,7 +3,7 @@
 const CONFIG = {
   email: 'info@3ahijyen.com',
   whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
-  dataVersion: '35'
+  dataVersion: '36'
 };
 
 const GROUPS = {
@@ -16,7 +16,7 @@ const GROUPS = {
 
 const SLIDES = [
   { name: 'Tork Peakserve™ Havlu Dispenseri', art: 'TORK_07_TORK_PEAKSERVETM_HAVLU_DISPENSERI', kicker: 'Kağıt ve WC sarf', title: 'Yoğun saatlerde bile <em>kesintisiz havlu.</em>' },
-  { name: 'FIX POWER', art: 'NILCO_07_FIX_POWER', kicker: 'Mutfak hijyeni', title: 'Yağa karşı <em>konsantre güç.</em>' },
+  { name: 'Kiehl SanEco Konzentrat', art: 'KIEHL_16_SANECO_KONZENTRAT', kicker: 'Banyo hijyeni', title: 'Fayanstan armatüre <em>parlak banyo.</em>' },
   { name: 'Nilco Kartuşlu Sensörlü Dispenser', art: 'NILCO_18_KARTUSLU_SENSORLU_DISPENSER', kicker: 'Dispenser ve dozaj', title: 'Dokunmadan, <em>doğru dozda.</em>' },
   { name: 'Kiehl Econa-Konzentrat', art: 'KIEHL_17_ECONA_KONZENTRAT', kicker: 'Genel temizlik', title: 'Az ürünle <em>çok yüzey.</em>' },
   { name: 'Otel Misafir Bakım Seti', art: 'misafir-bakim-seti', kicker: 'Otel ve buklet', title: 'Misafirleriniz için <em>eksiksiz oda.</em>' }
