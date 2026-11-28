@@ -3051,10 +3051,10 @@
     "cat": "Kat Arabaları",
     "desc": "3A tanıtımında 260 litre kapasiteli kat arabası modeli.",
     "meta": "260 L kapasite",
-    "img": "cleaning-trolley.jpg",
+    "img": "3A_25_PROCART_65.webp",
     "page": "3A WC Sarf tanıtımı · sayfa 25",
-    "imageUrl": "assets/3A_25_PROCART_65.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageUrl": "assets/3A_25_PROCART_65.webp",
+    "imageNote": "Kullanıcının sağladığı ürün fotoğrafı, katalog kartı için beyaz fonda temizlenip optimize edilmiştir.",
     "recordType": "Ürün",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -3063,7 +3063,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 25",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "Ürün fotoğrafı düzenlenmiş",
     "productCodes": []
   },
   {
