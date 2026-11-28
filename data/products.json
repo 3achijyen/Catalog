@@ -3093,10 +3093,10 @@
     "cat": "Atık Kovaları",
     "desc": "Tıbbi atık taşıma konteyneri grubu.",
     "meta": "120 L – 240 L seçenekleri tanıtımda belirtilmiştir.",
-    "img": "3a-waste-bin.jpg",
+    "img": "3A_27_TIBBI_ATIK_TASIMA_KONTEYNERI.webp",
     "page": "3A WC Sarf tanıtımı · sayfa 27",
-    "imageUrl": "assets/3A_27_TIBBI_ATIK_TASIMA_KONTEYNERI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageUrl": "assets/3A_27_TIBBI_ATIK_TASIMA_KONTEYNERI.webp",
+    "imageNote": "Kullanıcının sağladığı kırmızı tıbbi atık konteyneri fotoğrafı, katalog kartı için beyaz fonda düzenlenip optimize edilmiştir.",
     "recordType": "Ürün",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -3105,7 +3105,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 27",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "Ürün fotoğrafı düzenlenmiş",
     "productCodes": []
   },
   {
