@@ -82,3 +82,4 @@ label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mute
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (max-width:980px){.d-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.cust,.form-grid{grid-template-columns:1fr}.items thead{display:none}.items tr{display:grid;grid-template-columns:56px 1fr;gap:4px 10px;padding:10px 0;border-top:1px solid #1e2834}.items td{border:0;padding:0}.items td.ix{display:none}.items td.im{grid-row:span 3}.items td.r{text-align:left;grid-column:2}.items td.q::before{content:'Adet: ';color:var(--muted)}.items td.sum::before{content:'Tutar: ';color:var(--muted);font-weight:400}.items input{width:100%}.logo span{display:none}}
+.danger{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}.btn.danger-btn{background:transparent;border:1px solid #b4232f;color:#ff6b75;width:100%}.btn.danger-btn:hover,.btn.danger-btn.armed{background:#b4232f;color:#fff}

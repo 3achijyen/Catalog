@@ -65,6 +65,13 @@ function gh(env) {
       if (r.status === 409 || r.status === 422) return { conflict: true };
       if (!r.ok) throw new Error('github put ' + r.status);
       return { ok: true };
+    },
+    async del(path, sha, message) {
+      const r = await fetch(base + path, { method: 'DELETE', headers: { ...headers, 'content-type': 'application/json' }, body: JSON.stringify({ message, sha }) });
+      if (r.status === 409 || r.status === 422) return { conflict: true };
+      if (r.status === 404) return { ok: true };
+      if (!r.ok) throw new Error('github delete ' + r.status);
+      return { ok: true };
     }
   };
 }
@@ -76,13 +83,13 @@ function summary(q) {
   return { id: q.id, createdAt: q.createdAt, status: q.status, name: q.customer.name, contact: q.customer.contact, count: q.items.length, qty: q.items.reduce((a, b) => a + b.q, 0), total: Math.round(total * 100) / 100 };
 }
 /* index.json: tüm taleplerin özeti — liste tek istekle gelir. Çakışmada yeniden dener. */
-async function updateIndex(repo, entry) {
+async function updateIndex(repo, entry, removeId) {
   for (let i = 0; i < 4; i++) {
     const cur = await repo.get('index.json');
-    const list = (cur ? cur.data : []).filter(x => x.id !== entry.id);
-    list.unshift(entry);
+    const list = (cur ? cur.data : []).filter(x => x.id !== (removeId || entry.id));
+    if (!removeId) list.unshift(entry);
     list.sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
-    const r = await repo.put('index.json', list.slice(0, 2000), cur && cur.sha, 'Liste: ' + entry.id);
+    const r = await repo.put('index.json', list.slice(0, 2000), cur && cur.sha, (removeId ? 'Liste: silindi ' + removeId : 'Liste: ' + entry.id));
     if (!r.conflict) return;
   }
   throw new Error('index conflict');
@@ -119,7 +126,7 @@ function cleanPricing(p, count) {
 function cors(env, req) {
   const origin = req.headers.get('origin') || '';
   const allowed = [env.ALLOWED_ORIGIN || DEFAULT_ORIGIN].concat(env.EXTRA_ORIGIN ? [env.EXTRA_ORIGIN] : []);
-  return { ok: allowed.includes(origin), headers: allowed.includes(origin) ? { 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Methods': 'GET,POST,PUT,OPTIONS', 'Access-Control-Allow-Headers': 'content-type,authorization', 'Access-Control-Max-Age': '86400', Vary: 'Origin' } : { Vary: 'Origin' } };
+  return { ok: allowed.includes(origin), headers: allowed.includes(origin) ? { 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Methods': 'GET,POST,PUT,DELETE,OPTIONS', 'Access-Control-Allow-Headers': 'content-type,authorization', 'Access-Control-Max-Age': '86400', Vary: 'Origin' } : { Vary: 'Origin' } };
 }
 function json(data, status, h) { return new Response(JSON.stringify(data), { status: status || 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...(h || {}) } }); }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -186,6 +193,18 @@ export default {
             return json({ ok: true, quote: q }, 200, c.headers);
           }
           return json({ error: 'Kayıt çakıştı, tekrar deneyin' }, 409, c.headers);
+        }
+        if (req.method === 'DELETE') {
+          for (let i = 0; i < 3; i++) {
+            const cur = await repo.get(path);
+            if (!cur) { await updateIndex(repo, null, m[1]); return json({ ok: true }, 200, c.headers); }
+            if (cur.data.status !== 'iptal') return json({ error: 'Yalnızca iptal edilmiş talepler silinebilir' }, 409, c.headers);
+            const r = await repo.del(path, cur.sha, 'Silindi ' + m[1]);
+            if (r.conflict) continue;
+            await updateIndex(repo, null, m[1]);
+            return json({ ok: true }, 200, c.headers);
+          }
+          return json({ error: 'Silme çakıştı, tekrar deneyin' }, 409, c.headers);
         }
       }
       return json({ error: 'Bulunamadı' }, 404, c.headers);

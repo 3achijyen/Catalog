@@ -111,12 +111,15 @@ function renderDetail() {
         '<button class="btn ghost" id="aMail">E-posta ile gönder</button>' +
         '<button class="btn ghost" id="aPdf">Fiyatlı PDF indir</button>' +
         '<button class="btn ghost sm" id="aReq">Müşteri talep PDF\'i</button>' +
-        '<p class="hint" id="aHint"></p></div></div></div>';
+        '<p class="hint" id="aHint"></p>' +
+        (q.status === 'iptal' ? '<div class="danger"><button class="btn danger-btn" id="aDel">Talebi kalıcı olarak sil</button><p class="hint">Silinen talep geri getirilemez.</p></div>' : '<p class="hint">Kalıcı silmek için önce durumu “İptal” yapın.</p>') +
+        '</div></div></div>';
   document.querySelectorAll('[data-price],#fDisc,#fVat').forEach(el => el.addEventListener('input', recalc));
   $('fStatus').addEventListener('change', async () => { await save({ status: $('fStatus').value }, 'Durum güncellendi'); });
   $('aSave').addEventListener('click', () => save({ pricing: pricingFromForm(), status: current.status === 'yeni' ? 'fiyatlandi' : current.status }, 'Fiyatlar kaydedildi'));
   $('aPdf').addEventListener('click', () => busy($('aPdf'), async () => { const p = await pricedPdf(); QuotePDF.download(p.blob, p.name); }));
   $('aReq').addEventListener('click', () => busy($('aReq'), async () => { const p = await QuotePDF.build(current, { priced: false }); QuotePDF.download(p.blob, p.name); }));
+  if ($('aDel')) $('aDel').addEventListener('click', delQuote);
   $('aWa').addEventListener('click', sendWa);
   $('aMail').addEventListener('click', sendMail);
   const phone = waNumber(q.customer.contact), mail = emailOf(q.customer.contact);
@@ -131,6 +134,14 @@ function recalc() {
   $('tot').innerHTML = '<div><span>Fiyatlanan kalem</span><b>' + priced + ' / ' + t.lines.length + '</b></div><div><span>Ara toplam</span><b>' + money(t.sub) + '</b></div>' +
     (t.discRate ? '<div><span>İskonto (%' + t.discRate + ')</span><b>− ' + money(t.disc) + '</b></div>' : '') +
     '<div><span>KDV (%' + t.vatRate + ')</span><b>' + money(t.vat) + '</b></div><div class="grand"><span>Genel toplam</span><b>' + money(t.total) + '</b></div>';
+}
+let delArmed = 0;
+async function delQuote() {
+  const b = $('aDel');
+  if (Date.now() - delArmed > 5000) { delArmed = Date.now(); b.textContent = 'Emin misiniz? Silmek için tekrar tıklayın'; b.classList.add('armed'); setTimeout(() => { if (b.isConnected && Date.now() - delArmed >= 5000) { b.textContent = 'Talebi kalıcı olarak sil'; b.classList.remove('armed'); } }, 5100); return; }
+  delArmed = 0; b.disabled = true; b.textContent = 'Siliniyor…';
+  try { await api('/api/quotes/' + encodeURIComponent(current.id), { method: 'DELETE' }); toast('Talep silindi'); current = null; location.hash = ''; loadList(); }
+  catch (e) { if (e.message !== 'auth') toast(e.message); b.disabled = false; b.textContent = 'Talebi kalıcı olarak sil'; b.classList.remove('armed'); }
 }
 async function save(body, msg) {
   try { current = (await api('/api/quotes/' + encodeURIComponent(current.id), { method: 'PUT', body })).quote; renderDetail(); toast(msg); loadList(); return true; }
