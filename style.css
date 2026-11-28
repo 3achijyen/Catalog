@@ -52,7 +52,8 @@ em{font-style:normal;color:var(--orange)}
 .bb-facts span{background:#ffffff12;border:1px solid #ffffff1c;border-radius:6px;padding:6px 11px;font-size:13px;font-weight:700}
 .bb-facts small{display:block;font-size:10px;font-weight:500;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
 .bb-actions{display:flex;gap:12px;flex-wrap:wrap}
-.bb-slide.on .bb-copy>*{animation:up .8s both}.bb-slide.on .bb-copy>:nth-child(2){animation-delay:.08s}.bb-slide.on .bb-copy>:nth-child(3){animation-delay:.16s}.bb-slide.on .bb-copy>:nth-child(4){animation-delay:.22s}.bb-slide.on .bb-copy>:nth-child(5){animation-delay:.28s}.bb-slide.on .bb-copy>:nth-child(6){animation-delay:.34s}
+.bb-slide:not(.on) .bb-copy{opacity:0;transition:opacity .25s}
+.bb-slide.on .bb-copy>*{animation:up .8s .3s both}.bb-slide.on .bb-copy>:nth-child(2){animation-delay:0.38s}.bb-slide.on .bb-copy>:nth-child(3){animation-delay:0.46s}.bb-slide.on .bb-copy>:nth-child(4){animation-delay:0.52s}.bb-slide.on .bb-copy>:nth-child(5){animation-delay:0.58s}.bb-slide.on .bb-copy>:nth-child(6){animation-delay:0.64s}
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .bb-fade{position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(#0a0e1300,var(--bg));pointer-events:none;z-index:1}
 .bb-dots{position:absolute;z-index:3;right:var(--side);bottom:17%;display:flex;gap:8px}
