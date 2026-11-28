@@ -4,9 +4,9 @@
     "brand": "TORK",
     "cat": "Dispenserler",
     "desc": "T8 sistemine ait, her seferinde tek kağıt veren kapalı tuvalet kağıdı dispenseri. Beyaz ve siyah renk seçenekleri bulunur.",
-    "meta": "680000 beyaz · 680008 siyah · ABS · 269×269×156 mm · Sistem T8",
+    "meta": "680000 beyaz · 680008 siyah · 269×269×156 mm · Sistem T8",
     "img": "tork-t2.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 12",
+    "page": "Tork kataloğu · sayfa 12",
     "code": "680000 / 680008",
     "features": [
       "Tek yaprak çıkışı",
@@ -15,19 +15,35 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "680000 (Beyaz) · 680008 (Siyah)"
+      },
+      {
         "Özellik": "Renk",
         "Değer": "Beyaz / Siyah"
       },
       {
+        "Özellik": "Tasarım ailesi",
+        "Değer": "Elevation"
+      },
+      {
         "Özellik": "Malzeme",
-        "Değer": "ABS plastik"
+        "Değer": "ABS"
       },
       {
-        "Özellik": "Ölçü (Y×G×E)",
-        "Değer": "269×269×156 mm"
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "269×269×156"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Paketleme",
+        "Değer": "Koli"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "T8"
       }
     ],
@@ -37,10 +53,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 680000 / 680008 · Sistem T8",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Beyaz / Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 12",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "680000",
@@ -52,9 +68,9 @@
     "brand": "TORK",
     "cat": "Dispenserler",
     "desc": "T9 sistemine ait kompakt, tek yaprak çıkışlı tuvalet kağıdı dispenseri.",
-    "meta": "681000 beyaz · 681008 siyah · ABS · 219×219×156 mm · Sistem T9",
+    "meta": "681000 beyaz · 681008 siyah · 219×219×156 mm · Sistem T9",
     "img": "tork-t2.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 12",
+    "page": "Tork kataloğu · sayfa 12",
     "code": "681000 / 681008",
     "features": [
       "Kompakt mini tasarım",
@@ -63,15 +79,35 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "681000 (Beyaz) · 681008 (Siyah)"
+      },
+      {
         "Özellik": "Renk",
         "Değer": "Beyaz / Siyah"
       },
       {
-        "Özellik": "Ölçü (Y×G×E)",
-        "Değer": "219×219×156 mm"
+        "Özellik": "Tasarım ailesi",
+        "Değer": "Elevation"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Malzeme",
+        "Değer": "ABS"
+      },
+      {
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "219×219×156"
+      },
+      {
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Paketleme",
+        "Değer": "Koli"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "T9"
       }
     ],
@@ -81,10 +117,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 681000 / 681008 · Sistem T9",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Beyaz / Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 12",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "681000",
@@ -96,9 +132,9 @@
     "brand": "TORK",
     "cat": "Dispenserler",
     "desc": "İki rulo haznesi sayesinde bir rulo bittiğinde diğer rulonun kullanılmasını sağlayan çift hazneli mini dispenser.",
-    "meta": "682000 beyaz · 682008 siyah · ABS · 221×398×156 mm · Sistem T9",
+    "meta": "682000 beyaz · 682008 siyah · 221×398×156 mm · Sistem T9",
     "img": "tork-t2.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 12",
+    "page": "Tork kataloğu · sayfa 12",
     "code": "682000 / 682008",
     "features": [
       "Çift rulo haznesi",
@@ -107,15 +143,35 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "682000 (Beyaz) · 682008 (Siyah)"
+      },
+      {
         "Özellik": "Renk",
         "Değer": "Beyaz / Siyah"
       },
       {
-        "Özellik": "Ölçü (Y×G×E)",
-        "Değer": "221×398×156 mm"
+        "Özellik": "Tasarım ailesi",
+        "Değer": "Elevation"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Malzeme",
+        "Değer": "ABS"
+      },
+      {
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "221×398×156"
+      },
+      {
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Paketleme",
+        "Değer": "Koli"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "T9"
       }
     ],
@@ -125,10 +181,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 682000 / 682008 · Sistem T9",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Beyaz / Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 12",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "682000",
@@ -140,9 +196,9 @@
     "brand": "TORK",
     "cat": "Tuvalet Kağıtları",
     "desc": "SmartOne T8 sistemi için Advanced kalite, beyaz, iki katlı içten çekmeli tuvalet kağıdı.",
-    "meta": "472242 · 2 kat · 1.150 yaprak · 207 m · 6 rulo/koli · Sistem T8",
+    "meta": "472242 Advanced · 207 m · Sistem T8",
     "img": "tork-paper-rolls.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 12",
+    "page": "Tork kataloğu · sayfa 12",
     "code": "472242",
     "features": [
       "SmartOne T8 dispenserlerle uyumlu",
@@ -150,28 +206,48 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "472242"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Beyaz"
+      },
+      {
         "Özellik": "Kalite",
         "Değer": "Advanced"
       },
       {
-        "Özellik": "Renk / Kat",
-        "Değer": "Beyaz / 2 kat"
+        "Özellik": "Özellik",
+        "Değer": "İçten Çekmeli"
       },
       {
-        "Özellik": "Rulo genişliği",
-        "Değer": "13,4 cm"
+        "Özellik": "Kat",
+        "Değer": "2"
+      },
+      {
+        "Özellik": "Rulo genişliği (cm)",
+        "Değer": "13,4"
+      },
+      {
+        "Özellik": "Rulo uzunluğu (m)",
+        "Değer": "207"
       },
       {
         "Özellik": "Yaprak sayısı",
-        "Değer": "1.150"
+        "Değer": "1150"
       },
       {
-        "Özellik": "Rulo uzunluğu",
-        "Değer": "207 m"
+        "Özellik": "Rulo/koli",
+        "Değer": "6"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "6 rulo"
+        "Özellik": "Paketleme",
+        "Değer": "Plastik Torba"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "T8"
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_ICTEN_CEKMELI_TUVALET_KAGIDI.jpg",
@@ -180,10 +256,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 472242 · Sistem T8",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Beyaz",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 12",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "472242"
@@ -194,9 +270,9 @@
     "brand": "TORK",
     "cat": "Tuvalet Kağıtları",
     "desc": "SmartOne Mini T9 sistemi için Advanced kalite, beyaz, iki katlı içten çekmeli tuvalet kağıdı.",
-    "meta": "472193 · 2 kat · 620 yaprak · 111,6 m · 12 rulo/koli · Sistem T9",
+    "meta": "472193 Advanced · 111,6 m · Sistem T9",
     "img": "tork-paper-rolls.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 12",
+    "page": "Tork kataloğu · sayfa 12",
     "code": "472193",
     "features": [
       "SmartOne Mini T9 dispenserlerle uyumlu",
@@ -204,28 +280,48 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "472193"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Beyaz"
+      },
+      {
         "Özellik": "Kalite",
         "Değer": "Advanced"
       },
       {
-        "Özellik": "Renk / Kat",
-        "Değer": "Beyaz / 2 kat"
+        "Özellik": "Özellik",
+        "Değer": "İçten Çekmeli"
       },
       {
-        "Özellik": "Rulo genişliği",
-        "Değer": "13,4 cm"
+        "Özellik": "Kat",
+        "Değer": "2"
+      },
+      {
+        "Özellik": "Rulo genişliği (cm)",
+        "Değer": "13,4"
+      },
+      {
+        "Özellik": "Rulo uzunluğu (m)",
+        "Değer": "111,6"
       },
       {
         "Özellik": "Yaprak sayısı",
         "Değer": "620"
       },
       {
-        "Özellik": "Rulo uzunluğu",
-        "Değer": "111,6 m"
+        "Özellik": "Rulo/koli",
+        "Değer": "12"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "12 rulo"
+        "Özellik": "Paketleme",
+        "Değer": "Plastik Torba"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "T9"
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_MINI_ICTEN_CEKMELI_TUVALET_KAGIDI.jpg",
@@ -234,10 +330,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 472193 · Sistem T9",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Beyaz",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 12",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "472193"
@@ -248,9 +344,9 @@
     "brand": "TORK",
     "cat": "Dispenserler",
     "desc": "525 ml kartuşlarla kullanılan mini boy, kapalı sistem sabun dispenseri.",
-    "meta": "565200 beyaz · 565208 siyah · 525 ml · 223,6×111,9×99 mm · Sistem S5",
+    "meta": "565200 beyaz · 565208 siyah · 22,36×11,19×9,9 cm · Sistem S5",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 13",
+    "page": "Tork kataloğu · sayfa 13",
     "code": "565200 / 565208",
     "features": [
       "Kapalı kartuş sistemi",
@@ -260,19 +356,27 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "565200 (Beyaz) · 565208 (Siyah)"
+      },
+      {
         "Özellik": "Renk",
         "Değer": "Beyaz / Siyah"
       },
       {
-        "Özellik": "Kapasite",
-        "Değer": "525 ml"
+        "Özellik": "Tasarım ailesi",
+        "Değer": "Elevation"
       },
       {
-        "Özellik": "Ölçü (Y×G×E)",
-        "Değer": "223,6×111,9×99 mm"
+        "Özellik": "Ölçü (Y×G×E, cm)",
+        "Değer": "22,36×11,19×9,9"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "S5"
       }
     ],
@@ -282,10 +386,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Dispenserler",
-    "variant": "Kod: 565200 / 565208 · Sistem S5",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 13",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Beyaz / Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 13",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "565200",
@@ -297,15 +401,19 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, argan yağlı, sıvı formda saç ve vücut şampuanı kartuşu.",
-    "meta": "424661 · 1.000 ml · 6 adet/koli · Sistem S4",
+    "meta": "424661 Premium · 1000 ml · Sistem S4",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "424661",
     "features": [
       "Saç, vücut ve duş için 3’ü 1 arada ürün",
       "Argan yağlı formül"
     ],
     "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "424661"
+      },
       {
         "Özellik": "Kalite",
         "Değer": "Premium"
@@ -315,15 +423,19 @@
         "Değer": "Sıvı"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "1.000 ml"
+        "Özellik": "Özellik",
+        "Değer": "Argan Yağlı"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "6 adet"
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "1000"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Adet/koli",
+        "Değer": "6"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "S4"
       }
     ],
@@ -333,10 +445,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 424661 · Sistem S4",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Premium",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "424661"
@@ -347,15 +459,19 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, parfümsüz sıvı el temizleme kartuşu.",
-    "meta": "424401 · 1.000 ml · 6 adet/koli · Sistem S4",
+    "meta": "424401 Premium · 1000 ml · Sistem S4",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "424401",
     "features": [
       "Yağ ve kir temizliği için",
       "Parfümsüz"
     ],
     "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "424401"
+      },
       {
         "Özellik": "Kalite",
         "Değer": "Premium"
@@ -365,15 +481,19 @@
         "Değer": "Sıvı"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "1.000 ml"
+        "Özellik": "Özellik",
+        "Değer": "Parfümsüz"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "6 adet"
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "1000"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Adet/koli",
+        "Değer": "6"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "S4"
       }
     ],
@@ -383,10 +503,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 424401 · Sistem S4",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Premium",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "424401"
@@ -397,9 +517,9 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, fresh kokulu, 525 ml mini köpük sabun kartuşu.",
-    "meta": "525502 · 525 ml · 8 adet/koli · Sistem S5",
+    "meta": "525502 Premium · 525 ml · Sistem S5",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "525502",
     "features": [
       "Köpük form",
@@ -407,19 +527,31 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "525502"
+      },
+      {
         "Özellik": "Kalite",
         "Değer": "Premium"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "525 ml"
+        "Özellik": "Form",
+        "Değer": "Köpük"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "8 adet"
+        "Özellik": "Özellik",
+        "Değer": "Fresh Koku"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "525"
+      },
+      {
+        "Özellik": "Adet/koli",
+        "Değer": "8"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "S5"
       }
     ],
@@ -429,10 +561,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 525502 · Sistem S5",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Premium",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "525502"
@@ -443,15 +575,19 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, argan yağlı, 525 ml mini saç ve vücut şampuanı kartuşu.",
-    "meta": "425662 · 525 ml · 8 adet/koli · Sistem S5",
+    "meta": "425662 Premium · 525 ml · Sistem S5",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "425662",
     "features": [
       "Saç, vücut ve duş için 3’ü 1 arada ürün",
       "Argan yağlı formül"
     ],
     "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "425662"
+      },
       {
         "Özellik": "Kalite",
         "Değer": "Premium"
@@ -461,15 +597,19 @@
         "Değer": "Sıvı"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "525 ml"
+        "Özellik": "Özellik",
+        "Değer": "Argan Yağlı"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "8 adet"
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "525"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Adet/koli",
+        "Değer": "8"
+      },
+      {
+        "Özellik": "Sistem kodu",
         "Değer": "S5"
       }
     ],
@@ -479,10 +619,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 425662 · Sistem S5",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Premium",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "425662"
@@ -493,9 +633,9 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, fresh unisex kokulu, 1.000 ml sıvı şampuan kartuşu.",
-    "meta": "420601 · 1.000 ml · 1.250 basım · 6 adet/koli · Sistem S1",
+    "meta": "420601 Premium · 1000 ml · Sistem S1",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "420601",
     "features": [
       "Saç ve vücut için 3’ü 1 arada",
@@ -503,27 +643,35 @@
     ],
     "specs": [
       {
-        "Özellik": "Kalite",
-        "Değer": "Premium"
+        "Özellik": "Ürün kodu",
+        "Değer": "420601"
       },
       {
         "Özellik": "Renk",
         "Değer": "Mavi"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "1.000 ml"
+        "Özellik": "Kalite",
+        "Değer": "Premium"
+      },
+      {
+        "Özellik": "Özellik",
+        "Değer": "Fresh Unisex Koku"
+      },
+      {
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "1000"
       },
       {
         "Özellik": "Basım sayısı",
-        "Değer": "1.250"
+        "Değer": "1250"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "6 adet"
+        "Özellik": "Adet/koli",
+        "Değer": "6"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Sistem kodu",
         "Değer": "S1"
       }
     ],
@@ -533,10 +681,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 420601 · Sistem S1",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Mavi",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "420601"
@@ -547,9 +695,9 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, transparan ve parfümsüz sıvı sabun kartuşu.",
-    "meta": "420401 · 1.000 ml · 1.000 basım · 6 adet/koli · Sistem S1",
+    "meta": "420401 Premium · 1000 ml · Sistem S1",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "420401",
     "features": [
       "Yağ ve kir temizliği",
@@ -557,27 +705,35 @@
     ],
     "specs": [
       {
-        "Özellik": "Kalite",
-        "Değer": "Premium"
+        "Özellik": "Ürün kodu",
+        "Değer": "420401"
       },
       {
         "Özellik": "Renk",
         "Değer": "Transparan"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "1.000 ml"
+        "Özellik": "Kalite",
+        "Değer": "Premium"
+      },
+      {
+        "Özellik": "Özellik",
+        "Değer": "Parfümsüz"
+      },
+      {
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "1000"
       },
       {
         "Özellik": "Basım sayısı",
-        "Değer": "1.000"
+        "Değer": "1000"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "6 adet"
+        "Özellik": "Adet/koli",
+        "Değer": "6"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Sistem kodu",
         "Değer": "S1"
       }
     ],
@@ -587,10 +743,10 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 420401 · Sistem S1",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
+    "variant": "Transparan",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
     "photoStatus": "Üretici görseli (kaynak notuna göre)",
     "productCodes": [
       "420401"
@@ -601,9 +757,9 @@
     "brand": "TORK",
     "cat": "Sabunlar",
     "desc": "Premium kalite, fresh unisex kokulu, mini boy sıvı şampuan kartuşu.",
-    "meta": "420602 · 475 ml · 594 basım · 8 adet/koli · Sistem S2",
+    "meta": "420602 Premium · 475 ml · Sistem S2",
     "img": "tork-soap.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 14",
+    "page": "Tork kataloğu · sayfa 14",
     "code": "420602",
     "features": [
       "Saç ve vücut için 3’ü 1 arada",
@@ -611,48 +767,61 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "420602"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Mavi"
+      },
+      {
         "Özellik": "Kalite",
         "Değer": "Premium"
       },
       {
-        "Özellik": "Kartuş hacmi",
-        "Değer": "475 ml"
+        "Özellik": "Özellik",
+        "Değer": "Fresh Unisex Koku"
+      },
+      {
+        "Özellik": "Kartuş hacmi (ml)",
+        "Değer": "475"
       },
       {
         "Özellik": "Basım sayısı",
         "Değer": "594"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "8 adet"
+        "Özellik": "Adet/koli",
+        "Değer": "8"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Sistem kodu",
         "Değer": "S2"
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_SAC_VE_VUCUT_SAMPUANI_MINI_S2.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 420602 · Sistem S2",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "variant": "Mavi",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 14",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "420602"
-    ]
+    ],
+    "sourceUrl": "docs/tork-urun-katalogu.pdf"
   },
   {
     "name": "Tork Xpressnap Fit Beyaz Peçete",
     "brand": "TORK",
     "cat": "Peçeteler",
     "desc": "Xpressnap Fit N14 sistemi için beyaz, Advanced kalite, iki katlı peçete.",
-    "meta": "15830 · 2 kat · 21,3×16,5 cm · 120 paket · 720 yaprak/koli paketi · 4.320 yaprak/koli · N14",
+    "meta": "15830 beyaz · Sistem N14",
     "img": "tork-n4.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 16",
+    "page": "Tork kataloğu · sayfa 16",
     "code": "15830",
     "features": [
       "Xpressnap Fit N14 dispenserlerle uyumlu",
@@ -660,52 +829,65 @@
     ],
     "specs": [
       {
-        "Özellik": "Kalite",
-        "Değer": "Advanced"
+        "Özellik": "Ürün kodu",
+        "Değer": "15830"
       },
       {
-        "Özellik": "Yaprak ölçüsü",
-        "Değer": "21,3×16,5 cm"
+        "Özellik": "Renk",
+        "Değer": "Beyaz"
+      },
+      {
+        "Özellik": "Kalite",
+        "Değer": "Advanced"
       },
       {
         "Özellik": "Kat",
         "Değer": "2"
       },
       {
-        "Özellik": "Paket adedi",
+        "Özellik": "Katlanmamış yaprak (U×G, cm)",
+        "Değer": "21,3×16,5"
+      },
+      {
+        "Özellik": "Adet/tomar",
         "Değer": "120"
       },
       {
-        "Özellik": "Paket/koli",
+        "Özellik": "Adet/paket",
         "Değer": "720"
       },
       {
-        "Özellik": "Toplam yaprak/koli",
-        "Değer": "4.320"
+        "Özellik": "Adet/koli",
+        "Değer": "4320"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "N14"
       }
     ],
     "imageUrl": "assets/TORK_16_TORK_XPRESSNAP_FIT_BEYAZ_PECETE.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork Xpressnap Fit",
-    "variant": "Kod: 15830",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 16",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "variant": "Beyaz",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 16",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "15830"
-    ]
+    ],
+    "sourceUrl": "docs/tork-urun-katalogu.pdf"
   },
   {
     "name": "Tork Endüstriyel Ağır Kirler Silme Kağıdı",
     "brand": "TORK",
     "cat": "Endüstriyel Havlular",
     "desc": "W1 sisteminde kullanılan, ağır kirli yüzeylerin silinmesine yönelik mavi, üç katlı Premium endüstriyel kağıt.",
-    "meta": "130081 · Premium · Mavi · 3 kat · 119 m · 24 cm · 2 rulo/koli · W1",
+    "meta": "130081 Premium · 119 m · Sistem W1",
     "img": "tork-w1.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 19",
+    "page": "Tork kataloğu · sayfa 19",
     "code": "130081",
     "features": [
       "Ağır kirli yüzeylerde silme amaçlı",
@@ -713,52 +895,61 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "130081"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Mavi"
+      },
+      {
         "Özellik": "Kalite",
         "Değer": "Premium"
       },
       {
-        "Özellik": "Renk / Kat",
-        "Değer": "Mavi / 3 kat"
+        "Özellik": "Kat",
+        "Değer": "3"
       },
       {
-        "Özellik": "Rulo uzunluğu",
-        "Değer": "119 m"
+        "Özellik": "Rulo genişliği (cm)",
+        "Değer": "24"
       },
       {
-        "Özellik": "Rulo genişliği",
-        "Değer": "24 cm"
+        "Özellik": "Rulo uzunluğu (m)",
+        "Değer": "119"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "2 rulo"
+        "Özellik": "Rulo/koli",
+        "Değer": "2"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Sistem kodu",
         "Değer": "W1"
       }
     ],
     "imageUrl": "assets/TORK_19_TORK_ENDUSTRIYEL_AGIR_KIRLER_SILME_KAGIDI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Endüstriyel Havlular",
-    "variant": "Kod: 130081",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 19",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "variant": "Mavi",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 19",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "130081"
-    ]
+    ],
+    "sourceUrl": "docs/tork-urun-katalogu.pdf"
   },
   {
-    "name": "Tork Nonwoven Düşük Havlı Temizlik Bezi",
+    "name": "Tork Nonwoven Düşük Hav Temizlik Bezi",
     "brand": "TORK",
     "cat": "Temizlik Bezleri",
     "desc": "Düşük hav bırakma özelliğine sahip, turkuaz renkli nonwoven temizlik bezi.",
-    "meta": "190494 · Turkuaz · 180 m · 500 yaprak/rulo · 1 rulo/koli · W1",
+    "meta": "190494 · 180 m · Sistem W1",
     "img": "tork-w1.jpg",
-    "page": "Tork Ürün Kataloğu · sayfa 21",
+    "page": "Tork kataloğu · sayfa 21",
     "code": "190494",
     "features": [
       "Düşük hav bırakma",
@@ -766,39 +957,44 @@
     ],
     "specs": [
       {
+        "Özellik": "Ürün kodu",
+        "Değer": "190494"
+      },
+      {
         "Özellik": "Renk",
         "Değer": "Turkuaz"
       },
       {
-        "Özellik": "Rulo uzunluğu",
-        "Değer": "180 m"
+        "Özellik": "Rulo uzunluğu (m)",
+        "Değer": "180"
       },
       {
         "Özellik": "Yaprak/rulo",
         "Değer": "500"
       },
       {
-        "Özellik": "Koli içeriği",
-        "Değer": "1 rulo"
+        "Özellik": "Rulo/koli",
+        "Değer": "1"
       },
       {
-        "Özellik": "Sistem",
+        "Özellik": "Sistem kodu",
         "Değer": "W1"
       }
     ],
     "imageUrl": "assets/TORK_21_TORK_NONWOVEN_DUSUK_HAVLI_TEMIZLIK_BEZI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Temizlik Bezleri",
-    "variant": "Kod: 190494",
-    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Tork Ürün Kataloğu · sayfa 21",
-    "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "variant": "Turkuaz",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 21",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "190494"
-    ]
+    ],
+    "sourceUrl": "docs/tork-urun-katalogu.pdf"
   },
   {
     "name": "Mop ve Mikrofiber Temizlik Bezleri",
@@ -824,7 +1020,7 @@
       }
     ],
     "imageUrl": "assets/3A_21_MOP_VE_MIKROFIBER_TEMIZLIK_BEZLERI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "3A Hijyen WC sarf tanıtım dosyasındaki görselden hazırlanmıştır.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -833,7 +1029,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 21",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": []
   },
   {
@@ -860,7 +1056,7 @@
       }
     ],
     "imageUrl": "assets/3A_21_TEMIZLIK_SAPLARI_MOP_TUTUCULAR_VE_FIRCALAR.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "3A Hijyen WC sarf tanıtım dosyasındaki görselden hazırlanmıştır.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -869,7 +1065,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 21",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": []
   },
   {
@@ -897,7 +1093,7 @@
       }
     ],
     "imageUrl": "assets/3A_22_RENK_KODLU_ATIK_VE_COP_TORBALARI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "3A Hijyen WC sarf tanıtım dosyasındaki görselden hazırlanmıştır.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -906,7 +1102,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 22",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": []
   },
   {
@@ -937,7 +1133,7 @@
       }
     ],
     "imageUrl": "assets/3A_26_ATIK_AYRISTIRMA_ISTASYONLARI_VE_PEDALLI_KOVALAR.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "3A Hijyen WC sarf tanıtım dosyasındaki görselden hazırlanmıştır.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -946,7 +1142,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 26",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": []
   },
   {
@@ -973,7 +1169,7 @@
       }
     ],
     "imageUrl": "assets/3A_25_CAMASIR_VE_TEKSTIL_TOPLAMA_ARABALARI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "3A Hijyen WC sarf tanıtım dosyasındaki görselden hazırlanmıştır.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -982,7 +1178,7 @@
     "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 25",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": [
       "PROCART 65",
       "PROCART 62"
@@ -1012,7 +1208,7 @@
       }
     ],
     "imageUrl": "assets/3A_29_OTEL_BUKLET_VE_MISAFIR_SARF_URUNLERI.jpg",
-    "imageNote": "3A Hijyen için ürün adı ve açıklamasına göre özel tasarlanmış temsili konsept görseli; üretici ambalaj fotoğrafı değildir.",
+    "imageNote": "3A Hijyen WC sarf tanıtım dosyasındaki görselden hazırlanmıştır.",
     "recordType": "Ürün grubu",
     "manufacturer": "PDF'de tek üretici belirtilmemiş",
     "supplier": "3A Hijyen",
@@ -1021,7 +1217,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 29",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli",
+    "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": []
   },
   {
@@ -1277,5 +1473,1216 @@
     "sourceFile": "3A otel buklet ürün görseli",
     "photoStatus": "Kullanıcı tarafından sağlanan görsel",
     "productCodes": []
+  },
+  {
+    "name": "FOAMIX HEAVY 206",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yanmış, yapışmış kirler için temizlik ürünü. Gıda işletmelerinde açık alan temizliğinde kullanılan, ağır yağ ve kir çözücü üründür.",
+    "meta": "pH 12–13 · 20 L · 32001770",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 11",
+    "code": "32001770",
+    "imageUrl": "assets/NILCO_11_FOAMIX_HEAVY_206.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "Mutfak Hijyeni",
+    "variant": "20 L",
+    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 11",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [
+      "32001770"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "YANMIŞ, YAPIŞMIŞ KİRLER İÇİN TEMİZLİK ÜRÜNÜ"
+      },
+      {
+        "Özellik": "pH (%1 çözelti)",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Yüzeyin kirlilik derecesine göre direkt olarak yada % 1-15 sulandırılarak kullanılabilir."
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L/28 kg PE Bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001770 (20 L PE Bidon)"
+      }
+    ],
+    "features": [
+      "Gıda işletmelerinde açık alan temizliğinde kullanılan, ağır yağ ve kir çözücü üründür.",
+      "Gıda üretim alanlarında, gıdanın temas ettiği inatçı protein ve yağ bazlı kirlerin bulunduğu her tür yüzeyin temizliğinde kullanılabilir.",
+      "Bileşiminde bulunan tüm aktif maddeler doğada biyolojik olarak parçalanırlar."
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "GALA",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Kremli sıvı el temizleme ürünü. Kremli yapısıyla ciltte yumuşak bir etki bırakır.",
+    "meta": "pH 5,5–6,5 · 280 ml / 700 ml / 5 L / 20 L · 32002100 / 32001604",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 16",
+    "code": "32002100 / 32001604",
+    "imageUrl": "assets/NILCO_16_GALA.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "Kişisel Hijyen",
+    "variant": "280 ml / 700 ml / 5 L / 20 L",
+    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 16",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [
+      "32002100",
+      "32001604"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "KREMLİ SIVI EL TEMİZLEME ÜRÜNÜ"
+      },
+      {
+        "Özellik": "pH (%1 çözelti)",
+        "Değer": "5,5–6,5"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Ürün direkt kullanılır."
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "280 ml/292 g Kartuş · 700 ml/730 gr Kartuş · 5 L/5,22 kg PE Bidon · 20 L/20,9 kg PE Bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32002100 (15x 350 ml Koli) · 32001604 (12x700 ml Koli)"
+      }
+    ],
+    "features": [
+      "Kremli yapısıyla ciltte yumuşak bir etki bırakır.",
+      "Kuruluğu ve ciltte iritasyonu önler.",
+      "Etkili parfüme sahiptir."
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Fakir STEEL",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Paslanmaz çelik yüzey parlatıcı. Tüm paslanmaz çelik ve inoks yüzeyleri çizmeden kolayca temizler, ilk günkü parlaklığına kavuşturur.",
+    "meta": "500 ml · 32000125",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 25",
+    "code": "32000125",
+    "imageUrl": "assets/NILCO_25_FAKIR_STEEL.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "Genel Alan Hijyeni",
+    "variant": "500 ml",
+    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 25",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [
+      "32000125"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "PASLANMAZ ÇELİK YÜZEY PARLATICI"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "1-3 ml = 1 m 2 Yüzeye direkt püskürtülür."
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "500ml/410 g PE Şişe"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000125 (12x500 ml Koli)"
+      }
+    ],
+    "features": [
+      "Tüm paslanmaz çelik ve inoks yüzeyleri çizmeden kolayca temizler, ilk günkü parlaklığına kavuşturur.",
+      "Tüm paslanmaz çelik yüzeylerde hoş bir koku bırakır.",
+      "Fakir Paslanmaz Çelik Yüzey Parlatıcıyı hergün güvenle kullanabilirsiniz.",
+      "Paslanmaz çelik tencere ve tavalar, inoks davlumbazlar, mutfak eşyaları, buzdolabı ve fırın gibi yüzeylerde kullanılır."
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Fakir CLIMAX",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Klima temizleyici. Güçlü kir ve yağ sökücü formülüyle gövde plastiği, havalandırma filtreleri, ısı değişim elemanları (klima, iç ve dış üniteleri) üzerinde biriken, filtreleri tıkayan yağlı kirleri ve tozları etkili bir şekilde temizler.",
+    "meta": "pH 10–12 · 500 ml / 5 L · 32000151",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 25",
+    "code": "32000151",
+    "imageUrl": "assets/NILCO_25_FAKIR_CLIMAX.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "Genel Alan Hijyeni",
+    "variant": "500 ml / 5 L",
+    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 25",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [
+      "32000151"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "KLİMA TEMİZLEYİCİ"
+      },
+      {
+        "Özellik": "pH (%1 çözelti)",
+        "Değer": "10–12"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Yüzeye direkt püskürtülür."
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "500 ml/515 g PE Şişe · 5 L/5,2 kg PE Bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000151 (12x500 ml Koli)"
+      }
+    ],
+    "features": [
+      "Güçlü kir ve yağ sökücü formülüyle gövde plastiği, havalandırma filtreleri, ısı değişim elemanları (klima, iç ve dış üniteleri) üzerinde biriken, filtreleri tıkayan yağlı kirleri ve tozları etkili bir şekilde temizler.",
+      "Tıkanmış ve kirli filtreler havanın akışını engelleyerek filtre edilmesini önler, odaların kirlenmesine ve hava geçen boruların etrafının lekelenmesine neden olurlar.",
+      "Düzenli olarak Nilco Cool Clean ile yapılan temizlik, ekipmanların korunmasını ve verimli çalışmasını sağlar."
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Fakir OXY POWER",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Leke sökücü. Halı ve döşemelerde oluşan lekelerde köpüklü yapısı ve üstün formülü ile mükemmel sonuç verir.",
+    "meta": "pH 3,5–4,5 · 500 ml · 32000132",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 26",
+    "code": "32000132",
+    "imageUrl": "assets/NILCO_26_FAKIR_OXY_POWER.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "Genel Alan Hijyeni",
+    "variant": "500 ml",
+    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 26",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [
+      "32000132"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "LEKE SÖKÜCÜ"
+      },
+      {
+        "Özellik": "pH (%1 çözelti)",
+        "Değer": "3,5–4,5"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Ürün direkt kullanılır."
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "500 ml/510 g PE Şişe"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000132 (12x500 ml Koli)"
+      }
+    ],
+    "features": [
+      "Halı ve döşemelerde oluşan lekelerde köpüklü yapısı ve üstün formülü ile mükemmel sonuç verir.",
+      "Özel formülü ile halı ve döşemeler üzerinde oluşan lekeleri anında temizler.",
+      "Köpüklü yapısı ile halı ve döşemelerde leke üzerine çok daha iyi nüfuz ederek lekenin mükemmel bir şekilde temizlenmesini sağlar.",
+      "Halı ve döşemelere zarar vermeden etkili temizlik sağlar."
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "PARADISE",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Çok amaçlı kalıcı parfüm. Çamaşırlarınızda ve evinizde kalıcı ferahlık ve hoş bir koku sağlar.",
+    "meta": "pH 6,5–7,5 · 800 ml / 5 L · 32001578 / 32001649",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 26",
+    "code": "32001578 / 32001649",
+    "imageUrl": "assets/NILCO_26_PARADISE.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "Genel Alan Hijyeni",
+    "variant": "800 ml / 5 L",
+    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 26",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [
+      "32001578",
+      "32001649"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "ÇOK AMAÇLI KALICI PARFÜM"
+      },
+      {
+        "Özellik": "pH (%1 çözelti)",
+        "Değer": "6,5–7,5"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Ürün direkt kullanılır."
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml/768 g PE Şişe · 5L/4,85 kg PE Bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001578 (6x800 ml Koli) · 32001649 (4x5 L Koli)"
+      }
+    ],
+    "features": [
+      "Çamaşırlarınızda ve evinizde kalıcı ferahlık ve hoş bir koku sağlar.",
+      "Kumaş döşemeli mobilya, perde, halı, yatak örtüsü ve çamaşır gibi kumaş yüzeylerde kullanılabilir."
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Konsantre Elde Bulaşık Deterjanı Dispenseri",
+    "brand": "NILCO",
+    "cat": "Dispenserler",
+    "desc": "FIX POWER konsantre elde bulaşık deterjanını doğrudan evyeye veren, su hattı bağlantısı gerektirmeyen dozaj dispenseri.",
+    "meta": "Değişken dozaj 5–30 ml · FIX POWER 700 ml kartuş / 2 L ile",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 13",
+    "code": "",
+    "imageUrl": "assets/NILCO_13_KONSANTRE_ELDE_BULASIK_DETERJANI_DISPENSERI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 13",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Kurulum anında seçilebilen değişken dozaj (5–30 ml)",
+      "Tüm oranlarda hassas dozaj",
+      "Hareketli boşaltım musluğu sayesinde tava ve tencere çarpmasına karşı dayanıklı",
+      "Klora karşı dayanıklı",
+      "Konsantre deterjan sayesinde depolama alanında avantaj",
+      "2 L Fix Power konsantre elde bulaşık deterjanı ile kullanıma uygun"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kullanılan ürün",
+        "Değer": "FIX POWER konsantre elde bulaşık deterjanı"
+      },
+      {
+        "Özellik": "Dozaj aralığı",
+        "Değer": "5–30 ml (kurulumda seçilir)"
+      },
+      {
+        "Özellik": "Bağlantı",
+        "Değer": "Su hattı gerektirmez"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Foam Sprey Ünitesi",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Köpüklü temizlik ürünlerinin yüzeylere köpük olarak uygulanması için duvara monte sprey ünitesi.",
+    "meta": "Köpüklü yıkama sistemleri",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 14",
+    "code": "",
+    "imageUrl": "assets/NILCO_14_FOAM_SPREY_UNITESI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 14",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Gıda hijyeni ve köpüklü yıkama uygulamaları için",
+      "Duvara monte kullanım",
+      "Hortum ve tabanca ile köpük uygulaması"
+    ],
+    "specs": [
+      {
+        "Özellik": "Uygulama",
+        "Değer": "Köpüklü yıkama sistemleri"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Düşük Basınç Mobil Köpük Jeneratörü",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Tekerlekli, düşük basınçla çalışan taşınabilir köpük jeneratörü.",
+    "meta": "Mobil köpük uygulama ekipmanı",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 14",
+    "code": "",
+    "imageUrl": "assets/NILCO_14_DUSUK_BASINC_MOBIL_KOPUK_JENERATORU.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 14",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Tekerlekli taşınabilir gövde",
+      "Düşük basınçla köpük uygulaması",
+      "Gıda üretim alanlarında köpüklü temizlik için"
+    ],
+    "specs": [
+      {
+        "Özellik": "Uygulama",
+        "Değer": "Köpüklü yıkama sistemleri"
+      },
+      {
+        "Özellik": "Tip",
+        "Değer": "Mobil, düşük basınç"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco İletkenlik Kontrol Transmitter ve Sensörü",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Yıkama çözeltisinin iletkenliğini ölçerek dozajı otomatik ayarlayan kontrol ünitesi ve sensörleri.",
+    "meta": "Otomatik dozaj ayarı · CIP ve makine yıkama sistemleri",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 14",
+    "code": "",
+    "imageUrl": "assets/NILCO_14_ILETKENLIK_KONTROL_TRANSMITTER_VE_SENSORU.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 14",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "İletkenlik ölçümüyle otomatik dozaj ayarı",
+      "CIP ve yüksek kapasiteli yıkama sistemleri ile kullanım"
+    ],
+    "specs": [
+      {
+        "Özellik": "Uygulama",
+        "Değer": "CIP sistemleri, yüksek kapasiteli yıkama makineleri"
+      },
+      {
+        "Özellik": "Fonksiyon",
+        "Değer": "Otomatik dozaj ayarı"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Yüksek Kapasiteli Dozaj Pompaları",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Yüksek kapasiteli yıkama makineleri ve CIP sistemleri için deterjan dozaj pompaları.",
+    "meta": "Yıkama makineleri ve CIP deterjan dozajı",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 14",
+    "code": "",
+    "imageUrl": "assets/NILCO_14_YUKSEK_KAPASITELI_DOZAJ_POMPALARI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 14",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Yüksek kapasiteli yıkama makineleri için",
+      "CIP deterjan dozajı",
+      "Farklı pompa tipleri"
+    ],
+    "specs": [
+      {
+        "Özellik": "Uygulama",
+        "Değer": "Yıkama makineleri, CIP sistemleri"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Kartuşlu El Dezenfektanı Dispenseri 700 ml",
+    "brand": "NILCO",
+    "cat": "Dispenserler",
+    "desc": "Tek kullanımlık 700 ml kartuşlarla çalışan, kilitli el dezenfektanı dispenseri.",
+    "meta": "700 ml kartuş · SANİSEPT-H 711 ile",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 18",
+    "code": "",
+    "imageUrl": "assets/NILCO_18_KARTUSLU_EL_DEZENFEKTANI_DISPENSERI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 18",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Tek kullanımlık kartuşlu sistem sayesinde hava geçirmez, kontaminasyona sebebiyet vermez.",
+      "Oldukça dayanıklı malzeme",
+      "Damlatmayan patentli pompa mekanizması",
+      "Hırsızlığı önlemek ve içeriğindeki sabundan emin olmanızı sağlayacak kilitli sistem",
+      "Denetim penceresi sayesinde dolum gerektiğini görebilme"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kartuş hacmi",
+        "Değer": "700 ml"
+      },
+      {
+        "Özellik": "Katalogdaki kartuşlu ürün",
+        "Değer": "SANİSEPT-H 711 (700 ml kartuş)"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Kartuşlu Sıvı Sabun Dispenseri 700 ml",
+    "brand": "NILCO",
+    "cat": "Dispenserler",
+    "desc": "Tek kullanımlık 700 ml kartuşlarla çalışan, kilitli sıvı sabun dispenseri.",
+    "meta": "700 ml kartuş · GALA / HANDY WHITE / HANDFORTE ile",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 18",
+    "code": "",
+    "imageUrl": "assets/NILCO_18_KARTUSLU_SIVI_SABUN_DISPENSERI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 18",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Tek kullanımlık kartuşlu sistem sayesinde hava geçirmez, kontaminasyona sebebiyet vermez.",
+      "Oldukça dayanıklı malzeme",
+      "Damlatmayan patentli pompa mekanizması",
+      "Hırsızlığı önlemek ve içeriğindeki sabundan emin olmanızı sağlayacak kilitli sistem",
+      "Denetim penceresi sayesinde dolum gerektiğini görebilme"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kartuş hacmi",
+        "Değer": "700 ml"
+      },
+      {
+        "Özellik": "Katalogdaki kartuşlu ürünler",
+        "Değer": "GALA · HANDY WHITE · HANDFORTE PLUS 725 (700 ml kartuş)"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Kartuşlu Köpük Sabun Dispenseri 700 ml",
+    "brand": "NILCO",
+    "cat": "Dispenserler",
+    "desc": "Tek kullanımlık 700 ml kartuşlarla çalışan, kilitli köpük sabun dispenseri.",
+    "meta": "700 ml kartuş · HANDY FOAM ile",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 18",
+    "code": "",
+    "imageUrl": "assets/NILCO_18_KARTUSLU_KOPUK_SABUN_DISPENSERI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 18",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Tek kullanımlık kartuşlu sistem sayesinde hava geçirmez, kontaminasyona sebebiyet vermez.",
+      "Oldukça dayanıklı malzeme",
+      "Damlatmayan patentli pompa mekanizması",
+      "Hırsızlığı önlemek ve içeriğindeki sabundan emin olmanızı sağlayacak kilitli sistem",
+      "Denetim penceresi sayesinde dolum gerektiğini görebilme"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kartuş hacmi",
+        "Değer": "700 ml"
+      },
+      {
+        "Özellik": "Katalogdaki kartuşlu ürün",
+        "Değer": "HANDY FOAM (700 ml kartuş)"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Kartuşlu Sensörlü Dispenser",
+    "brand": "NILCO",
+    "cat": "Dispenserler",
+    "desc": "Köpük sabun, sıvı sabun ve dezenfektan kartuşlarıyla kullanılabilen temassız sensörlü dispenser.",
+    "meta": "Köpük / sıvı / dezenfektan · sensörlü",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 18",
+    "code": "",
+    "imageUrl": "assets/NILCO_18_KARTUSLU_SENSORLU_DISPENSER.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 18",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Tek kullanımlık kartuşlu sistem sayesinde hava geçirmez, kontaminasyona sebebiyet vermez.",
+      "Oldukça dayanıklı malzeme",
+      "Damlatmayan patentli pompa mekanizması",
+      "Hırsızlığı önlemek ve içeriğindeki sabundan emin olmanızı sağlayacak kilitli sistem",
+      "Denetim penceresi sayesinde dolum gerektiğini görebilme"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kullanım",
+        "Değer": "Köpük sabun / sıvı sabun / dezenfektan"
+      },
+      {
+        "Özellik": "Çalışma",
+        "Değer": "Sensörlü, temassız"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Kartuşlu Şampuan Dispenseri 350 ml",
+    "brand": "NILCO",
+    "cat": "Dispenserler",
+    "desc": "Otel ve konaklama tesisleri için 350 ml kartuşlu şampuan dispenseri.",
+    "meta": "350 ml kartuş · IVI ile",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 18",
+    "code": "",
+    "imageUrl": "assets/NILCO_18_KARTUSLU_SAMPUAN_DISPENSERI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 18",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Tek kullanımlık kartuşlu sistem sayesinde hava geçirmez, kontaminasyona sebebiyet vermez.",
+      "Oldukça dayanıklı malzeme",
+      "Damlatmayan patentli pompa mekanizması",
+      "Hırsızlığı önlemek ve içeriğindeki sabundan emin olmanızı sağlayacak kilitli sistem",
+      "Denetim penceresi sayesinde dolum gerektiğini görebilme"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kartuş hacmi",
+        "Değer": "350 ml"
+      },
+      {
+        "Özellik": "Katalogdaki kartuşlu ürün",
+        "Değer": "IVI saç ve vücut şampuanı (350 ml kartuş)"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Konsantre Seyreltme Sistemi",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Dört ürüne kadar konsantre temizlik kimyasalını doğru oranda seyrelten, kilitli dolaplı duvar sistemi.",
+    "meta": "Dört ürüne kadar seyreltme · 2 L GREEN MIX ile",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 21",
+    "code": "",
+    "imageUrl": "assets/NILCO_21_KONSANTRE_SEYRELTME_SISTEMI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 21",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Dört ürüne kadar seyreltme",
+      "Kilitli dolap sistemi",
+      "Oteller, hastaneler, okullar gibi günlük temizlik yapılan her işletme için uygun",
+      "Konsantre sistem ile depolama alanında avantaj",
+      "Dörtlü valf teknolojisi ile ürünlerin birbirine karışmasını engeller",
+      "Tek elle kolay kullanım",
+      "2 litrelik GREEN MIX konsantre temizlik kimyasalları ile kullanıma uygun"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kapasite",
+        "Değer": "Dört ürüne kadar"
+      },
+      {
+        "Özellik": "Uyumlu ürünler",
+        "Değer": "GREEN MIX 10 · 20 · 30 · 50 · 100 (2 L)"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Dozaj Kapağı (1 L Konsantreler için)",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Dozaj kapağı ile istenen ölçüde ürün kolayca alınıp yedek şişeye konarak kullanıma hazır ürün elde edilir.",
+    "meta": "1 L GREEN MIX konsantreler için",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 21",
+    "code": "",
+    "imageUrl": "assets/NILCO_21_DOZAJ_KAPAGI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 21",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Hep aynı dozda kullanıma hazır ürün",
+      "Yüksek çalışma güvenliği",
+      "Ambalaj atığının azaltılması",
+      "Su ve enerji tasarrufu"
+    ],
+    "specs": [
+      {
+        "Özellik": "Uyumlu ürünler",
+        "Değer": "GREEN MIX serisi 1 L şişeler"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Nilco Sıvı Sistem Dozaj Üniteleri (Çamaşırhane)",
+    "brand": "NILCO",
+    "cat": "Dozaj Sistemleri",
+    "desc": "Özel ve ticari çamaşırhaneler için uzaktan veri erişimli sıvı deterjan dozaj üniteleri.",
+    "meta": "Çamaşır makineleri için sıvı dozaj · teknik servis desteği",
+    "img": "",
+    "page": "Nilco kataloğu · PDF sayfa 37",
+    "code": "",
+    "imageUrl": "assets/NILCO_37_SIVI_SISTEM_DOZAJ_UNITELERI.jpg",
+    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
+    "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
+    "recordType": "Ekipman",
+    "manufacturer": "NILCO",
+    "productFamily": "Nilco Ekipman",
+    "variant": "Katalogda tek model",
+    "productCodeStatus": "Katalogda ürün kodu verilmemiş",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 37",
+    "sourceFile": "KİMYASAL KATALOG.pdf",
+    "photoStatus": "Üretici görseli (Nilco kataloğu)",
+    "productCodes": [],
+    "features": [
+      "Zaman ve para tasarrufu sağlayan hızlı ve kolay kurulum",
+      "Verimliliği artıran, az bakım gerektiren sağlam tasarım",
+      "Kimyasal, su ve elektrik tüketiminin uzman ekiple azaltılması",
+      "Teknik servis: periyodik kontrol, bakım, yıkama dozajı ve performans takibi",
+      "Her tip çamaşır makinesi için farklı dozaj",
+      "Sabit ya da seçilebilir debili uzun ömürlü pompa motorları",
+      "Tüm kimyasallara uyarlanabilen membran tipleri"
+    ],
+    "specs": [
+      {
+        "Özellik": "Uygulama",
+        "Değer": "Çamaşırhaneler (sıvı sistem)"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Tork Xpressnap® Yüksek Kapasiteli Peçete Dispenseri N4",
+    "brand": "TORK",
+    "cat": "Dispenserler",
+    "desc": "1000 peçete kapasiteli, Signature Line tasarımlı N4 peçete dispenseri.",
+    "meta": "272211 siyah · 622×235×235 mm · Sistem N4",
+    "img": "",
+    "page": "Tork kataloğu · sayfa 15",
+    "code": "272211",
+    "imageUrl": "assets/TORK_15_TORK_XPRESSNAP_YUKSEK_KAPASITELI_PECETE_DISPENSERI.jpg",
+    "sourceUrl": "docs/tork-urun-katalogu.pdf",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "TORK",
+    "productFamily": "Tork Xpressnap",
+    "variant": "Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 15",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
+    "productCodes": [
+      "272211"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "272211"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Siyah"
+      },
+      {
+        "Özellik": "Tasarım ailesi",
+        "Değer": "Signature Line"
+      },
+      {
+        "Özellik": "Malzeme",
+        "Değer": "Plastik"
+      },
+      {
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "622×235×235"
+      },
+      {
+        "Özellik": "Peçete kapasitesi",
+        "Değer": "1000"
+      },
+      {
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Paketleme",
+        "Değer": "Karton"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "N4"
+      }
+    ],
+    "features": [
+      "Yüksek Kapasiteli Xpressnap Peçete Dispenserleri ile %80’e varan tüketim düşüşü",
+      "Farklı dispenser seçimleri",
+      "Daha seyrek dolum, daha az depolama ve nakliye",
+      "Dispenserlerin yüzlerine yerleştirilebilen görsel-reklam ekleme opsiyonu"
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Tork Xpressnap Fit® Tezgah Peçete Dispenseri N14",
+    "brand": "TORK",
+    "cat": "Dispenserler",
+    "desc": "324 peçete kapasiteli, tezgah tipi N14 peçete dispenseri.",
+    "meta": "272901 siyah · 326×121×143 mm · Sistem N14",
+    "img": "",
+    "page": "Tork kataloğu · sayfa 16",
+    "code": "272901",
+    "imageUrl": "assets/TORK_16_TORK_XPRESSNAP_FIT_TEZGAH_PECETE_DISPENSERI.jpg",
+    "sourceUrl": "docs/tork-urun-katalogu.pdf",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "TORK",
+    "productFamily": "Tork Xpressnap Fit",
+    "variant": "Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 16",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
+    "productCodes": [
+      "272901"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "272901"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Siyah"
+      },
+      {
+        "Özellik": "Tasarım ailesi",
+        "Değer": "Signature Line"
+      },
+      {
+        "Özellik": "Malzeme",
+        "Değer": "Plastik"
+      },
+      {
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "326×121×143"
+      },
+      {
+        "Özellik": "Peçete kapasitesi",
+        "Değer": "324"
+      },
+      {
+        "Özellik": "Paket/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "N14"
+      }
+    ],
+    "features": [
+      "Dayanıklı ve kolay temizlenen dispenserler bakım süresini kısaltır, peçeteleri kirlenmeye ve dökülmeye karşı korur",
+      "Kompakt tasarım, konuklar için masada daha fazla alan sağlar",
+      "Peçete envanter alanını %35’e kadar azaltır",
+      "Peçete tekrar dolum süresini %46 oranında azaltır",
+      "Kullanılmadan atılan peçeteleri %50’den fazla oranda azaltır",
+      "Tam boy peçete küçük ayak izli dispensere uyacak şekilde katlanır",
+      "Özel tasarım katlama dispenser tekrar doldurulduktan sonra ilk peçetenin alınmasını kolaylaştırır",
+      "Yeni yaprak gofrajı misafir deneyimini geliştirir ve kolay hatırlanır"
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Tork Reflex Havlu Başlangıç Paketi",
+    "brand": "TORK",
+    "cat": "Dispenserler",
+    "desc": "M4 sistemi için taşınabilir başlangıç paketi.",
+    "meta": "473186 · 238×250×236 mm · Sistem M4",
+    "img": "",
+    "page": "Tork kataloğu · sayfa 17",
+    "code": "473186",
+    "imageUrl": "assets/TORK_17_TORK_REFLEX_HAVLU_BASLANGIC_PAKETI.jpg",
+    "sourceUrl": "docs/tork-urun-katalogu.pdf",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "TORK",
+    "productFamily": "Tork Reflex",
+    "variant": "Mavi/Beyaz",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 17",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
+    "productCodes": [
+      "473186"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "473186"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Mavi/Beyaz"
+      },
+      {
+        "Özellik": "Malzeme",
+        "Değer": "Plastik"
+      },
+      {
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "238×250×236"
+      },
+      {
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "M4"
+      }
+    ],
+    "features": [
+      "Duvara monte ve seyyar dispenser seçenekleri",
+      "Su geçirmez kapakla ıslanma ve kirlenmeye karşı koruma",
+      "Hijyenik kapalı sistem",
+      "ISEGA tarafından gıdaya temas onaylı kağıt"
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Tork Bez Dispenseri – Duvara Monte W4",
+    "brand": "TORK",
+    "cat": "Dispenserler",
+    "desc": "Z katlı nonwoven temizlik bezleri için duvara monte W4 dispenser.",
+    "meta": "654008 kırmızı/siyah · 374×427×206 mm · Sistem W4",
+    "img": "",
+    "page": "Tork kataloğu · sayfa 20",
+    "code": "654008",
+    "imageUrl": "assets/TORK_20_TORK_BEZ_DISPENSERI_W4.jpg",
+    "sourceUrl": "docs/tork-urun-katalogu.pdf",
+    "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "TORK",
+    "productFamily": "Tork Nonwoven",
+    "variant": "Kırmızı/Siyah",
+    "productCodeStatus": "Ürün kodları Tork kataloğundan doğrulandı",
+    "sourcePage": "Tork kataloğu · sayfa 20",
+    "sourceFile": "Tork Ürün Katalogu.pdf",
+    "photoStatus": "Üretici görseli (Tork kataloğu)",
+    "productCodes": [
+      "654008"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "654008"
+      },
+      {
+        "Özellik": "Renk",
+        "Değer": "Kırmızı/Siyah"
+      },
+      {
+        "Özellik": "Malzeme",
+        "Değer": "Plastik"
+      },
+      {
+        "Özellik": "Ölçü (Y×G×E, mm)",
+        "Değer": "374×427×206"
+      },
+      {
+        "Özellik": "Adet/koli",
+        "Değer": "1"
+      },
+      {
+        "Özellik": "Sistem kodu",
+        "Değer": "W4"
+      }
+    ],
+    "features": [
+      "Selülöz ve sentetik liflerin bileşimi ile elde edilen, dayanıklı, tekrar tekrar yıkanabilen, bir süre kullanılıp atılan, kir ve yağı temizleyebilen, kullanımda kopmayan sağlam dokuya sahip çok amaçlı nonwoven temizlik bezleri",
+      "Üstün mukavemet, emiş ve temizlik gücü",
+      "Tork Nonwoven bezler patentli foam-spun teknoloji ile üretilmiş olup exelCLEAN olarak adlandırılan yüksek temizlik verimliliğini sunar",
+      "Çok kullanımlı nonwoven bezler, tek kullanımlık kağıtlara kıyasla daha yüksek mukavemet, daha üstün temizlik ve emiş gücü sunar",
+      "Gün içinde sadece elde yıkanıp tekrar kullanılabilen ve gün sonunda atılan nonwoven temizlik bezleri bu sayede hem bakteri oluşumunu önler ve hijyeniktir, hem de sürekli yıkanıp kullanılan tekstil bezler için harcayacağınız deterjan, enerji ve işgücünden sizi kurtarır",
+      "Nonwoven bezler, tekstil artığı bezlerin yol açabileceği parça bırakma ve bulaşma riskini hijyenik standartlarda bir ürün sunarak minimize eder",
+      "Horeca, gıda, ilaç, sağlık, otomotiv gibi endüstrilerin tüm ihtiyaçlarına uygun farklı fiziksel özelliklerde çok amaçlı ürünlerdir",
+      "ISEGA tarafından gıdaya temas onaylı"
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Kiehl Parketto-clean Konzentrat",
+    "brand": "KIEHL",
+    "cat": "Genel Temizlik",
+    "desc": "Parke, ahşap masa, ahşap dolap ve raflar için konsantre temizleyici.",
+    "meta": "1 L konsantre · şişeli ve kovalı temizlikte 1:320",
+    "img": "",
+    "page": "3A WC Sarf tanıtımı · sayfa 15",
+    "code": "",
+    "imageUrl": "assets/KIEHL_15_PARKETTO_CLEAN_KONZENTRAT.jpg",
+    "sourceUrl": "docs/3a-wc-sarf-tanitim.pdf",
+    "imageNote": "3A tanıtım dosyasındaki üretici ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "KIEHL",
+    "productFamily": "Kiehl Konsantre",
+    "variant": "3A tanıtımında gösterilen ambalajlar",
+    "productCodeStatus": "Tanıtımda ürün kodu verilmemiş",
+    "sourcePage": "3A WC Sarf tanıtımı · sayfa 15",
+    "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
+    "photoStatus": "Üretici görseli (3A tanıtımı)",
+    "productCodes": [],
+    "features": [
+      "Konsantre parke, ahşap masa, ahşap dolap ve raf temizleyici",
+      "Şişeli ve kovalı temizlikte 1:320 kullanım oranı",
+      "EU Ecolabel"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kullanım alanı",
+        "Değer": "Parke, ahşap masa, dolap ve raf"
+      },
+      {
+        "Özellik": "Kullanım oranı",
+        "Değer": "Şişeli ve kovalı temizlikte 1:320"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1 L dozaj şişesi"
+      },
+      {
+        "Özellik": "Sertifika",
+        "Değer": "EU Ecolabel"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Kiehl SanEco Konzentrat",
+    "brand": "KIEHL",
+    "cat": "Genel Temizlik",
+    "desc": "Duşakabin, küvet, armatür, lavabo, derz ve fayans temizliği için konsantre sanitasyon temizleyicisi.",
+    "meta": "Konsantre · şişeli ve kovalı temizlikte 8:100",
+    "img": "",
+    "page": "3A WC Sarf tanıtımı · sayfa 16",
+    "code": "",
+    "imageUrl": "assets/KIEHL_16_SANECO_KONZENTRAT.jpg",
+    "sourceUrl": "docs/3a-wc-sarf-tanitim.pdf",
+    "imageNote": "3A tanıtım dosyasındaki üretici ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "KIEHL",
+    "productFamily": "Kiehl Konsantre",
+    "variant": "3A tanıtımında gösterilen ambalajlar",
+    "productCodeStatus": "Tanıtımda ürün kodu verilmemiş",
+    "sourcePage": "3A WC Sarf tanıtımı · sayfa 16",
+    "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
+    "photoStatus": "Üretici görseli (3A tanıtımı)",
+    "productCodes": [],
+    "features": [
+      "Duşakabin temizliği",
+      "Küvet ve duş teknesi temizliği",
+      "Armatür ve lavabo temizliği",
+      "Derz ve fayans temizliği",
+      "Şişeli ve kovalı temizlikte 8:100 kullanım oranı",
+      "EU Ecolabel"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kullanım alanı",
+        "Değer": "Banyo ve ıslak hacimler"
+      },
+      {
+        "Özellik": "Kullanım oranı",
+        "Değer": "Şişeli ve kovalı temizlikte 8:100"
+      },
+      {
+        "Özellik": "Sertifika",
+        "Değer": "EU Ecolabel"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
+  },
+  {
+    "name": "Kiehl Econa-Konzentrat",
+    "brand": "KIEHL",
+    "cat": "Genel Temizlik",
+    "desc": "Yüzey, zemin, otomat makine ve cam temizliğinde kullanılan çok amaçlı konsantre temizleyici.",
+    "meta": "1 L / 10 L / 25 ml poşet · 1:320",
+    "img": "",
+    "page": "3A WC Sarf tanıtımı · sayfa 17",
+    "code": "",
+    "imageUrl": "assets/KIEHL_17_ECONA_KONZENTRAT.jpg",
+    "sourceUrl": "docs/3a-wc-sarf-tanitim.pdf",
+    "imageNote": "3A tanıtım dosyasındaki üretici ürün fotoğrafından hazırlanmıştır.",
+    "recordType": "Ürün",
+    "manufacturer": "KIEHL",
+    "productFamily": "Kiehl Konsantre",
+    "variant": "3A tanıtımında gösterilen ambalajlar",
+    "productCodeStatus": "Tanıtımda ürün kodu verilmemiş",
+    "sourcePage": "3A WC Sarf tanıtımı · sayfa 17",
+    "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
+    "photoStatus": "Üretici görseli (3A tanıtımı)",
+    "productCodes": [],
+    "features": [
+      "Yüzey temizleyici",
+      "Otomat makine deterjanı",
+      "Genel temizlik",
+      "Cilalı yüzey bakımı",
+      "Cam ve parlak yüzey temizleyici",
+      "Kovalı ve otomat makine temizliğinde 1:320 kullanım oranı",
+      "EU Ecolabel"
+    ],
+    "specs": [
+      {
+        "Özellik": "Kullanım alanı",
+        "Değer": "Yüzey, zemin, cam, otomat makine"
+      },
+      {
+        "Özellik": "Kullanım oranı",
+        "Değer": "Kovalı temizlikte 1:320 · Otomat makinede 1:320"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "10 L bidon · 1 L dozaj şişesi · 25 ml poşet"
+      },
+      {
+        "Özellik": "Sertifika",
+        "Değer": "EU Ecolabel"
+      }
+    ],
+    "addedFrom": "Katalog karşılaştırması · 28 Kasım 2026"
   }
 ]

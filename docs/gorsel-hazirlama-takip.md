@@ -47,3 +47,24 @@ Bu dosya yalnızca yapılan işleri kaydeder; arka planda otomatik ilerleme sağ
   - Xpressnap Fit Masaüstü Peçete Dispenseri ve Xpressnap Dispenser Peçete: kenardaki kırıntı ve çizgiler temizlendi.
 - Otel: Misafir Sabunu (turuncu daire parçası) ve Duş Bonesi (sağ kenardaki parça) görselleri temizlendi.
 - Kullanılmayan 9 eski görsel dosyası silindi.
+
+## Katalog karşılaştırması ve e-katalog görselleri — 28 Kasım 2026
+Kaynaklar: `docs/nilco-kimyasal-katalog.pdf`, `docs/tork-urun-katalogu.pdf`, `docs/3a-wc-sarf-tanitim.pdf`.
+
+### Bilgi düzeltmeleri
+- Nilco: 97 ürünün pH, ambalaj, ürün kodu, dozaj ve sayfa bilgileri katalogla eşitlendi. Her ürüne teknik tablo (`specs`) ve katalog açıklaması (`features`) eklendi.
+  - Yanlış sayfa numaraları düzeltildi (ör. LUNA/RELAX/SANİSEPT 18→17, GREEN MIX 21→20, ACTIVE/WC CLEANER/SANIPUR 26→24, Tekstil ürünleri 29/33/34→31/35/36).
+  - Eksik kodlar eklendi: CORVET 32001158, BANEX 32001452/32001647, GLASS 32001628/32001629, WOOD CLEAN 32000104, MIN KREM 32001693/32000103, DRY FOAM 32000100, LUNA 32001831, RELAX 32001836, IVI, SANİSEPT-H 711 (8 kod), GREEN MIX 10–50, HANDFORTE PLUS 725 (32002183).
+- Tork: 50 ürünün kod, ölçü, renk, kalite, koli adedi ve sistem kodları katalog tablolarından yeniden yazıldı; sayfa özellik maddeleri eklendi.
+  - Ad düzeltmeleri: Xpressnap N4 dispenser "Tezgahüstü", W1 dispenserler "Endüstriyel Havlu Dispenseri", S4 "Sabun Dispenseri", Nonwoven "Düşük Hav".
+- Katalogun kendisinde görülen tutarsızlıklar (değiştirilmedi): LIME ve BLEACH aynı kodu (32001651) taşıyor; MUPO ve LS 408 iki ambalaja tek kod veriyor; Masaüstü Z katlı dispenser siyah (552208) ölçüsü beyazdan farklı yazılmış.
+
+### Eklenen ürünler (26)
+- Nilco kimyasal: FOAMIX HEAVY 206, GALA, Fakir STEEL, Fakir CLIMAX, Fakir OXY POWER, PARADISE.
+- Nilco ekipman: Konsantre Elde Bulaşık Deterjanı Dispenseri, Foam Sprey Ünitesi, Düşük Basınç Mobil Köpük Jeneratörü, İletkenlik Kontrol Transmitter ve Sensörü, Yüksek Kapasiteli Dozaj Pompaları, Kartuşlu El Dezenfektanı / Sıvı Sabun / Köpük Sabun / Sensörlü / Şampuan Dispenserleri, Konsantre Seyreltme Sistemi, Dozaj Kapağı, Sıvı Sistem Dozaj Üniteleri. Yeni kategori: "Dozaj Sistemleri" (Dispenser Sistemleri filtresinde).
+- Tork: Xpressnap Yüksek Kapasiteli Peçete Dispenseri (272211), Xpressnap Fit Tezgah Peçete Dispenseri (272901), Reflex Havlu Başlangıç Paketi (473186), Bez Dispenseri W4 (654008).
+- Kiehl: Parketto-clean Konzentrat, SanEco Konzentrat, Econa-Konzentrat.
+
+### Görseller
+- Temsili görsel kullanan 15 Tork ürünü katalogdaki gerçek ürün fotoğrafıyla değiştirildi (Peakserve, Mini Jumbo, Katlamalı, İçten Çekmeli, Silme Kağıdı Plus, Reflex Havlu, 50 L çöp kovası, klozet örtüsü ve 7 sabun/şampuan kartuşu).
+- Tüm ürün görselleri e-katalog standardına getirildi: 1500×1500 kare, beyaz zemin, ürün ortalı (~%86 doluluk), yumuşak zemin gölgesi; küçük kaynaklar Real-ESRGAN x2 ile büyütüldü, rembg (isnet) ile arka plan ayıklandı, hafif renk/netlik düzeltmesi yapıldı. Dosya adları korunduğu için JSON yolları değişmedi.
