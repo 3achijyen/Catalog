@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>3A Hijyen | Yönetici paneli</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/admin.css?v=2">
+</head>
+<body>
+
+<!-- giriş -->
+<main class="login" id="loginView" hidden>
+  <form class="login-card" id="loginForm" autocomplete="on">
+    <div class="logo"><b>3A</b><span>ENDÜSTRİYEL HİJYEN<br>PAZARLAMA SAN. VE TİC. A.Ş.</span></div>
+    <h1>Yönetici girişi</h1>
+    <label>Kullanıcı adı<input id="lUser" name="username" autocomplete="username" required></label>
+    <label>Şifre<input id="lPass" name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit" id="lBtn">Giriş yap</button>
+    <p class="err" id="lErr" role="alert"></p>
+    <a class="back" href="./">← Kataloğa dön</a>
+  </form>
+</main>
+
+<!-- panel -->
+<div class="app" id="appView" hidden>
+  <header class="top">
+    <a class="logo" href="./" title="Kataloğu aç"><b>3A</b><span>YÖNETİCİ<br>PANELİ</span></a>
+    <div class="top-actions">
+      <button class="btn ghost sm" id="refresh">Yenile</button>
+      <button class="btn ghost sm" id="logout">Çıkış</button>
+    </div>
+  </header>
+
+  <section class="list-view" id="listView">
+    <div class="list-head">
+      <div><span class="kicker">Gelen talepler</span><h1>Teklif talepleri</h1></div>
+      <input class="search" id="search" type="search" placeholder="Müşteri, telefon veya talep no ara" aria-label="Talep ara">
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="Duruma göre süz"></div>
+    <div class="table-box">
+      <table class="qtable">
+        <thead><tr><th>Talep no</th><th>Tarih</th><th>Müşteri</th><th>İletişim</th><th class="r">Kalem</th><th class="r">Tutar</th><th>Durum</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="empty" id="empty" hidden></p>
+    </div>
+  </section>
+
+  <section class="detail-view" id="detailView" hidden>
+    <button class="btn ghost sm" id="backList">← Tüm talepler</button>
+    <div id="detail"></div>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/config.js?v=42"></script>
+<script src="assets/quote-pdf.js?v=42"></script>
+<script src="assets/admin.js?v=2"></script>
+</body>
+</html>

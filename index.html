@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=41">
+<link rel="stylesheet" href="style.css?v=42">
 </head>
 <body>
 <header class="nav" id="nav">
@@ -133,9 +133,12 @@
   <div class="basket-form" id="basketForm">
     <div class="form-row"><input id="customerName" placeholder="Ad soyad / firma" autocomplete="organization"><input id="customerContact" placeholder="Telefon veya e-posta" autocomplete="tel"></div>
     <textarea id="customerNote" placeholder="Teslimat yeri, kullanım alanı veya ek not"></textarea>
+    <input id="hpField" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="web sitesi">
+    <div class="sent-box" id="sentBox" hidden role="status"><b>Talebiniz alındı.</b> Talep no: <span id="sentId"></span>. Fiyat teklifimizi en kısa sürede size iletiyoruz.</div>
     <div class="send-row">
+      <button class="btn primary big" id="submitQuote" hidden>Teklif talebini gönder</button>
       <button class="btn wa" id="sendWa" hidden>WhatsApp ile PDF gönder</button>
-      <button class="btn primary" id="pdfQuote">Teklif PDF'i oluştur</button>
+      <button class="btn ghost" id="pdfQuote">PDF indir</button>
       <button class="btn ghost" id="sendMail">E-posta ile gönder</button>
       <button class="btn ghost" id="copyQuote">Metni kopyala</button>
     </div>
@@ -144,6 +147,8 @@
 </div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=41"></script>
+<script src="assets/config.js?v=42"></script>
+<script src="assets/quote-pdf.js?v=42"></script>
+<script src="app.js?v=42"></script>
 </body>
 </html>
