@@ -2,25 +2,37 @@
 
 Son güncelleme: 28 Kasım 2026
 
-## Kapsam
-- Katalogdaki ürün sayısı: 164
-- Kaynak PDF: 3
-- PDF'lerden çıkarılan gömülü görsel: 475
-- Hedef çıktı: ürün başına doğrulanmış fotoğraf, 16:9 kadraj, tek ZIP paketi
+## Katalog envanteri
+- Ürün sayısı: 164
+- Nilco: 98
+- Tork: 50
+- 3A / diğer markalar: 16
+- Ürün görseli URL alanı dolu: 163
+- Doğrudan HTTP(S) görsel URL'si olan: 46
+- Temsili konsept SVG kullanan: 107
+- Yerel assets yoluna işaret eden: 117 (bu yolların bir bölümü mevcut depoda yok)
+- Görsel URL'si olmayan: 1
 
-## Gerçek durum
+## Bu oturumda yapılan
+- Katalog JSON'ları ve 164 ürünün görsel alanları incelendi.
+- Nilco ve Tork üretici kaynaklarında ürün görselleri için web araştırması yapıldı.
+- `app.js` içindeki boş `img()` ve `productImage()` fonksiyonları düzeltildi.
+- Doğrudan doğrulanabilir HTTP(S) görsel URL'leri ve mevcut Tork görsel override'ları artık ürün kartında, detay penceresinde ve teklif listesinde gösteriliyor.
+- Görsel URL'si bulunmayan veya konsept SVG kullanan ürünlerde sahte ürün fotoğrafı yerine açık eksik-görsel mesajı gösteriliyor.
+
+## Aşamalar
 
 | Aşama | Durum |
 |---|---|
-| Kaynak PDF'lere erişim | Tamamlandı |
-| PDF'lerden gömülü görselleri çıkarma | Tamamlandı (475 dosya) |
-| Görselleri ürün fotoğrafı / logo / sayfa öğesi olarak sınıflandırma | Bekliyor |
-| 164 ürünle fotoğraf eşleştirmesi | Bekliyor |
-| Ürün fotoğraflarını 16:9 düzenleme | Bekliyor |
-| Ambalaj üzerindeki yazıları koruma kontrolü | Bekliyor |
-| ZIP paketini oluşturma ve doğrulama | Bekliyor |
+| 164 ürünün marka/kategori/görsel alanı denetimi | Tamamlandı |
+| Görsel gösterim fonksiyonunun onarılması | Tamamlandı |
+| Mevcut doğrudan ürün fotoğrafı URL'lerinin arayüzde gösterilmesi | Kodlandı |
+| 107 konsept görsel için gerçek ürün fotoğrafı bulma | Devam edecek |
+| 164 ürünün tamamında tekil fotoğraf doğrulaması | Bekliyor |
+| Fotoğrafları `assets/` klasörüne indirip yerelleştirme | Bekliyor |
+| Tüm görselleri arayüzde son kontrol | Bekliyor |
 
-## Önemli not
-475 dosyanın tamamı ürün fotoğrafı değildir. Ürün fotoğrafı olduğu ve ilgili ürünle eşleştiği doğrulanmayan görseller kullanılmayacaktır. Kaynak PDF'lerde özgün fotoğrafı bulunmayan ürünler eksik olarak raporlanacaktır.
+## Kaynak ve kalite notu
+Ürün adıyla eşleşmesi doğrulanmayan benzer ürün fotoğrafı kullanılmayacaktır. Üretici/marka kaynağı önceliklidir. Ürün fotoğrafı bulunamayan ürünler açıkça eksik olarak işaretlenecektir. Şu anki depoda `Assets` adlı boş bir dosya bulunuyor; henüz 164 görselin yer aldığı bir assets klasörü mevcut değil.
 
-Bu dosya bir ilerleme kaydıdır; işlem arka planda otomatik olarak sürmez. Her gerçek çalışma oturumundan sonra durum güncellenmelidir.
+Bu takip dosyası yalnızca gerçekten yapılan işlemleri kaydeder; arka planda otomatik ilerleme sağlamaz.
