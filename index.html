@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=40">
+<link rel="stylesheet" href="style.css?v=41">
 </head>
 <body>
 <header class="nav" id="nav">
@@ -99,7 +99,8 @@
         <p>Ürünleri teklif listenize ekleyin, adetleri yazın ve tek tıkla bize gönderin. Fiyat ve teslimat bilgisiyle size dönüş yapalım.</p>
       </div>
       <div class="contact-card">
-        <a class="c-line" href="tel:+903229994622"><span>Telefon</span><b>0 (322) 999 46 22</b></a>
+        <a class="c-line" href="tel:+905442350549"><span>Telefon</span><b>0544 235 05 49</b></a>
+        <a class="c-line" href="https://wa.me/905442350549" target="_blank" rel="noopener"><span>WhatsApp</span><b>0544 235 05 49</b></a>
         <a class="c-line" href="mailto:info@3ahijyen.com"><span>E-posta</span><b>info@3ahijyen.com</b></a>
         <a class="c-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=37.0201,35.2581176" target="_blank" rel="noopener"><span>Adres</span><b>Gürselpaşa Mah. A. Yaşar Bayboğan Cd. Akgül 15 Sitesi E Blok, 01200 Seyhan / Adana</b></a>
         <button class="btn primary full" id="contactQuote">Teklif listemi aç</button>
@@ -117,7 +118,7 @@
     <a class="logo" href="#home"><b>3A</b><span>ENDÜSTRİYEL HİJYEN<br>PAZARLAMA SAN. VE TİC. A.Ş.</span></a>
     <div><b>Ürün grupları</b><a href="#catalog" data-group="Kimyasal Ürünler">Temizlik kimyasalları</a><a href="#catalog" data-group="Kağıt ve WC Sarf">Kağıt ve WC sarf</a><a href="#catalog" data-group="Dispenser ve Dozaj">Dispenser ve dozaj</a><a href="#catalog" data-group="Temizlik Ekipmanları">Temizlik ekipmanları</a><a href="#catalog" data-group="Otel ve Buklet">Otel ve buklet</a></div>
     <div><b>Katalog</b><a href="#rows">Keşfet</a><a href="#catalog">Tüm ürünler</a><a href="#contact">Teklif al</a></div>
-    <div><b>İletişim</b><a href="tel:+903229994622">0 (322) 999 46 22</a><a href="mailto:info@3ahijyen.com">info@3ahijyen.com</a></div>
+    <div><b>İletişim</b><a href="tel:+905442350549">0544 235 05 49</a><a href="https://wa.me/905442350549" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:info@3ahijyen.com">info@3ahijyen.com</a></div>
   </div>
   <div class="wrap copy"><span>© <span id="year">2026</span> 3A Endüstriyel Hijyen Pazarlama Sanayi ve Ticaret A.Ş.</span><span>Tüm ürünler stokta, satışa hazır.</span></div>
 </footer>
@@ -133,15 +134,16 @@
     <div class="form-row"><input id="customerName" placeholder="Ad soyad / firma" autocomplete="organization"><input id="customerContact" placeholder="Telefon veya e-posta" autocomplete="tel"></div>
     <textarea id="customerNote" placeholder="Teslimat yeri, kullanım alanı veya ek not"></textarea>
     <div class="send-row">
-      <button class="btn primary" id="sendMail">E-posta ile gönder</button>
-      <button class="btn wa" id="sendWa" hidden>WhatsApp ile gönder</button>
+      <button class="btn wa" id="sendWa" hidden>WhatsApp ile PDF gönder</button>
+      <button class="btn primary" id="pdfQuote">Teklif PDF'i oluştur</button>
+      <button class="btn ghost" id="sendMail">E-posta ile gönder</button>
       <button class="btn ghost" id="copyQuote">Metni kopyala</button>
     </div>
-    <small id="sendNote">E-posta uygulamanız teklif metni hazır şekilde açılır; göndermeniz yeterli.</small>
+    <small id="sendNote">"WhatsApp ile PDF gönder" teklif PDF'inizi indirir ve 0544 235 05 49 ile WhatsApp sohbetini liste metniyle açar. İndirilen PDF'i ataç simgesiyle ekleyip gönderin.</small>
   </div>
 </div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=39"></script>
+<script src="app.js?v=41"></script>
 </body>
 </html>

@@ -2,8 +2,11 @@
 /* 3A Hijyen dijital katalog */
 const CONFIG = {
   email: 'info@3ahijyen.com',
-  whatsapp: '', // ör. '905xxxxxxxxx' — doldurulursa "WhatsApp ile gönder" düğmesi görünür
-  dataVersion: '39'
+  whatsapp: '905442350549', // teklifler bu WhatsApp numarasına gider
+  phone: '0544 235 05 49',
+  address: 'Gürselpaşa Mah. A. Yaşar Bayboğan Cd. Akgül 15 Sitesi E Blok, 01200 Seyhan / Adana',
+  site: '3achijyen.github.io/Catalog',
+  dataVersion: '41'
 };
 
 const GROUPS = {
@@ -316,7 +319,140 @@ $('sendMail').addEventListener('click', () => {
   if (!basket.length) return;
   location.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('Teklif talebi - ' + ($('customerName').value.trim() || 'dijital katalog')) + '&body=' + encodeURIComponent(quoteText());
 });
-if (CONFIG.whatsapp) { $('sendWa').hidden = false; $('sendWa').addEventListener('click', () => window.open('https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(quoteText()), '_blank', 'noopener')); }
+/* ---------- teklif PDF ---------- */
+let pdfLib = null;
+function loadScript(src) {
+  return new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = src; sc.onload = res; sc.onerror = () => rej(new Error('script')); document.head.appendChild(sc); });
+}
+async function fontB64(url) {
+  const buf = await (await fetch(url)).arrayBuffer(), b = new Uint8Array(buf);
+  let bin = ''; for (let k = 0; k < b.length; k += 0x8000) bin += String.fromCharCode.apply(null, b.subarray(k, k + 0x8000));
+  return btoa(bin);
+}
+async function pdfKit() {
+  if (pdfLib) return pdfLib;
+  if (!window.jspdf) await loadScript('assets/vendor/jspdf.umd.min.js');
+  const [reg, bold] = await Promise.all([fontB64('assets/fonts/DMSans-Regular.ttf'), fontB64('assets/fonts/DMSans-Bold.ttf')]);
+  pdfLib = { jsPDF: window.jspdf.jsPDF, reg, bold };
+  return pdfLib;
+}
+function thumb(p) {
+  return new Promise(res => {
+    const src = imgSrc(p); if (!src) return res(null);
+    const im = new Image();
+    im.onload = () => { try { const c = document.createElement('canvas'); c.width = c.height = 160; const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, 160, 160); const r = Math.min(160 / im.naturalWidth, 160 / im.naturalHeight); const w = im.naturalWidth * r, h = im.naturalHeight * r; g.drawImage(im, (160 - w) / 2, (160 - h) / 2, w, h); res(c.toDataURL('image/jpeg', 0.82)); } catch (e) { res(null); } };
+    im.onerror = () => res(null); im.src = src;
+  });
+}
+function quoteStamp() {
+  const d = new Date(), z = n => String(n).padStart(2, '0');
+  return { date: z(d.getDate()) + '.' + z(d.getMonth() + 1) + '.' + d.getFullYear() + ' ' + z(d.getHours()) + ':' + z(d.getMinutes()), id: 'T' + d.getFullYear() + z(d.getMonth() + 1) + z(d.getDate()) + '-' + z(d.getHours()) + z(d.getMinutes()) };
+}
+async function buildQuotePdf() {
+  const { jsPDF, reg, bold } = await pdfKit();
+  const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+  doc.addFileToVFS('DMSans-Regular.ttf', reg); doc.addFont('DMSans-Regular.ttf', 'DM', 'normal');
+  doc.addFileToVFS('DMSans-Bold.ttf', bold); doc.addFont('DMSans-Bold.ttf', 'DM', 'bold');
+  const W = 210, H = 297, M = 16, ink = [10, 14, 19], orange = [244, 122, 11], muted = [96, 106, 115], line = [222, 226, 230];
+  const st = quoteStamp(), items = basket.map(x => ({ p: products[x.i], q: x.q }));
+  const thumbs = await Promise.all(items.map(it => thumb(it.p)));
+  const name = $('customerName').value.trim(), contact = $('customerContact').value.trim(), note = $('customerNote').value.trim();
+  const font = (w, sz, c) => { doc.setFont('DM', w); doc.setFontSize(sz); doc.setTextColor(...(c || ink)); };
+
+  function header() {
+    doc.setFillColor(...ink); doc.rect(0, 0, W, 30, 'F');
+    doc.setFillColor(...orange); doc.rect(0, 30, W, 1.4, 'F');
+    font('bold', 26, orange); doc.text('3A', M, 19.5);
+    doc.setDrawColor(...orange); doc.setLineWidth(0.6); doc.line(M + 15.5, 12, M + 15.5, 21);
+    font('bold', 6.8, [219, 226, 232]); doc.text('ENDÜSTRİYEL HİJYEN', M + 18.5, 15.6); doc.text('PAZARLAMA SAN. VE TİC. A.Ş.', M + 18.5, 19.4);
+    font('bold', 13, [255, 255, 255]); doc.text('TEKLİF TALEP FORMU', W - M, 15.5, { align: 'right' });
+    font('normal', 8, [190, 199, 206]); doc.text('No: ' + st.id + '   ·   ' + st.date, W - M, 21, { align: 'right' });
+  }
+  function footer(n, total) {
+    doc.setDrawColor(...line); doc.setLineWidth(0.3); doc.line(M, H - 18, W - M, H - 18);
+    font('bold', 8, ink); doc.text('3A Endüstriyel Hijyen Pazarlama Sanayi ve Ticaret A.Ş.', M, H - 12.5);
+    font('normal', 7.5, muted); doc.text('WhatsApp / Tel: ' + CONFIG.phone + '   ·   ' + CONFIG.email + '   ·   E-katalog: ' + CONFIG.site, M, H - 8.5);
+    doc.text(CONFIG.address, M, H - 5);
+    doc.text('Sayfa ' + n + ' / ' + total, W - M, H - 12.5, { align: 'right' });
+  }
+
+  header();
+  let y = 42;
+  font('bold', 8, muted); doc.text('TEKLİF İSTEYEN', M, y); doc.text('İLETİŞİM', 110, y);
+  font('bold', 11, ink); doc.text(doc.splitTextToSize(name || '—', 88)[0], M, y + 6); doc.text(doc.splitTextToSize(contact || '—', 84)[0], 110, y + 6);
+  y += 12;
+  if (note) { font('bold', 8, muted); doc.text('NOT', M, y + 2); font('normal', 9.5, ink); const nl = doc.splitTextToSize(note, W - 2 * M).slice(0, 4); doc.text(nl, M, y + 7); y += 7 + nl.length * 4.4; }
+  y += 4;
+  font('normal', 9.5, muted); doc.text(items.length + ' kalem ürün için fiyat ve teslimat bilgisi rica ediyorum.', M, y); y += 7;
+
+  const cols = { no: M, img: M + 9, txt: M + 27, qty: W - M };
+  function tableHead() {
+    doc.setFillColor(244, 246, 248); doc.rect(M, y, W - 2 * M, 8, 'F');
+    font('bold', 7.5, muted); doc.text('#', cols.no + 2, y + 5.3); doc.text('ÜRÜN', cols.txt, y + 5.3); doc.text('ADET', cols.qty - 2, y + 5.3, { align: 'right' });
+    y += 8;
+  }
+  tableHead();
+  const rowH = 17, bottom = H - 22;
+  items.forEach((it, k) => {
+    if (y + rowH > bottom) { doc.addPage(); header(); y = 40; tableHead(); }
+    const p = it.p;
+    font('bold', 9, muted); doc.text(String(k + 1), cols.no + 2, y + rowH / 2 + 1.2);
+    if (thumbs[k]) doc.addImage(thumbs[k], 'JPEG', cols.img, y + 2, 13, 13); else { doc.setDrawColor(...line); doc.rect(cols.img, y + 2, 13, 13); }
+    const tw = cols.qty - 24 - cols.txt;
+    font('bold', 10, ink); const nm = doc.splitTextToSize(p.name, tw).slice(0, 2); doc.text(nm, cols.txt, y + 6);
+    const sub = [p.brand, p.cat, p.code ? 'Kod: ' + p.code : ''].filter(Boolean).join('  ·  ');
+    font('normal', 8, muted); doc.text(doc.splitTextToSize(sub, tw)[0], cols.txt, y + 6 + nm.length * 4.2);
+    font('bold', 12, ink); doc.text(String(it.q), cols.qty - 2, y + rowH / 2 + 1.6, { align: 'right' });
+    font('normal', 7, muted); doc.text('adet', cols.qty - 2, y + rowH / 2 + 5.2, { align: 'right' });
+    y += rowH; doc.setDrawColor(...line); doc.setLineWidth(0.3); doc.line(M, y, W - M, y);
+  });
+  if (y + 21 > bottom) { doc.addPage(); header(); y = 40; }
+  y += 6;
+  doc.setFillColor(255, 244, 233); doc.roundedRect(M, y, W - 2 * M, 15, 2, 2, 'F');
+  font('bold', 9, ink); doc.text('Toplam ' + items.length + ' kalem · ' + items.reduce((a, b) => a + b.q, 0) + ' adet', M + 5, y + 6.2);
+  font('normal', 8, muted); doc.text('Bu form 3A Hijyen dijital kataloğu üzerinden oluşturulmuştur. Fiyat ve teslimat bilgisi tarafınıza iletilecektir.', M + 5, y + 11);
+  const total = doc.getNumberOfPages();
+  for (let n = 1; n <= total; n++) { doc.setPage(n); footer(n, total); }
+  const tr = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' };
+  const slug = (name || 'katalog').toLocaleLowerCase('tr').replace(/[çğıöşü]/g, c => tr[c]).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30);
+  return { blob: doc.output('blob'), name: '3A-Teklif-' + st.id + '-' + slug + '.pdf' };
+}
+function downloadBlob(blob, name) {
+  const u = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(u), 60000);
+}
+function waText() {
+  return quoteText().replace('Merhaba, aşağıdaki ürünler için fiyat ve teslimat bilgisi rica ediyorum.', 'Merhaba, teklif listemi PDF olarak ekliyorum. Aşağıdaki ürünler için fiyat ve teslimat bilgisi rica ediyorum.');
+}
+let busy = false;
+async function withBusy(btn, label, fn) {
+  if (busy || !basket.length) return; busy = true;
+  const old = btn.textContent; btn.textContent = label; btn.disabled = true;
+  try { await fn(); } catch (e) { toast('PDF oluşturulamadı, lütfen tekrar deneyin'); } finally { btn.textContent = old; btn.disabled = false; busy = false; }
+}
+$('sendWa').hidden = !CONFIG.whatsapp;
+$('sendWa').addEventListener('click', () => {
+  if (!basket.length) return;
+  const waUrl = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(waText());
+  const win = window.open('', '_blank');
+  let ok = false;
+  withBusy($('sendWa'), 'PDF hazırlanıyor…', async () => {
+    const pdf = await buildQuotePdf();
+    downloadBlob(pdf.blob, pdf.name);
+    if (win) { win.opener = null; win.location.href = waUrl; } else location.href = waUrl;
+    ok = true;
+    toast('Teklif PDF\'i indirildi. WhatsApp\'ta ataç simgesiyle ekleyip gönderin.');
+  }).then(() => { if (!ok && win) win.close(); });
+});
+$('pdfQuote').addEventListener('click', () => withBusy($('pdfQuote'), 'PDF hazırlanıyor…', async () => {
+  const pdf = await buildQuotePdf();
+  const file = new File([pdf.blob], pdf.name, { type: 'application/pdf' });
+  if (navigator.canShare && navigator.canShare({ files: [file] }) && matchMedia('(pointer:coarse)').matches) {
+    try { await navigator.share({ files: [file], title: '3A Hijyen teklif talebi', text: '3A Hijyen teklif talebi' }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  downloadBlob(pdf.blob, pdf.name); toast('Teklif PDF\'i indirildi');
+}));
 $('copyQuote').addEventListener('click', () => {
   const t = quoteText();
   const done = () => toast('Teklif metni kopyalandı');
