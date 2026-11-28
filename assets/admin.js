@@ -30,7 +30,7 @@ $('loginForm').addEventListener('submit', async e => {
   if (!API) { $('lErr').textContent = 'Teklif sunucusu henüz bağlanmadı (assets/config.js).'; return; }
   $('lBtn').disabled = true; $('lErr').textContent = '';
   try {
-    const j = await api('/api/login', { method: 'POST', body: { user: $('lUser').value.trim(), pass: $('lPass').value } });
+    const j = await api('/api/login', { method: 'POST', body: { user: $('lUser').value.trim(), pass: $('lPass').value.trim() } });
     token = j.token; sessionStorage.setItem(TKEY, token); $('lPass').value = '';
     start();
   } catch (err) { $('lErr').textContent = err.message === 'Failed to fetch' ? 'Sunucuya ulaşılamadı.' : err.message; }

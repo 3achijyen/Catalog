@@ -155,7 +155,7 @@ export default {
       /* yönetici girişi */
       if (url.pathname === '/api/login' && req.method === 'POST') {
         if (limited('l:' + ip, 6, 15 * 60e3)) return json({ error: 'Çok fazla deneme. 15 dakika sonra tekrar deneyin.' }, 429, c.headers);
-        const okU = await safeEqual(str(body.user, 100), env.ADMIN_USER), okP = await safeEqual(String(body.pass || '').slice(0, 200), env.ADMIN_PASS);
+        const okU = await safeEqual(str(body.user, 100).toLocaleLowerCase('tr'), String(env.ADMIN_USER).trim().toLocaleLowerCase('tr')), okP = await safeEqual(String(body.pass || '').trim().slice(0, 200), String(env.ADMIN_PASS).trim());
         if (!(okU && okP)) { await sleep(900); return json({ error: 'Kullanıcı adı veya şifre hatalı' }, 401, c.headers); }
         return json({ ok: true, token: await makeToken(env), hours: SESSION_HOURS }, 200, c.headers);
       }
