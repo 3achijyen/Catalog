@@ -37,11 +37,15 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 680000 / 680008",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 680000 / 680008 · Sistem T8",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "680000",
+      "680008"
+    ]
   },
   {
     "name": "Tork SmartOne Mini Dispenseri",
@@ -77,11 +81,15 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 681000 / 681008",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 681000 / 681008 · Sistem T9",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "681000",
+      "681008"
+    ]
   },
   {
     "name": "Tork SmartOne Twin Mini Dispenseri",
@@ -117,11 +125,15 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 682000 / 682008",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 682000 / 682008 · Sistem T9",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "682000",
+      "682008"
+    ]
   },
   {
     "name": "Tork SmartOne İçten Çekmeli Tuvalet Kağıdı",
@@ -168,11 +180,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 472242",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 472242 · Sistem T8",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "472242"
+    ]
   },
   {
     "name": "Tork SmartOne Mini İçten Çekmeli Tuvalet Kağıdı",
@@ -219,11 +234,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Tork SmartOne",
-    "variant": "Kod: 472193",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 472193 · Sistem T9",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 12",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "472193"
+    ]
   },
   {
     "name": "Tork Sabun Dispenseri Mini S5",
@@ -264,11 +282,15 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Dispenserler",
-    "variant": "Kod: 565200 / 565208",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 565200 / 565208 · Sistem S5",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 13",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "565200",
+      "565208"
+    ]
   },
   {
     "name": "Tork Lüks Saç ve Vücut Şampuanı 3’ü 1 Arada",
@@ -311,11 +333,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 424661",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 424661 · Sistem S4",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "424661"
+    ]
   },
   {
     "name": "Tork Yağ ve Kir Sökücü Sabun",
@@ -358,11 +383,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 424401",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 424401 · Sistem S4",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "424401"
+    ]
   },
   {
     "name": "Tork Mild Köpük Sabun Mini",
@@ -401,11 +429,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 525502",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 525502 · Sistem S5",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "525502"
+    ]
   },
   {
     "name": "Tork Lüks Saç ve Vücut Şampuanı Mini",
@@ -448,11 +479,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 425662",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 425662 · Sistem S5",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "425662"
+    ]
   },
   {
     "name": "Tork Saç ve Vücut Şampuanı 3’ü 1 Arada S1",
@@ -499,11 +533,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 420601",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 420601 · Sistem S1",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "420601"
+    ]
   },
   {
     "name": "Tork Yağ ve Kir Sökücü Sıvı Sabun S1",
@@ -550,11 +587,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 420401",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 420401 · Sistem S1",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "420401"
+    ]
   },
   {
     "name": "Tork Saç ve Vücut Şampuanı Mini S2",
@@ -596,11 +636,14 @@
     "recordType": "Ürün",
     "manufacturer": "TORK",
     "productFamily": "Sabunlar",
-    "variant": "Kod: 420602",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "variant": "Kod: 420602 · Sistem S2",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "420602"
+    ]
   },
   {
     "name": "Tork Xpressnap Fit Beyaz Peçete",
@@ -647,10 +690,13 @@
     "manufacturer": "TORK",
     "productFamily": "Tork Xpressnap Fit",
     "variant": "Kod: 15830",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 16",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "15830"
+    ]
   },
   {
     "name": "Tork Endüstriyel Ağır Kirler Silme Kağıdı",
@@ -697,10 +743,13 @@
     "manufacturer": "TORK",
     "productFamily": "Endüstriyel Havlular",
     "variant": "Kod: 130081",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 19",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "130081"
+    ]
   },
   {
     "name": "Tork Nonwoven Düşük Havlı Temizlik Bezi",
@@ -743,10 +792,13 @@
     "manufacturer": "TORK",
     "productFamily": "Temizlik Bezleri",
     "variant": "Kod: 190494",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork Ürün Kataloğu · sayfa 21",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "190494"
+    ]
   },
   {
     "name": "Mop ve Mikrofiber Temizlik Bezleri",
@@ -781,7 +833,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 21",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Temizlik Sapları, Mop Tutucular ve Fırçalar",
@@ -816,7 +869,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 21",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Renk Kodlu Atık ve Çöp Torbaları",
@@ -852,7 +906,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 22",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Atık Ayrıştırma İstasyonları ve Pedallı Kovalar",
@@ -891,7 +946,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 26",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Çamaşır ve Tekstil Toplama Arabaları",
@@ -923,10 +979,14 @@
     "supplier": "3A Hijyen",
     "productFamily": "Temizlik Ekipmanları",
     "variant": "Kod: PROCART 65 / PROCART 62",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 25",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "PROCART 65",
+      "PROCART 62"
+    ]
   },
   {
     "name": "Otel Buklet ve Misafir Sarf Ürünleri",
@@ -961,7 +1021,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 29",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "RINSE ULTRA",
@@ -998,9 +1059,12 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Rinse",
     "variant": "Kod: 32002694",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco resmî ürün sayfası · erişim 2026-11-27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32002694"
+    ]
   }
 ]
