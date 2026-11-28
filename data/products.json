@@ -15,10 +15,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001837"
+    ]
   },
   {
     "name": "FIX",
@@ -36,10 +39,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32001823",
+      "32001822"
+    ]
   },
   {
     "name": "FIX POWER",
@@ -57,10 +64,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32001601",
+      "32001573"
+    ]
   },
   {
     "name": "FIX MATİK",
@@ -78,10 +89,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Fix Matik",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32001430"
+    ]
   },
   {
     "name": "FIX MATİK SW",
@@ -99,10 +113,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Fix Matik",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32001512"
+    ]
   },
   {
     "name": "FIX MATİK LC",
@@ -120,10 +137,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Fix Matik",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 8",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32001510"
+    ]
   },
   {
     "name": "FIX FORZA",
@@ -140,10 +160,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 8",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001561"
+    ]
   },
   {
     "name": "RINSE",
@@ -161,10 +184,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Rinse",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 8",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32002118"
+    ]
   },
   {
     "name": "RINSE SW",
@@ -182,10 +208,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Rinse",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 8",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32002119"
+    ]
   },
   {
     "name": "RINSE N",
@@ -203,10 +232,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Rinse",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 8",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001514"
+    ]
   },
   {
     "name": "PREDEEP",
@@ -224,10 +256,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 8",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli"
+    "photoStatus": "Görsel mevcut; kaynak doğrulaması gerekli",
+    "productCodes": [
+      "32001742"
+    ]
   },
   {
     "name": "METALLIC CLEANER",
@@ -244,10 +279,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 9",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000088"
+    ]
   },
   {
     "name": "GREASE POWER",
@@ -265,10 +303,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 9",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001581"
+    ]
   },
   {
     "name": "GRILL",
@@ -285,10 +326,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 9",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001599",
+      "32001654"
+    ]
   },
   {
     "name": "BIOCLEANER",
@@ -305,10 +350,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 9",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001672"
+    ]
   },
   {
     "name": "BISTRO",
@@ -325,10 +373,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 9",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001856",
+      "32001857"
+    ]
   },
   {
     "name": "SANITIZER",
@@ -345,10 +397,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 10",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001571"
+    ]
   },
   {
     "name": "ALCOSURF 700",
@@ -365,10 +420,15 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 10",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001620",
+      "32001621",
+      "32001627"
+    ]
   },
   {
     "name": "DESCALER",
@@ -385,10 +445,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 10",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001979",
+      "32001884"
+    ]
   },
   {
     "name": "FOAMIX 202",
@@ -405,10 +469,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Foamix",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 11",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001858",
+      "32001859"
+    ]
   },
   {
     "name": "FOAMIX ACID 301",
@@ -425,10 +493,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Foamix",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 11",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000165"
+    ]
   },
   {
     "name": "FOAMIX CHLOR 200",
@@ -445,10 +516,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Foamix",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 11",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001812",
+      "32001813"
+    ]
   },
   {
     "name": "DESQUART 620",
@@ -465,10 +540,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 12",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001810",
+      "32002135"
+    ]
   },
   {
     "name": "HANDY FOAM",
@@ -485,10 +564,15 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Handy",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 16",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32002084",
+      "32002083",
+      "32002082"
+    ]
   },
   {
     "name": "HANDY",
@@ -505,10 +589,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Handy",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 16",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001883",
+      "32001882"
+    ]
   },
   {
     "name": "HANDY WHITE",
@@ -525,10 +613,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Handy",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 16",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000114",
+      "32000113"
+    ]
   },
   {
     "name": "HANDFORTE PLUS 725",
@@ -545,10 +637,16 @@
     "manufacturer": "NILCO",
     "productFamily": "Kişisel Hijyen",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 16",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001584",
+      "32000203",
+      "32002134",
+      "32002183"
+    ]
   },
   {
     "name": "LUNA",
@@ -568,7 +666,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 18",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "RELAX",
@@ -588,7 +687,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 18",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "SANİSEPT-H 711",
@@ -609,7 +709,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 18",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "GREEN MIX 10",
@@ -630,7 +731,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 21",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "GREEN MIX 20",
@@ -650,7 +752,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 21",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "GREEN MIX 30",
@@ -670,7 +773,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 21",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "GREEN MIX 50",
@@ -691,7 +795,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 21",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "CLEANER",
@@ -708,10 +813,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000093",
+      "32000092"
+    ]
   },
   {
     "name": "MUPO",
@@ -728,10 +837,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001683"
+    ]
   },
   {
     "name": "FLOOR",
@@ -748,10 +860,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001220"
+    ]
   },
   {
     "name": "CLEAN-EX",
@@ -768,10 +883,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001648"
+    ]
   },
   {
     "name": "ACTIVE",
@@ -789,10 +907,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 26",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001546",
+      "32001650"
+    ]
   },
   {
     "name": "WC CLEANER",
@@ -810,10 +932,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 26",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001451"
+    ]
   },
   {
     "name": "SANIPUR",
@@ -830,10 +955,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 26",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001930"
+    ]
   },
   {
     "name": "CLEANMAT",
@@ -851,10 +979,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32000428"
+    ]
   },
   {
     "name": "INDIGOMAT PLUS",
@@ -871,10 +1002,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001950"
+    ]
   },
   {
     "name": "STRIP",
@@ -891,10 +1025,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001652"
+    ]
   },
   {
     "name": "ULTRA MATİK",
@@ -911,10 +1048,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000513"
+    ]
   },
   {
     "name": "SÜPER MATİK",
@@ -931,10 +1071,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000053"
+    ]
   },
   {
     "name": "EXTRA MATİK",
@@ -951,10 +1094,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000052"
+    ]
   },
   {
     "name": "MATİK",
@@ -971,10 +1117,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000051"
+    ]
   },
   {
     "name": "LS N-POWER",
@@ -991,10 +1140,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001850",
+      "32001851"
+    ]
   },
   {
     "name": "LS 406",
@@ -1012,10 +1165,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001570",
+      "32001233"
+    ]
   },
   {
     "name": "LS 505",
@@ -1033,10 +1190,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32000067",
+      "32001530"
+    ]
   },
   {
     "name": "LS 600",
@@ -1054,10 +1215,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32000061",
+      "32001112"
+    ]
   },
   {
     "name": "MEISTER 1",
@@ -1074,10 +1239,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Meister",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001453"
+    ]
   },
   {
     "name": "MEISTER 2",
@@ -1095,10 +1263,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Meister",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001454"
+    ]
   },
   {
     "name": "MEISTER 3",
@@ -1116,10 +1287,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Meister",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001455"
+    ]
   },
   {
     "name": "Tork Matic® Hareketli Havlu Dispenseri",
@@ -1140,7 +1314,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 6",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Matic® Hareketli Havlu",
@@ -1158,7 +1333,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 6",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Görsel eksik"
+    "photoStatus": "Görsel eksik",
+    "productCodes": []
   },
   {
     "name": "Tork Peakserve™ Havlu Dispenseri",
@@ -1179,7 +1355,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 7",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Peakserve™ Mini Havlu Dispenseri",
@@ -1200,7 +1377,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 7",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Peakserve™ Havlu Sistemi",
@@ -1220,7 +1398,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 7",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Xpress® Z Katlı Havlu Dispenseri",
@@ -1241,7 +1420,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 8",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Masaüstü Z Katlı Havlu Dispenseri",
@@ -1262,7 +1442,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 8",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Xpress® Z Katlı Havlu",
@@ -1283,7 +1464,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 8",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Çift Rulo Tuvalet Kağıdı Dispenseri",
@@ -1304,7 +1486,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 9",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork OptiServe Kartonsuz Tuvalet Kağıdı Dispenseri",
@@ -1325,7 +1508,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 9",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Çift Rulo Tuvalet Kağıdı",
@@ -1345,7 +1529,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 9",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork OptiServe Kartonsuz Tuvalet Kağıdı",
@@ -1365,7 +1550,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 9",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Katlamalı Tuvalet Kağıdı Dispenseri",
@@ -1386,7 +1572,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 10",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Katlamalı Tuvalet Kağıdı",
@@ -1406,7 +1593,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 10",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Mini Jumbo Tuvalet Kağıdı Dispenseri",
@@ -1427,7 +1615,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 11",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Mini Jumbo Tuvalet Kağıdı",
@@ -1447,7 +1636,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 11",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Sabun ve Dezenfektan Dispenseri S4",
@@ -1468,7 +1658,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 13",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Mild Köpük Sabun",
@@ -1488,7 +1679,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Saç ve Vücut Şampuanı 3’ü 1 Arada",
@@ -1508,7 +1700,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 14",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Xpressnap® Masaüstü Peçete Dispenseri N4",
@@ -1529,7 +1722,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 15",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Xpressnap® Dispenser Peçete",
@@ -1549,7 +1743,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 15",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Xpressnap Fit® Masaüstü Peçete Dispenseri N14",
@@ -1570,7 +1765,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 16",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Reflex Dispenseri",
@@ -1591,7 +1787,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 17",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Reflex Havlu",
@@ -1611,7 +1808,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 17",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork İçten Çekmeli Havlu Dispenseri",
@@ -1632,7 +1830,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 18",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork İçten Çekmeli Havlu",
@@ -1652,7 +1851,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 18",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Dıştan Çekmeli Havlu Dispenseri – Seyyar W1",
@@ -1670,10 +1870,13 @@
     "manufacturer": "TORK",
     "productFamily": "Dispenserler",
     "variant": "Kod: 652008",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork kataloğu · basılı sayfa 19",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "652008"
+    ]
   },
   {
     "name": "Tork Dıştan Çekmeli Havlu Dispenseri – Duvara Monte W1",
@@ -1691,10 +1894,13 @@
     "manufacturer": "TORK",
     "productFamily": "Dispenserler",
     "variant": "Kod: 652108",
-    "productCodeStatus": "Ayrı ürün kodu kayıtlı",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Tork kataloğu · basılı sayfa 19",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "652108"
+    ]
   },
   {
     "name": "Tork Silme Kağıdı Plus",
@@ -1714,7 +1920,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 19",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Nonwoven Temizlik Bezi",
@@ -1734,7 +1941,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 20",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Çöp Kovası 50 Litre",
@@ -1754,7 +1962,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 22",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Mini Çöp Kovası 5 Litre",
@@ -1774,7 +1983,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 22",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tork Klozet Kapak Örtüsü Dispenseri",
@@ -1795,7 +2005,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 23",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "Tork Klozet Kapak Örtüsü",
@@ -1815,7 +2026,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Tork kataloğu · basılı sayfa 23",
     "sourceFile": "Tork Ürün Katalogu(1).pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Kiehl Konsantre Temizlik Ürünleri",
@@ -1835,7 +2047,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 11",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Elektriksiz ve Pilsiz Dispenser Çözümleri",
@@ -1856,7 +2069,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 3–14",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "MUNDUS",
@@ -1872,10 +2086,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 10",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001565"
+    ]
   },
   {
     "name": "DESOXY NORINSE 635",
@@ -1891,10 +2108,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Rinse",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 10",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000187"
+    ]
   },
   {
     "name": "ALKACOP 208",
@@ -1910,10 +2130,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 12",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32002010"
+    ]
   },
   {
     "name": "ALKACIP PLUS 406",
@@ -1929,10 +2152,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Mutfak Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 12",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001893"
+    ]
   },
   {
     "name": "IVI",
@@ -1951,7 +2177,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 17",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "GREEN MIX 100",
@@ -1967,10 +2194,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco Green Mix",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 20",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001680",
+      "32001681"
+    ]
   },
   {
     "name": "ALKOHOLREINIGER",
@@ -1986,10 +2217,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 22",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000916"
+    ]
   },
   {
     "name": "STEROX",
@@ -2005,10 +2239,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32002160"
+    ]
   },
   {
     "name": "STEROX PLUS",
@@ -2024,10 +2261,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32002161",
+      "32002162"
+    ]
   },
   {
     "name": "STEROX PLUS AG",
@@ -2043,10 +2284,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32002163",
+      "32002164"
+    ]
   },
   {
     "name": "STARK",
@@ -2062,10 +2307,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 23",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001612",
+      "32001613"
+    ]
   },
   {
     "name": "CORVET",
@@ -2084,7 +2333,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 25",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "BANEX",
@@ -2103,7 +2353,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 26",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "GLASS",
@@ -2123,7 +2374,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 26",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": []
   },
   {
     "name": "WOOD CLEAN",
@@ -2142,7 +2394,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 26",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "MIN KREM",
@@ -2161,7 +2414,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "DRY FOAM",
@@ -2180,7 +2434,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "FAKIR HALI MATİK",
@@ -2196,10 +2451,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000129",
+      "32000128"
+    ]
   },
   {
     "name": "NONFOAM CLEANER",
@@ -2215,10 +2474,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000097"
+    ]
   },
   {
     "name": "INDIGOMAT",
@@ -2234,10 +2496,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 27",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001170"
+    ]
   },
   {
     "name": "RIGHT",
@@ -2253,10 +2518,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 28",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000098"
+    ]
   },
   {
     "name": "LEFT",
@@ -2272,10 +2540,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001842"
+    ]
   },
   {
     "name": "KRİSTALİZATÖR",
@@ -2291,10 +2562,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000106"
+    ]
   },
   {
     "name": "POLİMER SHINE",
@@ -2310,10 +2584,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001644"
+    ]
   },
   {
     "name": "POWER GEL",
@@ -2329,10 +2606,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "41003440"
+    ]
   },
   {
     "name": "SILICA REMOVER",
@@ -2348,10 +2628,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Genel Alan Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 29",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001931"
+    ]
   },
   {
     "name": "MATİK KLASİK",
@@ -2367,10 +2650,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 32",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32002332"
+    ]
   },
   {
     "name": "HEAVY",
@@ -2386,10 +2672,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 32",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000063"
+    ]
   },
   {
     "name": "CLOR",
@@ -2405,10 +2694,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 32",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000058"
+    ]
   },
   {
     "name": "OXY",
@@ -2424,10 +2716,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 32",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000057"
+    ]
   },
   {
     "name": "BLEACH",
@@ -2443,10 +2738,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 32",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001651",
+      "32000059"
+    ]
   },
   {
     "name": "SOFT WHITE",
@@ -2462,10 +2761,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001820",
+      "32001830"
+    ]
   },
   {
     "name": "SOFT",
@@ -2481,10 +2784,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001821",
+      "32001111"
+    ]
   },
   {
     "name": "SOFLA",
@@ -2500,10 +2807,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32000070",
+      "32001653"
+    ]
   },
   {
     "name": "LIME",
@@ -2519,10 +2830,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001651",
+      "32000066"
+    ]
   },
   {
     "name": "LS 300",
@@ -2538,10 +2853,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "41003806",
+      "41003807"
+    ]
   },
   {
     "name": "SOL",
@@ -2557,10 +2876,15 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001843",
+      "32001844",
+      "32001845"
+    ]
   },
   {
     "name": "OPTİSOL",
@@ -2576,10 +2900,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001846",
+      "32001847"
+    ]
   },
   {
     "name": "LS 802",
@@ -2596,10 +2924,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32000069",
+      "32001108"
+    ]
   },
   {
     "name": "SOFT KONSANTRE",
@@ -2616,10 +2948,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Tekstil Hijyeni",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (kaynak notuna göre)"
+    "photoStatus": "Üretici görseli (kaynak notuna göre)",
+    "productCodes": [
+      "32001676",
+      "32001677"
+    ]
   },
   {
     "name": "LS 408",
@@ -2635,10 +2971,13 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 34",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001891"
+    ]
   },
   {
     "name": "LS 606",
@@ -2654,10 +2993,14 @@
     "manufacturer": "NILCO",
     "productFamily": "Nilco LS serisi",
     "variant": "Ayrı varyant bilgisi doğrulanmadı",
-    "productCodeStatus": "Ayrı ürün kodu alanı boş",
+    "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
     "sourcePage": "Nilco kataloğu · PDF sayfa 33",
     "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": [
+      "32001560",
+      "32001545"
+    ]
   },
   {
     "name": "PROCART 73002",
@@ -2677,7 +3020,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 23",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "PROCART 74131",
@@ -2697,7 +3041,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 24",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "PROCART 65",
@@ -2717,7 +3062,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 25",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "PROCART 62",
@@ -2737,7 +3083,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 25",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Tıbbi Atık Taşıma Konteyneri",
@@ -2757,7 +3104,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 27",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Evsel / Tıbbi / Ambalaj Atık Taşıma Konteyneri",
@@ -2777,7 +3125,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 27",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Buklet Grubu Ürünleri",
@@ -2797,7 +3146,8 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 29",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   },
   {
     "name": "Kağıt ve Sabun Kullanım Aparatları",
@@ -2817,6 +3167,7 @@
     "productCodeStatus": "Ayrı ürün kodu alanı boş",
     "sourcePage": "3A WC Sarf tanıtımı · sayfa 28",
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
-    "photoStatus": "Temsili konsept görseli"
+    "photoStatus": "Temsili konsept görseli",
+    "productCodes": []
   }
 ]
