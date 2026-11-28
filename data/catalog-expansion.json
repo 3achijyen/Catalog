@@ -48,7 +48,6 @@
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_DISPENSERI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/gb/en/product/toilet-paper/dispensers/smartone/680000",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -112,7 +111,6 @@
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_MINI_DISPENSERI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/tuvalet-kagitlari/dispenserler/smartone-rulo-dispenserleri/681000",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -176,7 +174,6 @@
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_TWIN_MINI_DISPENSERI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/gb/en/product/toilet-paper/dispensers/smartone-roll-dispensers/682000",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -251,7 +248,6 @@
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_ICTEN_CEKMELI_TUVALET_KAGIDI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/tuvalet-kagitlari/urunler/smartone-rulolar/472242",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -325,7 +321,6 @@
       }
     ],
     "imageUrl": "assets/TORK_12_TORK_SMARTONE_MINI_ICTEN_CEKMELI_TUVALET_KAGIDI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/tuvalet-kagitlari/urunler/smartone-rulolar/472193",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -381,7 +376,6 @@
       }
     ],
     "imageUrl": "assets/TORK_13_TORK_SABUN_DISPENSERI_MINI_S5.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/dispenserler/sabun-ve-dezenfektan-dispenserleri/565200",
     "imageNote": "Tork / Essity ürün fotoğrafı.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -440,7 +434,6 @@
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_LUKS_SAC_VE_VUCUT_SAMPUANI_3_U_1_ARADA.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/dus-kremi-urunleri/424661",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -498,7 +491,6 @@
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_YAG_VE_KIR_SOKUCU_SABUN.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/sabun-urunleri/424401",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -556,7 +548,6 @@
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_MILD_KOPUK_SABUN_MINI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/sabun-urunleri/525502",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -614,7 +605,6 @@
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_LUKS_SAC_VE_VUCUT_SAMPUANI_MINI.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/dus-kremi-urunleri/425662",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -676,7 +666,6 @@
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_SAC_VE_VUCUT_SAMPUANI_3_U_1_ARADA_S1.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/dus-kremi-urunleri/420601",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -738,7 +727,6 @@
       }
     ],
     "imageUrl": "assets/TORK_14_TORK_YAG_VE_KIR_SOKUCU_SIVI_SABUN_S1.jpg",
-    "sourceUrl": "https://www.torkglobal.com/tr/tr/product/sabunlar-ve-dezenfektanlar/urunler/sabun-urunleri/420401",
     "imageNote": "Tork / Essity resmî ürün görseli",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -811,8 +799,7 @@
     "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "420602"
-    ],
-    "sourceUrl": "docs/tork-urun-katalogu.pdf"
+    ]
   },
   {
     "name": "Tork Xpressnap Fit Beyaz Peçete",
@@ -877,8 +864,7 @@
     "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "15830"
-    ],
-    "sourceUrl": "docs/tork-urun-katalogu.pdf"
+    ]
   },
   {
     "name": "Tork Endüstriyel Ağır Kirler Silme Kağıdı",
@@ -939,8 +925,7 @@
     "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "130081"
-    ],
-    "sourceUrl": "docs/tork-urun-katalogu.pdf"
+    ]
   },
   {
     "name": "Tork Nonwoven Düşük Hav Temizlik Bezi",
@@ -993,8 +978,7 @@
     "photoStatus": "Üretici görseli (Tork kataloğu)",
     "productCodes": [
       "190494"
-    ],
-    "sourceUrl": "docs/tork-urun-katalogu.pdf"
+    ]
   },
   {
     "name": "Mop ve Mikrofiber Temizlik Bezleri",
@@ -1224,7 +1208,7 @@
     "name": "RINSE ULTRA",
     "brand": "NILCO",
     "cat": "Mutfak Hijyeni",
-    "desc": "Bulaşık makinelerinde yıkanan tabak ve bardakların leke bırakmadan kuru ve parlak çıkmasına yardımcı olan sıvı bulaşık makinesi parlatıcısı. Nilco ürün sayfasındaki açıklama.",
+    "desc": "Bulaşık makinelerinde yıkanan tabak ve bardakların leke bırakmadan kuru ve parlak çıkmasını sağlayan sıvı bulaşık makinesi parlatıcısı ve durulama katkısı.",
     "meta": "Ürün kodu 32002694 · 20 L / 20,4 kg",
     "img": "nilco-blue.jpg",
     "imageUrl": "assets/NILCO_RINSE_ULTRA.jpg",
@@ -1250,13 +1234,12 @@
         "Değer": "Sıvı bulaşık makinesi parlatıcısı"
       }
     ],
-    "sourceUrl": "https://nilco.com.tr/rinse-ultra-sivi-bulasik-makinesi-parlaticisi-20-lt",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
     "productFamily": "Nilco Rinse",
     "variant": "Kod: 32002694",
     "productCodeStatus": "Kayıtta ayrıştırılmış ürün kodu mevcut",
-    "sourcePage": "Nilco resmî ürün sayfası · erişim 2026-11-27",
+    "sourcePage": "Ürün etiketi · 20 L / 20,4 kg",
     "sourceFile": "KİMYASAL KATALOG.pdf",
     "photoStatus": "Ürün fotoğrafı",
     "productCodes": [
@@ -1277,7 +1260,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/servis-tepsisi.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1303,7 +1285,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/kettle.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1330,7 +1311,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/sampuan-sise-seti.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1357,7 +1337,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/misafir-sabunlari.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1383,7 +1362,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/otel-terligi.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1409,7 +1387,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/dus-bonesi.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1435,7 +1412,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/dikis-seti.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1462,7 +1438,6 @@
     ],
     "specs": [],
     "imageUrl": "assets/misafir-bakim-seti.webp",
-    "sourceUrl": "",
     "imageNote": "Kullanıcının sağladığı birleşik ürün görselinden ayrı kırpılmıştır.",
     "recordType": "Ürün",
     "manufacturer": "3A",
@@ -1484,7 +1459,6 @@
     "page": "Nilco kataloğu · PDF sayfa 11",
     "code": "32001770",
     "imageUrl": "assets/NILCO_11_FOAMIX_HEAVY_206.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
@@ -1536,7 +1510,6 @@
     "page": "Nilco kataloğu · PDF sayfa 16",
     "code": "32002100 / 32001604",
     "imageUrl": "assets/NILCO_16_GALA.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
@@ -1589,7 +1562,6 @@
     "page": "Nilco kataloğu · PDF sayfa 25",
     "code": "32000125",
     "imageUrl": "assets/NILCO_25_FAKIR_STEEL.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
@@ -1638,7 +1610,6 @@
     "page": "Nilco kataloğu · PDF sayfa 25",
     "code": "32000151",
     "imageUrl": "assets/NILCO_25_FAKIR_CLIMAX.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
@@ -1690,7 +1661,6 @@
     "page": "Nilco kataloğu · PDF sayfa 26",
     "code": "32000132",
     "imageUrl": "assets/NILCO_26_FAKIR_OXY_POWER.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
@@ -1743,7 +1713,6 @@
     "page": "Nilco kataloğu · PDF sayfa 26",
     "code": "32001578 / 32001649",
     "imageUrl": "assets/NILCO_26_PARADISE.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
@@ -1795,7 +1764,6 @@
     "page": "Nilco kataloğu · PDF sayfa 13",
     "code": "",
     "imageUrl": "assets/NILCO_13_KONSANTRE_ELDE_BULASIK_DETERJANI_DISPENSERI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -1840,7 +1808,6 @@
     "page": "Nilco kataloğu · PDF sayfa 14",
     "code": "",
     "imageUrl": "assets/NILCO_14_FOAM_SPREY_UNITESI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -1874,7 +1841,6 @@
     "page": "Nilco kataloğu · PDF sayfa 14",
     "code": "",
     "imageUrl": "assets/NILCO_14_DUSUK_BASINC_MOBIL_KOPUK_JENERATORU.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -1912,7 +1878,6 @@
     "page": "Nilco kataloğu · PDF sayfa 14",
     "code": "",
     "imageUrl": "assets/NILCO_14_ILETKENLIK_KONTROL_TRANSMITTER_VE_SENSORU.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -1949,7 +1914,6 @@
     "page": "Nilco kataloğu · PDF sayfa 14",
     "code": "",
     "imageUrl": "assets/NILCO_14_YUKSEK_KAPASITELI_DOZAJ_POMPALARI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -1983,7 +1947,6 @@
     "page": "Nilco kataloğu · PDF sayfa 18",
     "code": "",
     "imageUrl": "assets/NILCO_18_KARTUSLU_EL_DEZENFEKTANI_DISPENSERI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2023,7 +1986,6 @@
     "page": "Nilco kataloğu · PDF sayfa 18",
     "code": "",
     "imageUrl": "assets/NILCO_18_KARTUSLU_SIVI_SABUN_DISPENSERI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2063,7 +2025,6 @@
     "page": "Nilco kataloğu · PDF sayfa 18",
     "code": "",
     "imageUrl": "assets/NILCO_18_KARTUSLU_KOPUK_SABUN_DISPENSERI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2103,7 +2064,6 @@
     "page": "Nilco kataloğu · PDF sayfa 18",
     "code": "",
     "imageUrl": "assets/NILCO_18_KARTUSLU_SENSORLU_DISPENSER.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2143,7 +2103,6 @@
     "page": "Nilco kataloğu · PDF sayfa 18",
     "code": "",
     "imageUrl": "assets/NILCO_18_KARTUSLU_SAMPUAN_DISPENSERI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2183,7 +2142,6 @@
     "page": "Nilco kataloğu · PDF sayfa 21",
     "code": "",
     "imageUrl": "assets/NILCO_21_KONSANTRE_SEYRELTME_SISTEMI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2225,7 +2183,6 @@
     "page": "Nilco kataloğu · PDF sayfa 21",
     "code": "",
     "imageUrl": "assets/NILCO_21_DOZAJ_KAPAGI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2260,7 +2217,6 @@
     "page": "Nilco kataloğu · PDF sayfa 37",
     "code": "",
     "imageUrl": "assets/NILCO_37_SIVI_SISTEM_DOZAJ_UNITELERI.jpg",
-    "sourceUrl": "docs/nilco-kimyasal-katalog.pdf",
     "imageNote": "Nilco resmî kataloğundaki ekipman fotoğrafından hazırlanmıştır.",
     "recordType": "Ekipman",
     "manufacturer": "NILCO",
@@ -2298,7 +2254,6 @@
     "page": "Tork kataloğu · sayfa 15",
     "code": "272211",
     "imageUrl": "assets/TORK_15_TORK_XPRESSNAP_YUKSEK_KAPASITELI_PECETE_DISPENSERI.jpg",
-    "sourceUrl": "docs/tork-urun-katalogu.pdf",
     "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -2367,7 +2322,6 @@
     "page": "Tork kataloğu · sayfa 16",
     "code": "272901",
     "imageUrl": "assets/TORK_16_TORK_XPRESSNAP_FIT_TEZGAH_PECETE_DISPENSERI.jpg",
-    "sourceUrl": "docs/tork-urun-katalogu.pdf",
     "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -2436,7 +2390,6 @@
     "page": "Tork kataloğu · sayfa 17",
     "code": "473186",
     "imageUrl": "assets/TORK_17_TORK_REFLEX_HAVLU_BASLANGIC_PAKETI.jpg",
-    "sourceUrl": "docs/tork-urun-katalogu.pdf",
     "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -2493,7 +2446,6 @@
     "page": "Tork kataloğu · sayfa 20",
     "code": "654008",
     "imageUrl": "assets/TORK_20_TORK_BEZ_DISPENSERI_W4.jpg",
-    "sourceUrl": "docs/tork-urun-katalogu.pdf",
     "imageNote": "Tork kataloğundaki ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "TORK",
@@ -2554,7 +2506,6 @@
     "page": "3A WC Sarf tanıtımı · sayfa 15",
     "code": "",
     "imageUrl": "assets/KIEHL_15_PARKETTO_CLEAN_KONZENTRAT.jpg",
-    "sourceUrl": "docs/3a-wc-sarf-tanitim.pdf",
     "imageNote": "3A tanıtım dosyasındaki üretici ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "KIEHL",
@@ -2600,7 +2551,6 @@
     "page": "3A WC Sarf tanıtımı · sayfa 16",
     "code": "",
     "imageUrl": "assets/KIEHL_16_SANECO_KONZENTRAT.jpg",
-    "sourceUrl": "docs/3a-wc-sarf-tanitim.pdf",
     "imageNote": "3A tanıtım dosyasındaki üretici ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "KIEHL",
@@ -2645,7 +2595,6 @@
     "page": "3A WC Sarf tanıtımı · sayfa 17",
     "code": "",
     "imageUrl": "assets/KIEHL_17_ECONA_KONZENTRAT.jpg",
-    "sourceUrl": "docs/3a-wc-sarf-tanitim.pdf",
     "imageNote": "3A tanıtım dosyasındaki üretici ürün fotoğrafından hazırlanmıştır.",
     "recordType": "Ürün",
     "manufacturer": "KIEHL",
