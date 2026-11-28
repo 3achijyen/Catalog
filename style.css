@@ -261,3 +261,48 @@ body.modal-open{overflow:hidden}
 .concept-product-image{width:100%;height:100%;max-height:250px;display:block;object-fit:contain;background:#f5f7f9}
 .detail-image .concept-product-image{height:300px;max-height:480px}
 .basket-row .concept-product-image{width:50px;height:48px;min-width:50px}
+
+/* 3A premium catalog visual refresh */
+.catalog-section{background:#0d141c;color:#f2f5f8;position:relative;overflow:hidden}
+.catalog-section:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 0%,#26374788,transparent 42%),radial-gradient(ellipse at 92% 38%,#172a3a88,transparent 38%)}
+.catalog-section>.wrap{position:relative;z-index:1}
+.catalog-title h2{color:#f4f6f8}
+.catalog-title>p{color:#aab6c1}
+.catalog-tools select,.searchbox{background:#151f2a;border-color:#34414d;color:#e9eef3}
+.searchbox input{background:transparent;color:#f2f5f8}
+.searchbox input::placeholder{color:#8d9aa6}
+.result-count{color:#a5b1bc}
+.chip{background:#17222d;border-color:#34414d;color:#c8d1d9}
+.chip.selected,.chip:hover{background:#f47a0b;border-color:#f47a0b;color:#fff}
+.product-grid{gap:18px}
+.product-card{position:relative;overflow:hidden;border:1px solid #303c48;border-radius:11px;background:linear-gradient(155deg,#1b2631 0%,#111a23 70%,#0d151d 100%);box-shadow:0 14px 36px #0005;transition:transform .25s,border-color .25s,box-shadow .25s}
+.product-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#f47a0b,transparent);opacity:.7}
+.product-card:hover{transform:translateY(-5px);border-color:#f47a0b88;box-shadow:0 22px 48px #0008}
+.product-card .product-img{height:218px;margin:12px 12px 0;border-radius:7px;background:radial-gradient(ellipse at 50% 35%,#f9fbfc 0%,#e8edf0 68%,#dce3e8 100%);position:relative;overflow:hidden}
+.product-card .product-img:after{content:"";position:absolute;inset:auto 0 0;height:36px;background:linear-gradient(transparent,#dce3e855);pointer-events:none}
+.product-card .product-img img{width:100%;height:100%;max-height:none;object-fit:contain;padding:12px;background:transparent}
+.product-card .product-img .concept-product-image{background:transparent}
+.product-card .brand-tag{top:10px;left:10px;z-index:2;background:#101923;color:#fff;border:1px solid #ffffff24}
+.product-card .visual-note{position:absolute;z-index:2;right:9px;top:11px;padding:5px 7px;border-radius:3px;background:#111b25d9;color:#dce4eb;font-size:7px;font-weight:800;letter-spacing:.65px}
+.product-content{padding:16px 17px 17px;color:#edf2f6}
+.product-content .type{color:#ff9a36}
+.product-content h3{color:#f4f6f8;font-size:15px;min-height:39px}
+.product-content p{color:#b7c2cc;font-size:11px;line-height:1.6}
+.product-card .product-meta{color:#9eabb6;border-color:#34414d}
+.product-actions button{min-height:38px;border-radius:5px}
+.product-actions .details{background:transparent;border-color:#77838e;color:#edf2f6}
+.product-actions .details:hover{border-color:#fff;background:#ffffff0d}
+.product-actions .add{background:linear-gradient(135deg,#ff941f,#ed6c00);border-color:#ff8b14;box-shadow:0 5px 14px #f47a0b2c}
+.catalog-foot{color:#9ba8b3}
+.catalog-foot .btn.outline.dark{color:#e7edf2;border-color:#52606c}
+.modal{background:#121b25;color:#edf2f6;border:1px solid #34414d}
+.detail-image{background:radial-gradient(ellipse at center,#f8fafb,#dfe6ea);padding:12px}
+.detail-image img{border-radius:5px}
+.detail-copy h2{color:#f3f5f7!important}
+.detail-copy>p{color:#c0c9d3!important}
+.detail-features h3,.detail-specs h3{color:#e9edf2}
+.detail-features ul{color:#c4cdd6}
+.detail-specs th{color:#b3bec9;border-color:#39424f}
+.detail-specs td{color:#f0f3f6;border-color:#39424f}
+@media(max-width:760px){.product-grid{gap:10px}.product-card .product-img{height:150px;margin:8px 8px 0}.product-content{padding:11px}.product-content h3{font-size:12px}.product-card .visual-note{font-size:6px;top:7px;right:6px}.product-card .brand-tag{top:7px;left:7px;font-size:7px}}
+@media(max-width:420px){.product-card .product-img{height:125px}.product-content{padding:9px}.product-actions button{min-height:35px}}
