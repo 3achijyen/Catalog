@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3A Hijyen | Ürün ve Marka Kataloğu</title>
+<meta name="description" content="3A Hijyen profesyonel temizlik, hijyen, kağıt ve dispenser ürünleri kataloğu.">
+<style>
+:root{--bg:#0a0e13;--bg2:#10161d;--card:#151c24;--card2:#1b232d;--line:#243040;--text:#eef2f5;--muted:#9aa7b3;--orange:#f47a0b;--orange2:#ff9431}
+*{box-sizing:border-box}
+html{background:#e9edf1}
+body{margin:0;color:var(--text);background:var(--bg);font:10pt/1.48 Arial,Helvetica,sans-serif}
+button{font:inherit}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 24px;background:#10161df2;border-bottom:1px solid var(--line)}
+.toolbar b{letter-spacing:.08em}.toolbar small{color:var(--muted)}
+.action{border:0;border-radius:6px;background:var(--orange);color:#fff;font-weight:800;padding:11px 18px;cursor:pointer}
+.action:hover{background:var(--orange2)}
+#status{padding:10px 24px;color:var(--muted);background:var(--bg2);font-size:9pt}
+.cover{min-height:250mm;padding:26mm 20mm 20mm;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;background:radial-gradient(circle at 82% 22%,#293746 0,transparent 38%),linear-gradient(135deg,#0a0e13,#151c24)}
+.cover:after{content:"";position:absolute;width:105mm;height:105mm;border:1px solid #f47a0b55;border-radius:50%;right:-28mm;top:50mm;box-shadow:0 0 0 15mm #f47a0b08,0 0 0 30mm #f47a0b06}
+.brandmark{font-size:42pt;font-weight:900;letter-spacing:-.08em;color:var(--orange);line-height:1}
+.brandmark span{display:block;margin-top:7px;font-size:10pt;letter-spacing:.34em;color:#e5e9ed}
+.cover h1{font-size:38pt;line-height:1.05;max-width:150mm;letter-spacing:-.04em;margin:0 0 10mm}
+.cover h1 em{font-style:normal;color:var(--orange)}
+.cover p{max-width:125mm;color:#b5c0c9;font-size:13pt}
+.coverline{height:3px;width:30mm;background:var(--orange);margin:0 0 8mm}
+.coverstats{display:flex;gap:10mm;flex-wrap:wrap;margin-top:15mm}
+.stat strong{display:block;font-size:24pt;color:#fff}.stat small{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:8pt}
+.coverfoot{border-top:1px solid #ffffff22;padding-top:7mm;color:#9aa7b3;display:flex;justify-content:space-between;gap:10mm;font-size:8pt}
+.catalog{padding:12mm 14mm 18mm}
+.intro{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:5mm;margin-bottom:8mm}
+.intro h2{margin:0;font-size:22pt;letter-spacing:-.04em}.intro p{color:var(--muted);margin:0}
+.brand-index{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8mm}
+.brand-pill{background:var(--card2);border:1px solid var(--line);padding:5px 10px;border-radius:30px;font-size:8pt;color:#e9edf1}
+.category{margin:0 0 9mm;break-inside:auto}
+.category-head{display:flex;align-items:center;gap:10px;margin:0 0 4mm;padding:0 0 3mm;border-bottom:1px solid var(--line);break-after:avoid}
+.category-head:before{content:"";width:4px;height:9mm;background:var(--orange);border-radius:2px}
+.category-head h3{font-size:16pt;margin:0;letter-spacing:-.03em}
+.category-head span{margin-left:auto;color:var(--muted);font-size:8pt}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.product{display:grid;grid-template-columns:27mm 1fr;gap:4mm;background:var(--card);border:1px solid var(--line);border-radius:7px;padding:4mm;break-inside:avoid;page-break-inside:avoid;min-height:49mm}
+.photo{width:27mm;height:29mm;object-fit:contain;background:#fff;border-radius:4px;padding:2mm}
+.no-photo{width:27mm;height:29mm;border-radius:4px;background:linear-gradient(145deg,#242e39,#10161d);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--orange);font-weight:900;font-size:10pt;letter-spacing:-.04em}
+.product-main{min-width:0}
+.product-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:1.5mm}
+.brand{font-size:7pt;font-weight:800;letter-spacing:.12em;color:var(--orange)}
+.cat-tag{font-size:7pt;color:#aeb9c3}
+.product h4{font-size:11pt;line-height:1.2;margin:0 0 2mm;color:#fff}
+.desc{font-size:8pt;color:#c0c9d1;margin:0 0 2mm}
+.meta{font-size:7.5pt;color:#fff;background:#202a35;border-left:2px solid var(--orange);padding:2mm 2.5mm;margin:2mm 0}
+.code{font-size:7.5pt;color:#ffb36f;margin:1.5mm 0}
+.features{margin:2mm 0 0;padding-left:4mm;color:#b7c2cb;font-size:7.2pt}
+.features li{margin:0 0 1mm}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:1mm 3mm;margin-top:2mm}
+.spec{font-size:7pt;color:#c0c9d1;border-top:1px solid #ffffff13;padding-top:1mm}
+.spec b{color:#fff;font-weight:700}
+.empty-note{font-size:7pt;color:#8d9aa6;font-style:italic;margin-top:2mm}
+.endnote{margin-top:10mm;padding:5mm;border:1px solid var(--line);background:var(--card);border-radius:6px;color:var(--muted);font-size:8pt}
+@page{size:A4;margin:12mm 12mm 14mm}
+@media print{
+ html,body{background:var(--bg)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .toolbar,#status{display:none!important}
+ .cover{min-height:273mm;page-break-after:always;break-after:page}
+ .catalog{padding:0}
+ .intro{margin-top:0}
+ .category{break-inside:auto}
+ .category-head{break-after:avoid}
+ .product{break-inside:avoid;page-break-inside:avoid}
+ .endnote{break-inside:avoid}
+}
+@media screen{
+ .cover,.catalog{max-width:210mm;margin:12px auto;box-shadow:0 5px 28px #0003}
+ .cover{min-height:297mm}
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <div><b>3A HIJYEN</b><br><small>Marka ve ürün kataloğu · Baskıya hazır sürüm</small></div>
+  <button class="action" onclick="window.print()">PDF OLARAK KAYDET</button>
+</div>
+<div id="status">Ürün kataloğu hazırlanıyor…</div>
+<section class="cover">
+  <div>
+    <div class="brandmark">3A<span>ENDÜSTRİYEL HİJYEN</span></div>
+  </div>
+  <div>
+    <div class="coverline"></div>
+    <h1>Profesyonel<br><em>Hijyen Çözümleri</em></h1>
+    <p>İşletmeler, sağlık kuruluşları, oteller ve profesyonel kullanım alanları için temizlik kimyasalları, kağıt ürünleri, dispenser sistemleri ve ekipmanlar.</p>
+    <div class="coverstats">
+      <div class="stat"><strong id="coverCount">198</strong><small>Ürün kaydı</small></div>
+      <div class="stat"><strong>04</strong><small>Marka</small></div>
+      <div class="stat"><strong>18+</strong><small>Ürün kategorisi</small></div>
+    </div>
+  </div>
+  <div class="coverfoot"><span>3A ENDÜSTRİYEL HİJYEN</span><span>ÜRÜN VE MARKA KATALOĞU</span><span>3achijyen.github.io/Catalog</span></div>
+</section>
+<main class="catalog">
+  <div class="intro">
+    <div><h2>Ürün Koleksiyonu</h2><p>Markalara ve ürün gruplarına göre düzenlenmiştir.</p></div>
+    <p id="productCount">198 ürün</p>
+  </div>
+  <div class="brand-index" id="brandIndex"></div>
+  <div id="catalogContent"></div>
+  <div class="endnote"><b>Bilgilendirme:</b> Bu katalog, 3A Hijyen dijital kataloğunda bulunan ürün kayıtlarından oluşturulmuştur. Ürün kodu, ambalaj, ölçü ve teknik bilgiler, ilgili ürün kaydında mevcut olduğu şekliyle aktarılır. Bazı tanıtım gruplarında tekil model veya teknik bilgi belirtilmemiş olabilir. Güncel stok, fiyat ve tedarik bilgisi için 3A Hijyen ile iletişime geçiniz.</div>
+</main>
+<script>
+(async()=>{
+ const status=document.getElementById('status');
+ const base=new URL('.',location.href);
+ try{
+  const [a,b]=await Promise.all([
+   fetch(new URL('data/products.json',base)).then(r=>{if(!r.ok)throw Error('Ürün verisi yüklenemedi');return r.json()}),
+   fetch(new URL('data/catalog-expansion.json',base)).then(r=>r.ok?r.json():[])
+  ]);
+  const products=[...a,...b];
+  const brands=[...new Set(products.map(p=>p.brand||'3A'))].sort();
+  document.getElementById('coverCount').textContent=products.length;
+  document.getElementById('productCount').textContent=products.length+' ürün kaydı';
+  document.getElementById('brandIndex').innerHTML=brands.map(x=>'<span class="brand-pill">'+esc(x)+'</span>').join('');
+  const groups=new Map();
+  products.forEach(p=>{const k=p.cat||'Diğer Ürünler';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(p)});
+  const content=document.getElementById('catalogContent');
+  content.innerHTML=[...groups.entries()].map(([cat,list])=>
+   '<section class="category"><div class="category-head"><h3>'+esc(cat)+'</h3><span>'+list.length+' ürün</span></div><div class="grid">'+list.map(card).join('')+'</div></section>'
+  ).join('');
+  status.textContent=products.length+' ürün kaydı · '+brands.join(' / ')+' · PDF çıktısı için sağ üstteki düğmeyi kullanın.';
+ }catch(e){status.textContent='Katalog verileri yüklenemedi: '+e.message;status.style.color='#ff8a80'}
+ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ function card(p){
+  const src=p.imageUrl||p.imgUrl||'';
+  const image=src?'<img class="photo" src="'+esc(src)+'" alt="'+esc(p.name)+'" onerror="this.outerHTML=\'<div class=&quot;no-photo&quot;>'+esc(p.brand||'3A')+'</div>\'">':'<div class="no-photo">'+esc(p.brand||'3A')+'</div>';
+  const specs=(p.specs||[]).map(s=>'<div class="spec"><b>'+esc(s.Özellik||s.label||'')+':</b> '+esc(s.Değer||s.value||'')+'</div>').join('');
+  const features=(p.features||[]).map(x=>'<li>'+esc(x)+'</li>').join('');
+  const hasSpecs=!!(p.specs&&p.specs.length);
+  const hasFeatures=!!(p.features&&p.features.length);
+  return '<article class="product"><div>'+image+'</div><div class="product-main"><div class="product-top"><span class="brand">'+esc(p.brand||'3A')+'</span><span class="cat-tag">'+esc(p.cat||'Ürün')+'</span></div><h4>'+esc(p.name)+'</h4><p class="desc">'+esc(p.desc||'Ürün açıklaması katalog kaydında belirtilmemiştir.')+'</p>'+(p.meta?'<div class="meta">'+esc(p.meta)+'</div>':'')+(p.code?'<div class="code">Ürün kodu: '+esc(p.code)+'</div>':'')+(hasFeatures?'<ul class="features">'+features+'</ul>':'')+(hasSpecs?'<div class="specs">'+specs+'</div>':'')+(!hasFeatures&&!hasSpecs?'<div class="empty-note">Bu ürün grubu için katalog kaydında ek teknik detay bulunmamaktadır.</div>':'')+'</div></article>';
+ }
+})();
+</script>
+</body>
+</html>
