@@ -1,106 +1,5 @@
 [
   {
-    "name": "SPULFIX",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Elde bulaşık yıkama deterjanı. Yağ ve kirleri derinlemesine temizleyen, kolay durulanan sıvı ürün.",
-    "meta": "pH 5,5–6,5 · 20 L · 32001837",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 7",
-    "code": "32001837",
-    "imageUrl": "assets/NILCO_07_SPULFIX.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001837"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "ELDE BULAŞIK YIKAMA DETERJANI"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "5,5–6,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "3-6 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "20 L/20,6 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001837 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Yağları ve kirleri derinlemesine temizleyen yüksek aktif madde içeren sıvı elde bulaşık yıkama ürünüdür.",
-      "Nötr pH değerine göre formüle edilmiştir.",
-      "Kolayca durulanır ve yüzeylerde leke ya da tabaka bırakmaz."
-    ]
-  },
-  {
-    "name": "FIX",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda kullanım için formüle edilmiştir.",
-    "meta": "pH 6,5–7,5 · 5 L / 20 L · 32001823 / 32001822",
-    "img": "nilco-blue2.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 7",
-    "code": "32001823 / 32001822",
-    "imageUrl": "assets/NILCO_07_FIX.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "5 L / 20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001823",
-      "32001822"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "ELDE BULAŞIK YIKAMA DETERJANI"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "6,5–7,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "1-3 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "5 L/5,1 kg PE Bidon · 20 L/20,4 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001823 (4x5 L Koli) · 32001822 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Her türlü su şartlarında ve sıcaklıkta mükemmel sonuç veren, farklı aktif maddelerden meydana gelen yüksek performanslı üründür.",
-      "Nötr pH değerine göre formüle edilmiştir.",
-      "Kolayca durulanır ve yüzeylerde leke ya da tabaka bırakmaz."
-    ]
-  },
-  {
     "name": "FIX POWER",
     "brand": "NILCO",
     "cat": "Mutfak Hijyeni",
@@ -150,109 +49,6 @@
       "Bulaşıklardaki yağı ve kurumuş gıdayı temizleyerek kolay durulanabilen ve lekesiz görünüm kazandırır.",
       "Kurumuş gıda ve yağlar üzerinde çok etkindir.",
       "Nilco dozaj sistemi ile kullanılır."
-    ]
-  },
-  {
-    "name": "FIX MATİK",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder; Nilco dozaj pompalarıyla dozajlanır.",
-    "meta": "pH 12–13 · 20 L · 32001430",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 7",
-    "code": "32001430",
-    "imageUrl": "assets/NILCO_07_FIX_MATIK.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Nilco Fix Matik",
-    "variant": "20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001430"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "BULAŞIK MAKİNESİ DETERJANI"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "12–13"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "1,5-4,5 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "20 L/23,4 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001430 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Kirli yüzeylere çok iyi nüfuz ederek her türlü yağ kalıntısını emülsiye eder.",
-      "Çözünen kirlerin yüzeye tekrar yapışmasını önler.",
-      "Su sertliğinden kaynaklanan zararlı etkileri yok eder, kireçlenmeye neden olmaz.",
-      "Yıkanan malzemelerin sırlarına zarar vermez.",
-      "Nilco dozaj pompaları ile dozajlanır."
-    ]
-  },
-  {
-    "name": "FIX MATİK SW",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Yumuşak sularda etkili bulaşık makinesi deterjanı.",
-    "meta": "pH 11–13 · 20 L · 32001512",
-    "img": "nilco-blue2.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 7",
-    "code": "32001512",
-    "imageUrl": "assets/NILCO_07_FIX_MATIK_SW.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Nilco Fix Matik",
-    "variant": "20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001512"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "YUMUŞAK SULARDA ETKİLİ BULAŞIK MAKİNESİ DETERJANI"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "11–13"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "2-5 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "20 L/23,4 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001512 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Kirli yüzeylere çok iyi nüfuz ederek her türlü yağ kalıntısını emülsiye eder.",
-      "Çözünen kirlerin yüzeye tekrar yapışmasını önler.",
-      "Yıkanan malzemelerin sırlarına zarar vermez.",
-      "Nilco dozaj pompaları ile dozajlanır."
     ]
   },
   {
@@ -356,104 +152,6 @@
     ]
   },
   {
-    "name": "RINSE",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Bulaşık makinesi durulama ürünü. Lekesiz, kuru ve parlak sonuç için.",
-    "meta": "pH 2,5–3,5 · 20 L · 32002118",
-    "img": "nilco-blue2.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 8",
-    "code": "32002118",
-    "imageUrl": "assets/NILCO_08_RINSE.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Nilco Rinse",
-    "variant": "20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 8",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32002118"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "BULAŞIK MAKİNESİ DURULAMA ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "2,5–3,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "0,2-1,2 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "20 L/20,8 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32002118 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Formülasyonunda yağ ve kir çözücü aktif maddeler, organik çözücüler içerir.",
-      "Yıkanan malzemelerde deterjan kalıntısı kalmasını önler, lekesiz, kuru ve parlak olmalarını sağlar."
-    ]
-  },
-  {
-    "name": "RINSE SW",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Yumuşak sularda etkili bulaşık makinesi durulama ürünü.",
-    "meta": "pH 2,5–3,5 · 20 L · 32002119",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 8",
-    "code": "32002119",
-    "imageUrl": "assets/NILCO_08_RINSE_SW.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Nilco Rinse",
-    "variant": "20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 8",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32002119"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "YUMUŞAK SULARDA ETKİLİ BULAŞIK MAKİNESİ DURULAMA ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "2,5–3,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "2-5 ml/10 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "20 L= 20,4 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32002119 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Formülasyonunda yağ ve kir çözücü aktif maddeler, organik çözücüler içerir.",
-      "Yıkanan malzemelerde deterjan kalıntısı kalmasını önler, lekesiz, kuru ve parlak olmalarını sağlar."
-    ]
-  },
-  {
     "name": "RINSE N",
     "brand": "NILCO",
     "cat": "Mutfak Hijyeni",
@@ -504,56 +202,6 @@
     ]
   },
   {
-    "name": "PREDEEP",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Sıvı leke giderici ön bastırma ürünü.",
-    "meta": "pH 11–13 · 5 L · 32001742",
-    "img": "nilco-pink.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 8",
-    "code": "32001742",
-    "imageUrl": "assets/NILCO_08_PREDEEP.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 8",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001742"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "SIVI LEKE GİDERİCİ ÖN BASTIRMA ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "11–13"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "2-5 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "5 L/5,5 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001742 (4x5 L Koli)"
-      }
-    ],
-    "features": [
-      "Çok lekeli ve kirli kaplardaki çay, kahve ve meyve gibi inatçı lekeler ile nişastalı kalıntıları mükemmel temizler.",
-      "İçerdiği klor sayesinde hijyen sağlar.",
-      "Porselen, cam, seramik ve paslanmaz çelik mutfak eşyaları üzerinde güvenle kullanılabilir."
-    ]
-  },
-  {
     "name": "METALLIC CLEANER",
     "brand": "NILCO",
     "cat": "Mutfak Hijyeni",
@@ -600,110 +248,6 @@
     "features": [
       "Porselen tabaklar üzerinde, metal bıçakların bıraktığı iz ve lekeleri, porselen fincanların içinde, metal kaşıkların bıraktığı iz ve lekeleri mükemmel temizler.",
       "Daldırma yöntemi ile uygulanarak porselen üzerindeki metal çizikler kolayca ve tamamen giderilir."
-    ]
-  },
-  {
-    "name": "GREASE POWER",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Ağır yağ çözücü ve fırın temizleme ürünü.",
-    "meta": "pH 12–13 · 800 ml · 32001581",
-    "img": "nilco-small.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 9",
-    "code": "32001581",
-    "imageUrl": "assets/NILCO_09_GREASE_POWER.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "800 ml",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 9",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001581"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "AĞIR YAĞ ÇÖZÜCÜ FIRIN TEMİZLEME ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "12–13"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "Temizlenecek yüzeye direkt uygulanır."
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "800 ml/880 g PE Şişe"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001581 (6x800 ml Koli)"
-      }
-    ],
-    "features": [
-      "Ocak, fırın, ızgara gibi mutfak ekipmanlarının üzerindeki karbonize olmuş ve yanmış yağları temizler.",
-      "Fritözler ve davlumbazlar için uygun temizleyicidir.",
-      "Yüzey aktif madde ve solvent karışımı yüksek alkali bir üründür.",
-      "Yağları parçalar ve çözer."
-    ]
-  },
-  {
-    "name": "GRILL",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Yanmış yağ, ızgara ve fırın temizleyici.",
-    "meta": "pH 12–13 · 800 ml / 5 L · 32001599 / 32001654",
-    "img": "nilco-small.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 9",
-    "code": "32001599 / 32001654",
-    "imageUrl": "assets/NILCO_09_GRILL.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "800 ml / 5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 9",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001599",
-      "32001654"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "YANMIŞ YAĞ, IZGARA VE FIRIN TEMİZLEYİCİ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "12–13"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "Direkt yüzeye uygulanır. Ağır yanmış lekeler için %10’luk bir çözelti hazırlanır."
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "800 ml/864 g PE Şişe · 5 L/5,4 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001599 (6x800 ml Koli) · 32001654 (4x5 L Koli)"
-      }
-    ],
-    "features": [
-      "Ocak, fırın, ızgara gibi mutfak ekipmanlarının üzerindeki yanmış yağları temizler.",
-      "Fritözler ve davlumbazlar için uygun temizleyicidir.",
-      "Alkali bir üründür.",
-      "Yağları parçalar ve çözer.",
-      "Doğada kolayca parçalanır."
     ]
   },
   {
@@ -758,105 +302,6 @@
     ]
   },
   {
-    "name": "BISTRO",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Mutfak yüzeyleri için kir ve yağ çözücü.",
-    "meta": "pH 11,5–12,5 · 5 L / 20 L · 32001856 / 32001857",
-    "img": "nilco-green.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 9",
-    "code": "32001856 / 32001857",
-    "imageUrl": "assets/NILCO_09_BISTRO.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "5 L / 20 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 9",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001856",
-      "32001857"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "MUTFAK YÜZEYLERİ İÇİN KİR VE YAĞ ÇÖZÜCÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "11,5–12,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "5-10 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "5 L/5,6 kg PE Bidon · 20 L/22,4 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001856 (4x5L Koli) · 32001857 (20 L PE Bidon)"
-      }
-    ],
-    "features": [
-      "Güçlü formülü ile endüstriyel mutfaklar ve gıda üretim tesislerinde, gıda ile temas eden her türlü yüzeyler, ekipman ve tezgahların temizliğinde kullanılan yüksek performanslı, inatçı protein ve yağ çözücü bir üründür."
-    ]
-  },
-  {
-    "name": "SANITIZER",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "QAC bazlı yüzey temizlik ve hijyen ürünü.",
-    "meta": "pH 10,0–12,0 · 5 L · 32001571",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 10",
-    "code": "32001571",
-    "imageUrl": "assets/NILCO_10_SANITIZER.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 10",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001571"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "QAC BAZLI YÜZEY TEMİZLİK VE HİJYEN ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "10,0–12,0"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "10-20 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "5 L/5 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001571 (4x5 L Koli)"
-      }
-    ],
-    "features": [
-      "Endüstriyel mutfaklar ve gıda üretimi yapılan tesislerde, yüzeyler, ekipman ve tezgahların hijyenik temizliğinde kullanılan konsantre bir üründür.",
-      "İçerdiği QAC sayesinde tüm yüzeylerde etkin hijyen sağlar.",
-      "Alüminyum dahil her tür yüzey için uygundur."
-    ]
-  },
-  {
     "name": "ALCOSURF 700",
     "brand": "NILCO",
     "cat": "Mutfak Hijyeni",
@@ -908,55 +353,6 @@
       "Korozif değildir.",
       "Gıda ile temas halindeki, her türlü metal, plastik, cam v.b. her yüzeyde güvenle kullanılır ve hijyen sağlar.",
       "Uçucudur, koku bırakmaz."
-    ]
-  },
-  {
-    "name": "DESCALER",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Bulaşık makinesi için kireç çözücü.",
-    "meta": "pH 1,5–2,5 · 1 L / 5 L · 32001884 / 32001979",
-    "img": "nilco-blue2.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 10",
-    "code": "32001884 / 32001979",
-    "imageUrl": "assets/NILCO_10_DESCALER.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "1 L / 5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 10",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001884",
-      "32001979"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "BULAŞIK MAKİNESİ İÇİN KİREÇ ÇÖZÜCÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "1,5–2,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "4-8 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "1 L/1,06 kg PE Şişe · 5 L/5,30 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001884 (4x5 L Koli) · 32001979 (6x1 L Koli)"
-      }
-    ],
-    "features": [
-      "Bulaşık makineleri, çay-kahve makineleri ve diğer yüzeylerde oluşmuş kireç birikintilerini en iyi şekilde parçalayarak çözer ve parlatır."
     ]
   },
   {
@@ -1950,107 +1346,6 @@
       "Gıda sanayi üretim alanlarında, mezbahalarda ve sanayi tipi mutfaklarda, hastanelerde güvenle kullanılır.",
       "Mükemmel hijyen ve temizlik sağlar.",
       "Çevre sağlığına uygundur, doğada kolayca parçalanır."
-    ]
-  },
-  {
-    "name": "ACTIVE",
-    "brand": "NILCO",
-    "cat": "Genel Alan Hijyeni",
-    "desc": "Banyo ve tuvalet temizlik ürünü.",
-    "meta": "pH 2,2–3,2 · 800 ml / 5 L · 32001546 / 32001650",
-    "img": "nilco-pink.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 24",
-    "code": "32001546 / 32001650",
-    "imageUrl": "assets/NILCO_24_ACTIVE.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Genel Alan Hijyeni",
-    "variant": "800 ml / 5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 24",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001546",
-      "32001650"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "BANYO VE TUVALET TEMİZLİK ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "2,2–3,2"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "Çok kirli ve kireçli yüzeylerde direkt kullanılır. Günlük temizlikte 10-20 ml/L su kullanılır."
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "800 ml/840 g PE Şişe · 5 L/5,25 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001546 (6x800 ml Koli) · 32001650 (4x5 L Koli)"
-      }
-    ],
-    "features": [
-      "Seramik, emaye yüzeylerde musluk, armatür, küvet ve lavabolarda zamanla biriken kireç, pas lekesi, sabun kalıntıları ve kiri temizler.",
-      "Aside dayanıklı tüm yüzey ve malzemelerde kullanılabilir.",
-      "Metal yüzeylerde korozyona neden olmaz.",
-      "Yüzeyleri çizmeden temizler, parlatır.",
-      "Özel nano teknoloji formülü sayesinde, düzenli kullanımda yüzeyi kaplayan nano parçacıklar kirlenmeyi geciktirir, su izi oluşumunu engeller."
-    ]
-  },
-  {
-    "name": "WC CLEANER",
-    "brand": "NILCO",
-    "cat": "Genel Alan Hijyeni",
-    "desc": "Tuvalet temizleme ürünü. Tuvalet ve pisuvarların kenar kıvrımları içerisinde ve etrafında oluşan her türlü inatçı sararma lekesi ve kireç birikintilerini temizlemede etkilidir..",
-    "meta": "pH 1,5–2,5 · 800 ml · 32001451",
-    "img": "nilco-small.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 24",
-    "code": "32001451",
-    "imageUrl": "assets/NILCO_24_WC_CLEANER.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Genel Alan Hijyeni",
-    "variant": "800 ml",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 24",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001451"
-    ],
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "TUVALET TEMİZLEME ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "1,5–2,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "Ürün direkt kullanılır."
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "800 ml/840 kg PE Şişe"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001451 (6x800 ml Koli)"
-      }
-    ],
-    "features": [
-      "Tuvalet ve pisuvarların kenar kıvrımları içerisinde ve etrafında oluşan her türlü inatçı sararma lekesi ve kireç birikintilerini temizlemede etkilidir.."
     ]
   },
   {
@@ -5097,55 +4392,6 @@
     "productCodes": []
   },
   {
-    "name": "MUNDUS",
-    "brand": "NILCO",
-    "cat": "Mutfak Hijyeni",
-    "desc": "Meyve ve sebzeler için klorlu hijyenik durulama ürünü.",
-    "meta": "pH 10,5–11,5 · 5 L · 32001565",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 10",
-    "imageUrl": "assets/NILCO_10_MUNDUS.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Mutfak Hijyeni",
-    "variant": "5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 10",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001565"
-    ],
-    "code": "32001565",
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "MEYVE/SEBZE İÇİN KLORLU HİJYENİK DURULAMA ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "10,5–11,5"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "5 ml/1 L Su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "5 L/5,2 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001565 (4x5 L Koli)"
-      }
-    ],
-    "features": [
-      "Meyve ve sebzelerin temizliğinde kullanılan hijyenik durulama maddesidir.",
-      "Koku ve kalıntı bırakmaz, temiz su ile durulanır.Her tip sebze ve meyvede hijyen sağlar."
-    ]
-  },
-  {
     "name": "DESOXY NORINSE 635",
     "brand": "NILCO",
     "cat": "Mutfak Hijyeni",
@@ -5398,61 +4644,6 @@
       }
     ],
     "features": [
-      "Suya dayanıklı tüm yüzeylerin temizliği için kullanılabilir.",
-      "Mükemmel temizlik sağlar.",
-      "Temizlenen yüzeyin doğal parlaklığını korur, Işıl ışıl bir görüntü sağlar.",
-      "Durulama gerektirmez.",
-      "İz ve yapışkanlık bırakmaz.",
-      "Hızlı kurur. pH nötr’dür.",
-      "Hoş koku sağlar."
-    ]
-  },
-  {
-    "name": "ALKOHOLREINIGER",
-    "brand": "NILCO",
-    "cat": "Genel Alan Hijyeni",
-    "desc": "Alkol bazlı yüzey temizleme ürünü.",
-    "meta": "pH 6–7 · 1 L · 32000916",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 22",
-    "imageUrl": "assets/NILCO_22_ALKOHOLREINIGER.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Genel Alan Hijyeni",
-    "variant": "1 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 22",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32000916"
-    ],
-    "code": "32000916",
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "ALKOL BAZLI YÜZEY TEMİZLEME ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "6–7"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "Otomatlarda: 10 -20 ml/1 L su Paspasla silmede: 5-15 ml/1 L su"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "1 L/900 g PE Şişe"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32000916 (12x1 L Koli)"
-      }
-    ],
-    "features": [
-      "Alkol bazlı yüzey temizlik ürünüdür.",
       "Suya dayanıklı tüm yüzeylerin temizliği için kullanılabilir.",
       "Mükemmel temizlik sağlar.",
       "Temizlenen yüzeyin doğal parlaklığını korur, Işıl ışıl bir görüntü sağlar.",
@@ -5739,58 +4930,6 @@
       "Parfüm içerir.",
       "Duvar, zemin ve mobilya dahil tüm yüzeylerde kullanılabilen özel formülü ile kalıntı bırakmaz.",
       "Seyreltilerek çok amaçlı olarak kullanıldığından ekonomik bir üründür."
-    ]
-  },
-  {
-    "name": "BANEX",
-    "brand": "NILCO",
-    "cat": "Genel Alan Hijyeni",
-    "desc": "Kireç sökücü günlük bakım ürünü.",
-    "meta": "pH 1–2 · 800 ml / 5 L · 32001452 / 32001647",
-    "img": "nilco-blue.jpg",
-    "page": "Nilco kataloğu · PDF sayfa 24",
-    "imageUrl": "assets/NILCO_26_BANEX.jpg",
-    "imageNote": "Nilco resmî kataloğundaki ürün fotoğrafından hazırlanmıştır.",
-    "recordType": "Ürün",
-    "manufacturer": "NILCO",
-    "productFamily": "Genel Alan Hijyeni",
-    "variant": "800 ml / 5 L",
-    "productCodeStatus": "Ürün kodları Nilco kataloğundan doğrulandı",
-    "sourcePage": "Nilco kataloğu · PDF sayfa 24",
-    "sourceFile": "KİMYASAL KATALOG.pdf",
-    "photoStatus": "Üretici görseli (Nilco kataloğu)",
-    "productCodes": [
-      "32001452",
-      "32001647"
-    ],
-    "code": "32001452 / 32001647",
-    "specs": [
-      {
-        "Özellik": "Ürün tipi",
-        "Değer": "KİREÇ SÖKÜCÜ GÜNLÜK BAKIM ÜRÜNÜ"
-      },
-      {
-        "Özellik": "pH (%1 çözelti)",
-        "Değer": "1–2"
-      },
-      {
-        "Özellik": "Dozaj",
-        "Değer": "Manuel kullanım: 1/10 L su Makinede: 250 ml/1 L"
-      },
-      {
-        "Özellik": "Ambalaj",
-        "Değer": "800 ml/1060 g PE Şişe · 5 L/6,6 kg PE Bidon"
-      },
-      {
-        "Özellik": "Ürün kodu",
-        "Değer": "32001452 (6x800 ml Koli) · 32001647 (4x5 L Koli)"
-      }
-    ],
-    "features": [
-      "Aside dayanıklı tüm yüzey ve materyallerde kullanılabilir.",
-      "Güçlü formülüyle yüzeylerde ve ekipmanlarda oluşan kireç, çimento, beton tortularını ve pas lekelerini yok eder.",
-      "Düşük köpüklüdür, kolay durulanır.",
-      "Alüminyum ve bakır alaşımlarıyla temas ettirilmemelidir."
     ]
   },
   {
@@ -7445,5 +6584,1086 @@
     "sourceFile": "3A HİJYEN WC SARF ÜRÜN TANITIM.pdf",
     "photoStatus": "3A tanıtım dosyasındaki görsel",
     "productCodes": []
+  },
+  {
+    "name": "FIX",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yüksek performanslı elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda etkilidir; kolay durulanır ve yüzeyde leke ya da tabaka bırakmaz.",
+    "meta": "5 L / 5,1 kg · pH 6–8 · 32001823",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001823",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "FIX",
+    "variant": "5 L / 5,1 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001823"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Elde bulaşık yıkama deterjanı"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,1 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "6–8"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "1–3 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001823"
+      }
+    ],
+    "features": [
+      "Yüksek performanslı elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda etkilidir; kolay durulanır ve yüzeyde leke ya da tabaka bırakmaz.",
+      "Her türlü su şartlarında ve sıcaklıkta kullanım için formüle edilmiştir."
+    ]
+  },
+  {
+    "name": "FIX",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yüksek performanslı elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda etkilidir; kolay durulanır ve yüzeyde leke ya da tabaka bırakmaz.",
+    "meta": "20 L / 20,4 kg · pH 6–8 · 32001822",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001822",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "FIX",
+    "variant": "20 L / 20,4 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001822"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Elde bulaşık yıkama deterjanı"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,4 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "6–8"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "1–3 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001822"
+      }
+    ],
+    "features": [
+      "Yüksek performanslı elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda etkilidir; kolay durulanır ve yüzeyde leke ya da tabaka bırakmaz.",
+      "Her türlü su şartlarında ve sıcaklıkta kullanım için formüle edilmiştir."
+    ]
+  },
+  {
+    "name": "SPULFIX",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yüksek aktif madde içeren sıvı elde bulaşık yıkama deterjanı. Yağ ve kirleri derinlemesine temizler, kolay durulanır ve yüzeyde leke veya tabaka bırakmaz.",
+    "meta": "20 L / 20,6 kg · pH 5–7 · 32001837",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001837",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "SPULFIX",
+    "variant": "20 L / 20,6 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001837"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Elde bulaşık yıkama deterjanı"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,6 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "5–7"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "3–6 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001837"
+      }
+    ],
+    "features": [
+      "Yüksek aktif madde içeren sıvı elde bulaşık yıkama deterjanı. Yağ ve kirleri derinlemesine temizler, kolay durulanır ve yüzeyde leke veya tabaka bırakmaz.",
+      "Nötr pH değerine göre formüle edilmiştir."
+    ]
+  },
+  {
+    "name": "FIX MATİK",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Orta ve sert sularda etkili profesyonel bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder, çözünen kirlerin yeniden yüzeye tutunmasını önler ve kireçlenmeye neden olan su sertliği etkilerini azaltır.",
+    "meta": "20 L / 23,1 kg · pH 12–13 · 32002505",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32002505",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "FIX MATİK",
+    "variant": "20 L / 23,1 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32002505"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Bulaşık makinesi deterjanı"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 23,1 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "2–6 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32002505"
+      }
+    ],
+    "features": [
+      "Orta ve sert sularda etkili profesyonel bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder, çözünen kirlerin yeniden yüzeye tutunmasını önler ve kireçlenmeye neden olan su sertliği etkilerini azaltır.",
+      "Yıkanan malzemelerin sırlarına zarar vermez; Nilco dozaj pompalarıyla dozajlanır."
+    ]
+  },
+  {
+    "name": "FIX MATİK SW",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yumuşak sularda etkili profesyonel bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder ve çözünen kirlerin yeniden yüzeye tutunmasını önler.",
+    "meta": "20 L / 23,1 kg · pH 12–13 · 32002506",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32002506",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "FIX MATİK SW",
+    "variant": "20 L / 23,1 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32002506"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Bulaşık makinesi deterjanı"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 23,1 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "2–6 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32002506"
+      }
+    ],
+    "features": [
+      "Yumuşak sularda etkili profesyonel bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder ve çözünen kirlerin yeniden yüzeye tutunmasını önler.",
+      "Yıkanan malzemelerin sırlarına zarar vermez; Nilco dozaj pompalarıyla dozajlanır."
+    ]
+  },
+  {
+    "name": "RINSE",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Bulaşık makineleri için durulama ürünü. Deterjan kalıntısı kalmasını önlemeye yardımcı olur; bulaşıkların lekesiz, kuru ve parlak çıkmasını destekler.",
+    "meta": "20 L / 20,2 kg · pH 2–3 · 32002118",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32002118",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "RINSE",
+    "variant": "20 L / 20,2 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32002118"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Bulaşık makinesi durulama ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,2 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "2–3"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "0,2–1,2 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32002118"
+      }
+    ],
+    "features": [
+      "Bulaşık makineleri için durulama ürünü. Deterjan kalıntısı kalmasını önlemeye yardımcı olur; bulaşıkların lekesiz, kuru ve parlak çıkmasını destekler.",
+      "Formülasyonunda yağ ve kir çözücü aktif maddeler ile organik çözücüler bulunur."
+    ]
+  },
+  {
+    "name": "RINSE SW",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yumuşak sularda etkili bulaşık makinesi durulama ürünü. Deterjan kalıntısı kalmasını önlemeye yardımcı olur; lekesiz, kuru ve parlak sonuç sağlar.",
+    "meta": "20 L / 20,2 kg · pH 2,5–3,5 · 32002119",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32002119",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "RINSE SW",
+    "variant": "20 L / 20,2 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32002119"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Bulaşık makinesi durulama ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,2 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "2,5–3,5"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "2–5 ml / 10 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32002119"
+      }
+    ],
+    "features": [
+      "Yumuşak sularda etkili bulaşık makinesi durulama ürünü. Deterjan kalıntısı kalmasını önlemeye yardımcı olur; lekesiz, kuru ve parlak sonuç sağlar.",
+      "Formülasyonunda yağ ve kir çözücü aktif maddeler ile organik çözücüler bulunur."
+    ]
+  },
+  {
+    "name": "BISTRO",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Endüstriyel mutfaklar ve gıda üretim tesislerinde gıda ile temas eden yüzey, ekipman ve tezgâhlarda kullanılan yüksek performanslı protein ve yağ çözücü.",
+    "meta": "5 L / 5,6 kg · pH 11–13 · 32001856",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001856",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "BISTRO",
+    "variant": "5 L / 5,6 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001856"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Mutfak yüzeyleri için kir ve yağ çözücü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,6 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "11–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "5–20 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001856"
+      }
+    ],
+    "features": [
+      "Endüstriyel mutfaklar ve gıda üretim tesislerinde gıda ile temas eden yüzey, ekipman ve tezgâhlarda kullanılan yüksek performanslı protein ve yağ çözücü.",
+      "İnatçı protein ve yağ kirlerinin giderilmesi için geliştirilmiştir."
+    ]
+  },
+  {
+    "name": "BISTRO",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Endüstriyel mutfaklar ve gıda üretim tesislerinde gıda ile temas eden yüzey, ekipman ve tezgâhlarda kullanılan yüksek performanslı protein ve yağ çözücü.",
+    "meta": "20 L / 22,4 kg · pH 11–13 · 32001857",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001857",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "BISTRO",
+    "variant": "20 L / 22,4 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001857"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Mutfak yüzeyleri için kir ve yağ çözücü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 22,4 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "11–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "5–20 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001857"
+      }
+    ],
+    "features": [
+      "Endüstriyel mutfaklar ve gıda üretim tesislerinde gıda ile temas eden yüzey, ekipman ve tezgâhlarda kullanılan yüksek performanslı protein ve yağ çözücü.",
+      "İnatçı protein ve yağ kirlerinin giderilmesi için geliştirilmiştir."
+    ]
+  },
+  {
+    "name": "GREASE POWER",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Ağır yağ çözücü fırın temizleme ürünü. Ocak, fırın, ızgara, fritöz ve davlumbazlarda karbonize olmuş ve yanmış yağları parçalayarak çözer.",
+    "meta": "800 ml / 880 g · pH 12–13 · 32001581",
+    "page": "Nilco kataloğu · PDF sayfa 6",
+    "code": "32001581",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "GREASE POWER",
+    "variant": "800 ml / 880 g",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 6",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001581"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Ağır yağ çözücü fırın temizleme ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 880 g PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Temizlenecek yüzeye doğrudan uygulanır."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001581"
+      }
+    ],
+    "features": [
+      "Ağır yağ çözücü fırın temizleme ürünü. Ocak, fırın, ızgara, fritöz ve davlumbazlarda karbonize olmuş ve yanmış yağları parçalayarak çözer.",
+      "Yüzey aktif madde ve solvent karışımı içeren yüksek alkali formüldür."
+    ]
+  },
+  {
+    "name": "GRILL",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yanmış yağ, ızgara ve fırın temizleyicisi. Ocak, fırın, ızgara, fritöz ve davlumbazlarda biriken yanmış yağları parçalar ve çözer.",
+    "meta": "5 L / 5,4 kg · pH 12–13 · 32001654",
+    "page": "Nilco kataloğu · PDF sayfa 6",
+    "code": "32001654",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "GRILL",
+    "variant": "5 L / 5,4 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 6",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001654"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Yanmış yağ, ızgara ve fırın temizleyici"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,4 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Doğrudan yüzeye uygulanır; ağır yanmış lekelerde %10 çözelti hazırlanır."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001654"
+      }
+    ],
+    "features": [
+      "Yanmış yağ, ızgara ve fırın temizleyicisi. Ocak, fırın, ızgara, fritöz ve davlumbazlarda biriken yanmış yağları parçalar ve çözer.",
+      "Alkali formüllüdür; üretici kataloğunda doğada kolay parçalandığı belirtilir."
+    ]
+  },
+  {
+    "name": "GRILL",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Yanmış yağ, ızgara ve fırın temizleyicisi. Ocak, fırın, ızgara, fritöz ve davlumbazlarda biriken yanmış yağları parçalar ve çözer.",
+    "meta": "800 ml / 864 g · pH 12–13 · 32001599",
+    "page": "Nilco kataloğu · PDF sayfa 6",
+    "code": "32001599",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "GRILL",
+    "variant": "800 ml / 864 g",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 6",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001599"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Yanmış yağ, ızgara ve fırın temizleyici"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 864 g PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Doğrudan yüzeye uygulanır; ağır yanmış lekelerde %10 çözelti hazırlanır."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001599"
+      }
+    ],
+    "features": [
+      "Yanmış yağ, ızgara ve fırın temizleyicisi. Ocak, fırın, ızgara, fritöz ve davlumbazlarda biriken yanmış yağları parçalar ve çözer.",
+      "Alkali formüllüdür; üretici kataloğunda doğada kolay parçalandığı belirtilir."
+    ]
+  },
+  {
+    "name": "DESCALER",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Bulaşık makineleri, çay-kahve makineleri ve diğer yüzeylerde oluşan kireç birikintilerini çözen ve yüzeyi parlatmaya yardımcı olan kireç çözücü.",
+    "meta": "5 L / 5,3 kg · pH 1–3 · 32001884",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001884",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "DESCALER",
+    "variant": "5 L / 5,3 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001884"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Bulaşık makinesi için kireç çözücü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,3 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "1–3"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "4–8 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001884"
+      }
+    ],
+    "features": [
+      "Bulaşık makineleri, çay-kahve makineleri ve diğer yüzeylerde oluşan kireç birikintilerini çözen ve yüzeyi parlatmaya yardımcı olan kireç çözücü.",
+      "Kireç birikintilerinin parçalanarak çözülmesi için formüle edilmiştir."
+    ]
+  },
+  {
+    "name": "SANITIZER",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "QAC bazlı konsantre yüzey temizlik ve hijyen ürünü. Endüstriyel mutfaklarda ve gıda üretim tesislerinde yüzey, ekipman ve tezgâhların hijyenik temizliğinde kullanılır.",
+    "meta": "5 L / 5 kg · pH 10–11 · 32001571",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001571",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "SANITIZER",
+    "variant": "5 L / 5 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001571"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "QAC bazlı yüzey temizlik ve hijyen ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "10–11"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "10–20 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001571"
+      }
+    ],
+    "features": [
+      "QAC bazlı konsantre yüzey temizlik ve hijyen ürünü. Endüstriyel mutfaklarda ve gıda üretim tesislerinde yüzey, ekipman ve tezgâhların hijyenik temizliğinde kullanılır.",
+      "Üretici kataloğuna göre alüminyum dâhil farklı yüzeylerde kullanıma uygundur."
+    ]
+  },
+  {
+    "name": "MUNDUS",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Meyve ve sebzeler için klorlu hijyenik durulama ürünü. Koku ve kalıntı bırakmadan hijyenik durulama amacıyla kullanılır; uygulama sonrası temiz suyla durulanır.",
+    "meta": "5 L / 5,2 kg · pH 10–12 · 32001542",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32001542",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "MUNDUS",
+    "variant": "5 L / 5,2 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001542"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Meyve/sebze için klorlu hijyenik durulama ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,2 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "10–12"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "5 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001542"
+      }
+    ],
+    "features": [
+      "Meyve ve sebzeler için klorlu hijyenik durulama ürünü. Koku ve kalıntı bırakmadan hijyenik durulama amacıyla kullanılır; uygulama sonrası temiz suyla durulanır.",
+      "Üretici kataloğunda her tip sebze ve meyvede hijyen sağlamaya yönelik ürün olarak tanımlanır."
+    ]
+  },
+  {
+    "name": "PREDEEP",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Sıvı leke giderici ön bastırma ürünü. Çok lekeli kaplardaki çay, kahve, meyve lekeleri ve nişastalı kalıntıların temizlenmesine yardımcı olur.",
+    "meta": "5 L / 5,5 kg · pH 11–13 · 32001742",
+    "page": "Nilco kataloğu · PDF sayfa 6",
+    "code": "32001742",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "PREDEEP",
+    "variant": "5 L / 5,5 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 6",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001742"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Sıvı leke giderici ön bastırma ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,5 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "11–13"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "5–15 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001742"
+      }
+    ],
+    "features": [
+      "Sıvı leke giderici ön bastırma ürünü. Çok lekeli kaplardaki çay, kahve, meyve lekeleri ve nişastalı kalıntıların temizlenmesine yardımcı olur.",
+      "Klor içerir. Porselen, cam, seramik ve paslanmaz çelik mutfak eşyalarında kullanıma uygundur."
+    ]
+  },
+  {
+    "name": "STEEL",
+    "brand": "NILCO",
+    "cat": "Mutfak Hijyeni",
+    "desc": "Paslanmaz çelik ve inox yüzeyler için temizleme ve parlatma ürünü. Yüzeyleri çizmeden temizler, parlaklığını geri kazandırmaya yardımcı olur; tencere, tava, davlumbaz, buzdolabı ve fırın gibi yüzeylerde kullanılır.",
+    "meta": "500 ml / 410 g · pH 6–7 · 32002499",
+    "page": "Nilco kataloğu · PDF sayfa 7",
+    "code": "32002499",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "STEEL",
+    "variant": "500 ml / 410 g",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 7",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32002499"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Paslanmaz çelik yüzey parlatıcı"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "500 ml / 410 g PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "6–7"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "1–3 ml / 1 m²; yüzeye doğrudan püskürtülür."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32002499"
+      }
+    ],
+    "features": [
+      "Paslanmaz çelik ve inox yüzeyler için temizleme ve parlatma ürünü. Yüzeyleri çizmeden temizler, parlaklığını geri kazandırmaya yardımcı olur; tencere, tava, davlumbaz, buzdolabı ve fırın gibi yüzeylerde kullanılır.",
+      "Paslanmaz çelik yüzeylerde hoş koku bırakır."
+    ]
+  },
+  {
+    "name": "ACTIVE",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Nano teknoloji formüllü banyo ve tuvalet temizlik ürünü. Seramik ve emaye yüzeylerdeki kireç, pas lekesi, sabun kalıntısı ve kiri temizler; yüzeyi çizmeden parlatmaya yardımcı olur.",
+    "meta": "5 L / 5,25 kg · pH 2–3 · 32001650",
+    "page": "Nilco kataloğu · PDF sayfa 22",
+    "code": "32001650",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "ACTIVE",
+    "variant": "5 L / 5,25 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 22",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001650"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Banyo ve tuvalet temizlik ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,25 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "2–3"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Çok kirli/kireçli yüzeylerde doğrudan; günlük temizlikte 10–20 ml / 1 L su."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001650"
+      }
+    ],
+    "features": [
+      "Nano teknoloji formüllü banyo ve tuvalet temizlik ürünü. Seramik ve emaye yüzeylerdeki kireç, pas lekesi, sabun kalıntısı ve kiri temizler; yüzeyi çizmeden parlatmaya yardımcı olur.",
+      "Düzenli kullanımda kirlenmeyi geciktirmeye ve su izi oluşumunu engellemeye yardımcı nano teknoloji formül."
+    ]
+  },
+  {
+    "name": "ACTIVE",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Nano teknoloji formüllü banyo ve tuvalet temizlik ürünü. Seramik ve emaye yüzeylerdeki kireç, pas lekesi, sabun kalıntısı ve kiri temizler; yüzeyi çizmeden parlatmaya yardımcı olur.",
+    "meta": "800 ml / 840 g · pH 2–3 · 32001546",
+    "page": "Nilco kataloğu · PDF sayfa 22",
+    "code": "32001546",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "ACTIVE",
+    "variant": "800 ml / 840 g",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 22",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001546"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Banyo ve tuvalet temizlik ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 840 g PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "2–3"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Çok kirli/kireçli yüzeylerde doğrudan; günlük temizlikte 10–20 ml / 1 L su."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001546"
+      }
+    ],
+    "features": [
+      "Nano teknoloji formüllü banyo ve tuvalet temizlik ürünü. Seramik ve emaye yüzeylerdeki kireç, pas lekesi, sabun kalıntısı ve kiri temizler; yüzeyi çizmeden parlatmaya yardımcı olur.",
+      "Düzenli kullanımda kirlenmeyi geciktirmeye ve su izi oluşumunu engellemeye yardımcı nano teknoloji formül."
+    ]
+  },
+  {
+    "name": "BANEX",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Asitli güçlü formüllü kireç sökücü. Aside dayanıklı yüzeylerde kireç, çimento, beton tortusu ve pas lekelerini gidermeye yardımcı olur.",
+    "meta": "5 L / 6,6 kg · pH 1–2 · 32001647",
+    "page": "Nilco kataloğu · PDF sayfa 22",
+    "code": "32001647",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "BANEX",
+    "variant": "5 L / 6,6 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 22",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001647"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Kireç, çimento, beton ve pas temizleyici"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 6,6 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "1–2"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Manuel kullanım: 1 / 10 L su; makinede: 250 ml / 1 L."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001647"
+      }
+    ],
+    "features": [
+      "Asitli güçlü formüllü kireç sökücü. Aside dayanıklı yüzeylerde kireç, çimento, beton tortusu ve pas lekelerini gidermeye yardımcı olur.",
+      "Düşük köpüklüdür ve kolay durulanır. Alüminyum ve bakır alaşımlarıyla temas ettirilmemelidir."
+    ]
+  },
+  {
+    "name": "BANEX",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Asitli güçlü formüllü kireç sökücü. Aside dayanıklı yüzeylerde kireç, çimento, beton tortusu ve pas lekelerini gidermeye yardımcı olur.",
+    "meta": "800 ml / 1.056 g · pH 1–2 · 32001452",
+    "page": "Nilco kataloğu · PDF sayfa 22",
+    "code": "32001452",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "BANEX",
+    "variant": "800 ml / 1.056 g",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 22",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001452"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Kireç, çimento, beton ve pas temizleyici"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 1.056 g PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "1–2"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Manuel kullanım: 1 / 10 L su; makinede: 250 ml / 1 L."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001452"
+      }
+    ],
+    "features": [
+      "Asitli güçlü formüllü kireç sökücü. Aside dayanıklı yüzeylerde kireç, çimento, beton tortusu ve pas lekelerini gidermeye yardımcı olur.",
+      "Düşük köpüklüdür ve kolay durulanır. Alüminyum ve bakır alaşımlarıyla temas ettirilmemelidir."
+    ]
+  },
+  {
+    "name": "WC CLEANER",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Klozet ve pisuvarlarda, kenar kıvrımları ve çevresinde oluşan inatçı sararma lekeleri ile kireç birikintilerini temizlemek için tuvalet temizleme ürünü.",
+    "meta": "800 ml / 840 g · pH 1–3 · 32001451",
+    "page": "Nilco kataloğu · PDF sayfa 21",
+    "code": "32001451",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "WC CLEANER",
+    "variant": "800 ml / 840 g",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 21",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32001451"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Tuvalet temizleme ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 840 g PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "1–3"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Ürün doğrudan kullanılır."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001451"
+      }
+    ],
+    "features": [
+      "Klozet ve pisuvarlarda, kenar kıvrımları ve çevresinde oluşan inatçı sararma lekeleri ile kireç birikintilerini temizlemek için tuvalet temizleme ürünü.",
+      "Klozet ve pisuvar temizliği için özel uygulama formu."
+    ]
+  },
+  {
+    "name": "ALKOHOLREINIGER",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Alkol bazlı, nötr ve parfümlü yüzey temizleme ürünü. Suya dayanıklı yüzeylerde kullanılır; hızlı kurur, durulama gerektirmez, iz ve yapışkanlık bırakmaz.",
+    "meta": "1 L / 0,97 kg · pH 7–8 · 32000916",
+    "page": "Nilco kataloğu · PDF sayfa 21",
+    "code": "32000916",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "supplier": "3A Hijyen",
+    "productFamily": "ALKOHOLREINIGER",
+    "variant": "1 L / 0,97 kg",
+    "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
+    "sourcePage": "Nilco kataloğu · PDF sayfa 21",
+    "sourceFile": "Nilco Genel Katalog · Haziran 2024",
+    "photoStatus": "Görselsiz katalog kaydı",
+    "productCodes": [
+      "32000916"
+    ],
+    "specs": [
+      {
+        "Özellik": "Ürün tipi",
+        "Değer": "Alkol bazlı yüzey temizleme ürünü"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1 L / 0,97 kg PE ambalaj"
+      },
+      {
+        "Özellik": "pH",
+        "Değer": "7–8"
+      },
+      {
+        "Özellik": "Dozaj / Uygulama",
+        "Değer": "Otomatlarda: 150 ml / 8 L su; paspasla: 40–120 ml / 8 L su."
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000916"
+      }
+    ],
+    "features": [
+      "Alkol bazlı, nötr ve parfümlü yüzey temizleme ürünü. Suya dayanıklı yüzeylerde kullanılır; hızlı kurur, durulama gerektirmez, iz ve yapışkanlık bırakmaz.",
+      "Yüzeyin doğal parlaklığını korumaya yardımcı olur."
+    ]
   }
 ]
