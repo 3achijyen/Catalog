@@ -111,8 +111,8 @@ button{font:inherit}
  const base=new URL('.',location.href);
  try{
   const [a,b]=await Promise.all([
-   fetch(new URL('data/products.json?v=44',base)).then(r=>{if(!r.ok)throw Error('Ürün verisi yüklenemedi');return r.json()}),
-   fetch(new URL('data/catalog-expansion.json?v=44',base)).then(r=>r.ok?r.json():[])
+   fetch(new URL('data/products.json?v=45',base)).then(r=>{if(!r.ok)throw Error('Ürün verisi yüklenemedi');return r.json()}),
+   fetch(new URL('data/catalog-expansion.json?v=45',base)).then(r=>r.ok?r.json():[])
   ]);
   const products=[...a,...b];
   const brands=[...new Set(products.map(p=>p.brand||'3A'))].sort();
