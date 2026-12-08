@@ -3589,7 +3589,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -3610,7 +3610,8 @@
     ],
     "features": [
       "Yoğun parfümlü sert zemin temizleyicisi. Kir ve lekeleri iz veya yapışkanlık bırakmadan temizlemeye yardımcı olur; durulama gerektirmez."
-    ]
+    ],
+    "imageUrl": "https://img.pzrmcdn.com/mnresize/1180/1182/asset/170003-1/images/nilcofloor5l5kgyounparfmlsertzemntemzlkrn-1.jpg"
   },
   {
     "name": "POLIMER SHINE",
@@ -3656,7 +3657,7 @@
     "cat": "Genel Alan Hijyeni",
     "desc": "Cilalı ve suya dayanıklı yüzeyler için ekstra polimer katkılı bakım ürünü. Doğal parlaklığı korumaya yardımcı olur; durulama ve kurulama gerektirmez.",
     "meta": "5 L · 4,9 kg",
-    "code": "32001841",
+    "code": "32001645",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
     "productFamily": "RIGHT",
@@ -3664,20 +3665,29 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
-        "Özellik": "pH",
-        "Değer": "Nötr"
+        "Özellik": "pH (%1)",
+        "Değer": "7–8"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Otomat: 15 ml / 1 L su; paspas: 5–10 ml / 1 L su"
       },
       {
         "Özellik": "Ambalaj",
         "Değer": "5 L / 4,9 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001645"
       }
     ],
     "features": [
       "Cilalı ve suya dayanıklı yüzeyler için ekstra polimer katkılı bakım ürünü. Doğal parlaklığı korumaya yardımcı olur; durulama ve kurulama gerektirmez."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-right-5-l-49-kg4-genel-alan-temizlik-ve-hijyen-nilco-161-27-B.jpg"
   },
   {
     "name": "STARK",
@@ -3693,7 +3703,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -3714,7 +3724,8 @@
     ],
     "features": [
       "Ağır ve karbonize kirler ile endüstriyel yağların temizliğine yönelik, köpüğü kontrollü çok amaçlı temizleyici. Temizlik makinelerinde kullanıma uygundur."
-    ]
+    ],
+    "imageUrl": "https://akalkurumsal.com.tr/image/cache/catalog/data-new/nilco-deterjan/32001613-650x650h.jpg"
   },
   {
     "name": "STRIP",
@@ -3722,7 +3733,7 @@
     "cat": "Genel Alan Hijyeni",
     "desc": "Kir ve cila sökücü. Zemin bakımında eski cila ve birikmiş kir tabakalarının giderilmesi amacıyla kullanılır.",
     "meta": "5 L · 5,33 kg",
-    "code": "32000105",
+    "code": "32001898",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
     "productFamily": "STRIP",
@@ -3730,16 +3741,29 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
+      {
+        "Özellik": "pH (%1)",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "20–30 ml / 1 L su"
+      },
       {
         "Özellik": "Ambalaj",
         "Değer": "5 L / 5,33 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001898"
       }
     ],
     "features": [
       "Kir ve cila sökücü. Zemin bakımında eski cila ve birikmiş kir tabakalarının giderilmesi amacıyla kullanılır."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-strip-5l-533-kg4-genel-alan-temizlik-ve-hijyen-nilco-162-27-B.jpg"
   },
   {
     "name": "CLEANER",
@@ -3830,7 +3854,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -3839,7 +3863,8 @@
     ],
     "features": [
       "Cam temizleme ürünü. Cam ve parlak yüzeylerin temizliği için sunulur."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/glass-sivi-cam-temizleyici-1-lt-genel-alan-temizlik-ve-hijyen-nilco-221-31-B.png"
   },
   {
     "name": "KREM AMONYAKLI",
@@ -4245,7 +4270,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -4266,7 +4291,8 @@
     ],
     "features": [
       "Sıvı dozaj sistemleriyle kullanılan konsantre sıvı ana yıkama deterjanı. Beyaz ve renkli çamaşırlarda kullanıma uygundur."
-    ]
+    ],
+    "imageUrl": "https://www.alpdagitim.com/UserFiles/Fotograflar/org/1470-ls-n-power-20kg-c01c55-jpg-ls-n-power-20kg-c01c55.jpg"
   },
   {
     "name": "MATİK",
@@ -5029,7 +5055,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5038,7 +5064,8 @@
     ],
     "features": [
       "Beyaz opak, özel parfümlü saç ve vücut şampuanı. Profesyonel duş ve kişisel hijyen alanlarında kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/gm2bcjkj/nilco-ivi-20-l-350ml.png"
   },
   {
     "name": "IVI KARTUŞ",
