@@ -7,7 +7,7 @@ const CONFIG = {
   address: 'Gürselpaşa Mah. A. Yaşar Bayboğan Cd. Akgül 15 Sitesi E Blok, 01200 Seyhan / Adana',
   site: '3achijyen.github.io/Catalog',
   api: (window.API_URL || '').replace(/\/$/, ''), // assets/config.js — doldurulunca talepler yönetici paneline düşer
-  dataVersion: '42'
+  dataVersion: '43'
 };
 
 const GROUPS = {
@@ -61,7 +61,7 @@ const store = {
 let products = [], byName = new Map(), basket = [], visible = 24, filter = { q: '', brand: 'all', cat: 'all', chip: 'all' };
 
 function groupOf(cat) { return Object.keys(GROUPS).find(g => GROUPS[g].includes(cat)) || 'Diğer'; }
-function imgSrc(p) { const s = String(p.imageUrl || ''); return /^assets\//i.test(s) ? s + '?v=' + CONFIG.dataVersion : ''; }
+function imgSrc(p) { const s = String(p.imageUrl || '').trim(); if (/^assets\//i.test(s)) return s + '?v=' + CONFIG.dataVersion; if (/^https:\/\//i.test(s)) return s; return ''; }
 function shortMeta(p) {
   const m = String(p.meta || '').split('·').map(x => x.trim()).filter(Boolean);
   return m.slice(0, 2).join(' · ');
