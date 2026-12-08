@@ -4115,7 +4115,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -4136,7 +4136,8 @@
     ],
     "features": [
       "Halı yıkama makineleri için köpüğü ayarlı halı şampuanı. Özel yüzey aktif maddeleriyle farklı halı yıkama makinelerinde kullanıma uygundur."
-    ]
+    ],
+    "imageUrl": "https://cdn-img.pttavm.com/pimages/592/966/792/c_66a7f63dc3a3c.webp?v=202402141157"
   },
   {
     "name": "POWER JEL",
@@ -4603,7 +4604,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4612,7 +4613,8 @@
     ],
     "features": [
       "Yağ ve kir çözücü yardımcı yıkama ürünü. Profesyonel çamaşır yıkama proseslerinde yardımcı kimyasal olarak kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/nlxbm10o/16.png"
   },
   {
     "name": "CLOR",
@@ -4680,7 +4682,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ailesi katalog görseli (LS 600; LS 606 görseli ayrıca doğrulanmalı)",
     "specs": [
       {
         "Özellik": "pH (%1)",
@@ -4701,7 +4703,8 @@
     ],
     "features": [
       "Perasetik asit (PAA) bazlı hijyenik ağartıcı. Renkli çamaşırlarda düşük sıcaklıklarda da etkili hijyenik ağartma ve leke giderme amacıyla kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/shmb2zkl/nilco-ls-600-20lt.png"
   },
   {
     "name": "OXY",
@@ -5185,7 +5188,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Doğru S711 ambalaj görseli bekleniyor",
+    "photoStatus": "Sanisept ailesi görseli (H711; S711 varyantı ayrıca doğrulanmalı)",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5194,7 +5197,8 @@
     ],
     "features": [
       "Alkol bazlı el ve cilt dezenfektanı. Biyosidal ürün olarak listelenmiştir; ürünün etiketi ve ruhsat bilgileri esas alınmalıdır."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-sanisept-h711-5l-435kg4-kisisel-temizlik-ve-hijyen-nilco-187-24-B.jpg"
   },
   {
     "name": "ACIP 501",
