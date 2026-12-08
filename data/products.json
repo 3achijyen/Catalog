@@ -4001,7 +4001,7 @@
     "cat": "Genel Alan Hijyeni",
     "desc": "Köpüğü kontrollü, nötr karakterli konsantre genel temizlik ürünü. Sert yüzeylerin temizliğinde kullanılır.",
     "meta": "1.000 ml · 980 g",
-    "code": "",
+    "code": "32001680",
     "recordType": "Ürün",
     "manufacturer": "NILCO",
     "productFamily": "GREEN MIX 100",
@@ -4014,6 +4014,10 @@
       {
         "Özellik": "Ambalaj",
         "Değer": "1.000 ml / 980 g"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001680"
       }
     ],
     "features": [
@@ -4072,7 +4076,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -4093,7 +4097,8 @@
     ],
     "features": [
       "Çok amaçlı kalıcı oda ve tekstil parfümü. Kumaş döşemeli mobilya, perde, halı, yatak örtüsü ve çamaşır gibi tekstil yüzeylerde kullanılabilir."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-paradise-800-ml-768g6-tekstil-temizlik-ve-hijyen-nilco-153-28-B.jpg"
   },
   {
     "name": "FAKIR HALI MATİK",
@@ -4515,7 +4520,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4524,7 +4529,8 @@
     ],
     "features": [
       "Konsantre klor bazlı ağartma ve hijyen ürünü. Profesyonel tekstil hijyen proseslerinde kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/yc5lyxas/ls-300-15.png"
   },
   {
     "name": "LS 505",
@@ -4540,7 +4546,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4549,7 +4555,8 @@
     ],
     "features": [
       "Yardımcı durulama ürünü. Profesyonel çamaşır yıkama prosesinin durulama aşamasında kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/w2vfs0fv/nilco-ls-505-20-l.png"
   },
   {
     "name": "LS 802",
@@ -4830,7 +4837,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4839,7 +4846,8 @@
     ],
     "features": [
       "Pembe sedefli sıvı el sabunu. El temizliği için profesyonel kullanım ambalajı."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/ealdflpy/nilco-handy-20l-5l.png"
   },
   {
     "name": "HANDY",
@@ -4855,7 +4863,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4864,7 +4872,8 @@
     ],
     "features": [
       "Pembe sedefli sıvı el sabunu. El temizliği için 5 litrelik ambalaj."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/ealdflpy/nilco-handy-20l-5l.png"
   },
   {
     "name": "HANDY WHITE",
@@ -5137,7 +5146,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5146,7 +5155,8 @@
     ],
     "features": [
       "Özel parfümlü vücut jeli. Profesyonel duş ve kişisel hijyen alanlarında kullanılır."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-relax-20-l-207-kg-kisisel-temizlik-ve-hijyen-nilco-190-24-B.jpg"
   },
   {
     "name": "SANISEPT S711",
