@@ -4033,7 +4033,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -4054,7 +4054,8 @@
     ],
     "features": [
       "Kristalize mermer cilası. Kalsiyum karbonat esaslı zeminlerin kristalizasyon yöntemiyle parlatılması ve korunması için kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/nfbj1wef/nilco-kristalizato-r-5lt.png"
   },
   {
     "name": "PARADISE",
@@ -4182,7 +4183,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4191,7 +4192,8 @@
     ],
     "features": [
       "Yüzey hijyen spreyi. Yüzey hijyeni amacıyla kullanıma sunulan sprey üründür."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/yldd141g/nilco-sterox-800ml.png"
   },
   {
     "name": "BIO CLEANER",
@@ -4207,7 +4209,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4216,7 +4218,8 @@
     ],
     "features": [
       "Gider ve kanalizasyon sistemi temizliği için biyolojik temizlik ürünü. Gider hatlarının bakım ve temizliğinde kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/2qojx3en/nilco-bio-cleaner-5l.png"
   },
   {
     "name": "LS 406",
@@ -4749,7 +4752,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4758,7 +4761,8 @@
     ],
     "features": [
       "Boya ve yağ çözücü. Tekstil üzerindeki boya ve yağ kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/i2od0a5a/nilco-meister-2-800-ml.png"
   },
   {
     "name": "MEISTER 3",
@@ -4875,7 +4879,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Üretici / ürün görseli",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4885,7 +4889,7 @@
     "features": [
       "Beyaz sedefli sıvı el sabunu. El temizliği için profesyonel kullanım ambalajı."
     ],
-    "imageUrl": "https://akalkurumsal.com.tr/image/cache/catalog/data-new/nilco-deterjan/32000113-650x650h.jpg"
+    "imageUrl": "https://www.saruhankimya.com.tr/media/stea22s2/nilco-handy-white-20lt-5l.png"
   },
   {
     "name": "HANDY WHITE",
@@ -4901,7 +4905,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4910,7 +4914,8 @@
     ],
     "features": [
       "Beyaz sedefli sıvı el sabunu. El temizliği için 5 litrelik ambalaj."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/stea22s2/nilco-handy-white-20lt-5l.png"
   },
   {
     "name": "HANDFORTE PLUS 725",
@@ -5106,7 +5111,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5115,7 +5120,8 @@
     ],
     "features": [
       "Özel parfümlü saç şampuanı. Profesyonel kişisel hijyen ve duş alanları için sunulur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/e3waxkys/nilco-luna-20-l.png"
   },
   {
     "name": "RELAX",
