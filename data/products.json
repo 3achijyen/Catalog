@@ -4115,7 +4115,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
+    "photoStatus": "Yetkili satış kanalı ürün görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -4604,7 +4604,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4682,7 +4682,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Ürün ailesi katalog görseli (LS 600; LS 606 görseli ayrıca doğrulanmalı)",
+    "photoStatus": "LS 606 ürününe ait birebir görsel bekleniyor",
     "specs": [
       {
         "Özellik": "pH (%1)",
@@ -4703,8 +4703,7 @@
     ],
     "features": [
       "Perasetik asit (PAA) bazlı hijyenik ağartıcı. Renkli çamaşırlarda düşük sıcaklıklarda da etkili hijyenik ağartma ve leke giderme amacıyla kullanılır."
-    ],
-    "imageUrl": "https://www.saruhankimya.com.tr/media/shmb2zkl/nilco-ls-600-20lt.png"
+    ]
   },
   {
     "name": "OXY",
@@ -5188,7 +5187,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Sanisept ailesi görseli (H711; S711 varyantı ayrıca doğrulanmalı)",
+    "photoStatus": "S711 ürününe ait birebir görsel bekleniyor",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5197,8 +5196,7 @@
     ],
     "features": [
       "Alkol bazlı el ve cilt dezenfektanı. Biyosidal ürün olarak listelenmiştir; ürünün etiketi ve ruhsat bilgileri esas alınmalıdır."
-    ],
-    "imageUrl": "https://nilco.com.tr/nilco-sanisept-h711-5l-435kg4-kisisel-temizlik-ve-hijyen-nilco-187-24-B.jpg"
+    ]
   },
   {
     "name": "ACIP 501",
