@@ -5095,7 +5095,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli (20 L ve 350 ml birlikte)",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5104,7 +5104,8 @@
     ],
     "features": [
       "Beyaz opak, özel parfümlü saç ve vücut şampuanı kartuşu."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/gm2bcjkj/nilco-ivi-20-l-350ml.png"
   },
   {
     "name": "LUNA",
