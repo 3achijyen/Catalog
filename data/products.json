@@ -2449,7 +2449,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001823"
     ],
@@ -2478,7 +2478,8 @@
     "features": [
       "Yüksek performanslı elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda etkilidir; kolay durulanır ve yüzeyde leke ya da tabaka bırakmaz.",
       "Her türlü su şartlarında ve sıcaklıkta kullanım için formüle edilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/nizp3ktg/nilco-fix-20lt-5lt.png"
   },
   {
     "name": "FIX",
@@ -2496,7 +2497,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001822"
     ],
@@ -2525,7 +2526,8 @@
     "features": [
       "Yüksek performanslı elde bulaşık yıkama deterjanı. Farklı su şartları ve sıcaklıklarda etkilidir; kolay durulanır ve yüzeyde leke ya da tabaka bırakmaz.",
       "Her türlü su şartlarında ve sıcaklıkta kullanım için formüle edilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/nizp3ktg/nilco-fix-20lt-5lt.png"
   },
   {
     "name": "SPULFIX",
@@ -2543,7 +2545,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001837"
     ],
@@ -2572,7 +2574,8 @@
     "features": [
       "Yüksek aktif madde içeren sıvı elde bulaşık yıkama deterjanı. Yağ ve kirleri derinlemesine temizler, kolay durulanır ve yüzeyde leke veya tabaka bırakmaz.",
       "Nötr pH değerine göre formüle edilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/4szn5ufj/nilco-spulfix-20lt.png"
   },
   {
     "name": "FIX MATİK",
@@ -2590,7 +2593,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32002505"
     ],
@@ -2619,7 +2622,8 @@
     "features": [
       "Orta ve sert sularda etkili profesyonel bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder, çözünen kirlerin yeniden yüzeye tutunmasını önler ve kireçlenmeye neden olan su sertliği etkilerini azaltır.",
       "Yıkanan malzemelerin sırlarına zarar vermez; Nilco dozaj pompalarıyla dozajlanır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/y3njzyoz/nilco-fix-matik-20lt.png"
   },
   {
     "name": "FIX MATİK SW",
@@ -2637,7 +2641,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32002506"
     ],
@@ -2666,7 +2670,8 @@
     "features": [
       "Yumuşak sularda etkili profesyonel bulaşık makinesi deterjanı. Yağ kalıntılarını emülsiye eder ve çözünen kirlerin yeniden yüzeye tutunmasını önler.",
       "Yıkanan malzemelerin sırlarına zarar vermez; Nilco dozaj pompalarıyla dozajlanır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/evhjo33f/nilco-fix-matik-sw-20lt.png"
   },
   {
     "name": "RINSE",
@@ -2684,7 +2689,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32002118"
     ],
@@ -2713,7 +2718,8 @@
     "features": [
       "Bulaşık makineleri için durulama ürünü. Deterjan kalıntısı kalmasını önlemeye yardımcı olur; bulaşıkların lekesiz, kuru ve parlak çıkmasını destekler.",
       "Formülasyonunda yağ ve kir çözücü aktif maddeler ile organik çözücüler bulunur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/lspb3hs3/nilco-rinse-20-l.png"
   },
   {
     "name": "RINSE SW",
@@ -2731,7 +2737,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32002119"
     ],
@@ -2760,7 +2766,8 @@
     "features": [
       "Yumuşak sularda etkili bulaşık makinesi durulama ürünü. Deterjan kalıntısı kalmasını önlemeye yardımcı olur; lekesiz, kuru ve parlak sonuç sağlar.",
       "Formülasyonunda yağ ve kir çözücü aktif maddeler ile organik çözücüler bulunur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/mc5i1dkr/nilco-rinse-sw-20-l.png"
   },
   {
     "name": "BISTRO",
@@ -2778,7 +2785,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001856"
     ],
@@ -2807,7 +2814,8 @@
     "features": [
       "Endüstriyel mutfaklar ve gıda üretim tesislerinde gıda ile temas eden yüzey, ekipman ve tezgâhlarda kullanılan yüksek performanslı protein ve yağ çözücü.",
       "İnatçı protein ve yağ kirlerinin giderilmesi için geliştirilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/vnqbgxvp/nilco-bistro-20l-5lt.png"
   },
   {
     "name": "BISTRO",
@@ -2825,7 +2833,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001857"
     ],
@@ -2854,7 +2862,8 @@
     "features": [
       "Endüstriyel mutfaklar ve gıda üretim tesislerinde gıda ile temas eden yüzey, ekipman ve tezgâhlarda kullanılan yüksek performanslı protein ve yağ çözücü.",
       "İnatçı protein ve yağ kirlerinin giderilmesi için geliştirilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/vnqbgxvp/nilco-bistro-20l-5lt.png"
   },
   {
     "name": "GREASE POWER",
@@ -2872,7 +2881,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 6",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001581"
     ],
@@ -2901,7 +2910,8 @@
     "features": [
       "Ağır yağ çözücü fırın temizleme ürünü. Ocak, fırın, ızgara, fritöz ve davlumbazlarda karbonize olmuş ve yanmış yağları parçalayarak çözer.",
       "Yüzey aktif madde ve solvent karışımı içeren yüksek alkali formüldür."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/5nyn1gi0/nilco-grease-power-800-ml.png"
   },
   {
     "name": "GRILL",
@@ -2919,7 +2929,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 6",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001654"
     ],
@@ -2948,7 +2958,8 @@
     "features": [
       "Yanmış yağ, ızgara ve fırın temizleyicisi. Ocak, fırın, ızgara, fritöz ve davlumbazlarda biriken yanmış yağları parçalar ve çözer.",
       "Alkali formüllüdür; üretici kataloğunda doğada kolay parçalandığı belirtilir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/tggn5uvt/nilco-grill-5-l-800-ml.png"
   },
   {
     "name": "GRILL",
@@ -2966,7 +2977,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 6",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001599"
     ],
@@ -2995,7 +3006,8 @@
     "features": [
       "Yanmış yağ, ızgara ve fırın temizleyicisi. Ocak, fırın, ızgara, fritöz ve davlumbazlarda biriken yanmış yağları parçalar ve çözer.",
       "Alkali formüllüdür; üretici kataloğunda doğada kolay parçalandığı belirtilir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/tggn5uvt/nilco-grill-5-l-800-ml.png"
   },
   {
     "name": "DESCALER",
@@ -3013,7 +3025,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001884"
     ],
@@ -3042,7 +3054,8 @@
     "features": [
       "Bulaşık makineleri, çay-kahve makineleri ve diğer yüzeylerde oluşan kireç birikintilerini çözen ve yüzeyi parlatmaya yardımcı olan kireç çözücü.",
       "Kireç birikintilerinin parçalanarak çözülmesi için formüle edilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/towhxnl2/nilco-descaler-5l.png"
   },
   {
     "name": "SANITIZER",
@@ -3060,7 +3073,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001571"
     ],
@@ -3089,7 +3102,8 @@
     "features": [
       "QAC bazlı konsantre yüzey temizlik ve hijyen ürünü. Endüstriyel mutfaklarda ve gıda üretim tesislerinde yüzey, ekipman ve tezgâhların hijyenik temizliğinde kullanılır.",
       "Üretici kataloğuna göre alüminyum dâhil farklı yüzeylerde kullanıma uygundur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/puaihf3r/nilco-sanitizer-5-l.png"
   },
   {
     "name": "MUNDUS",
@@ -3107,7 +3121,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001542"
     ],
@@ -3136,7 +3150,8 @@
     "features": [
       "Meyve ve sebzeler için klorlu hijyenik durulama ürünü. Koku ve kalıntı bırakmadan hijyenik durulama amacıyla kullanılır; uygulama sonrası temiz suyla durulanır.",
       "Üretici kataloğunda her tip sebze ve meyvede hijyen sağlamaya yönelik ürün olarak tanımlanır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/ocjjni5z/nilco-mundus-5-l.png"
   },
   {
     "name": "PREDEEP",
@@ -3154,7 +3169,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 6",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001742"
     ],
@@ -3183,7 +3198,8 @@
     "features": [
       "Sıvı leke giderici ön bastırma ürünü. Çok lekeli kaplardaki çay, kahve, meyve lekeleri ve nişastalı kalıntıların temizlenmesine yardımcı olur.",
       "Klor içerir. Porselen, cam, seramik ve paslanmaz çelik mutfak eşyalarında kullanıma uygundur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/ri0ltxlx/nilco-predeep-5l.png"
   },
   {
     "name": "STEEL",
@@ -3201,7 +3217,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 7",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32002499"
     ],
@@ -3230,7 +3246,8 @@
     "features": [
       "Paslanmaz çelik ve inox yüzeyler için temizleme ve parlatma ürünü. Yüzeyleri çizmeden temizler, parlaklığını geri kazandırmaya yardımcı olur; tencere, tava, davlumbaz, buzdolabı ve fırın gibi yüzeylerde kullanılır.",
       "Paslanmaz çelik yüzeylerde hoş koku bırakır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/flhomhgj/nilco-steel-500ml.png"
   },
   {
     "name": "ACTIVE",
@@ -3248,7 +3265,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 22",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001650"
     ],
@@ -3277,7 +3294,8 @@
     "features": [
       "Nano teknoloji formüllü banyo ve tuvalet temizlik ürünü. Seramik ve emaye yüzeylerdeki kireç, pas lekesi, sabun kalıntısı ve kiri temizler; yüzeyi çizmeden parlatmaya yardımcı olur.",
       "Düzenli kullanımda kirlenmeyi geciktirmeye ve su izi oluşumunu engellemeye yardımcı nano teknoloji formül."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/qocopkue/nilco-active-5-l-800ml.png"
   },
   {
     "name": "ACTIVE",
@@ -3295,7 +3313,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 22",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001546"
     ],
@@ -3324,7 +3342,8 @@
     "features": [
       "Nano teknoloji formüllü banyo ve tuvalet temizlik ürünü. Seramik ve emaye yüzeylerdeki kireç, pas lekesi, sabun kalıntısı ve kiri temizler; yüzeyi çizmeden parlatmaya yardımcı olur.",
       "Düzenli kullanımda kirlenmeyi geciktirmeye ve su izi oluşumunu engellemeye yardımcı nano teknoloji formül."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/qocopkue/nilco-active-5-l-800ml.png"
   },
   {
     "name": "BANEX",
@@ -3342,7 +3361,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 22",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001647"
     ],
@@ -3371,7 +3390,8 @@
     "features": [
       "Asitli güçlü formüllü kireç sökücü. Aside dayanıklı yüzeylerde kireç, çimento, beton tortusu ve pas lekelerini gidermeye yardımcı olur.",
       "Düşük köpüklüdür ve kolay durulanır. Alüminyum ve bakır alaşımlarıyla temas ettirilmemelidir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/3dxnwvzv/nilco-banex-5-l-800ml.png"
   },
   {
     "name": "BANEX",
@@ -3389,7 +3409,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 22",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001452"
     ],
@@ -3418,7 +3438,8 @@
     "features": [
       "Asitli güçlü formüllü kireç sökücü. Aside dayanıklı yüzeylerde kireç, çimento, beton tortusu ve pas lekelerini gidermeye yardımcı olur.",
       "Düşük köpüklüdür ve kolay durulanır. Alüminyum ve bakır alaşımlarıyla temas ettirilmemelidir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/3dxnwvzv/nilco-banex-5-l-800ml.png"
   },
   {
     "name": "WC CLEANER",
@@ -3436,7 +3457,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 21",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32001451"
     ],
@@ -3465,7 +3486,8 @@
     "features": [
       "Klozet ve pisuvarlarda, kenar kıvrımları ve çevresinde oluşan inatçı sararma lekeleri ile kireç birikintilerini temizlemek için tuvalet temizleme ürünü.",
       "Klozet ve pisuvar temizliği için özel uygulama formu."
-    ]
+    ],
+    "imageUrl": "https://saruhankimya.com.tr/media/p4ohc51t/nilco-wc-cleaner-800-ml.png"
   },
   {
     "name": "ALKOHOLREINIGER",
@@ -3483,7 +3505,7 @@
     "productCodeStatus": "Üretici kataloğunda ambalaj/ürün kodu eşleşmesi bulunan kayıt",
     "sourcePage": "Nilco kataloğu · PDF sayfa 21",
     "sourceFile": "Nilco Genel Katalog · Haziran 2024",
-    "photoStatus": "Görselsiz katalog kaydı",
+    "photoStatus": "Orijinal ürün görseli",
     "productCodes": [
       "32000916"
     ],
@@ -3512,6 +3534,7 @@
     "features": [
       "Alkol bazlı, nötr ve parfümlü yüzey temizleme ürünü. Suya dayanıklı yüzeylerde kullanılır; hızlı kurur, durulama gerektirmez, iz ve yapışkanlık bırakmaz.",
       "Yüzeyin doğal parlaklığını korumaya yardımcı olur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/upbpsjmg/alkoholreiniger_1l_1000x1000.png"
   }
 ]
