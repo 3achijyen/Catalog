@@ -3536,5 +3536,1635 @@
       "Yüzeyin doğal parlaklığını korumaya yardımcı olur."
     ],
     "imageUrl": "https://www.saruhankimya.com.tr/media/upbpsjmg/alkoholreiniger_1l_1000x1000.png"
+  },
+  {
+    "name": "NONFOAM CLEANER",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Köpüğü ayarlı, ağır kirlerin temizliğine yönelik çok amaçlı temizlik maddesi. Alkali ürüne dayanıklı yüzeylerde kullanılır; sanayi, AVM ve otel gibi yoğun alanlar için uygundur.",
+    "meta": "20 L · 20,4 kg",
+    "code": "32000097",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "NONFOAM CLEANER",
+    "variant": "20 L · 20,4 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "10,5–11,5"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "10–20 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,4 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000097"
+      }
+    ],
+    "features": [
+      "Köpüğü ayarlı, ağır kirlerin temizliğine yönelik çok amaçlı temizlik maddesi. Alkali ürüne dayanıklı yüzeylerde kullanılır; sanayi, AVM ve otel gibi yoğun alanlar için uygundur."
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-nonfoam-cleaner-20lt-20-genel-alan-temizlik-ve-hijyen-nilco-165-26-B.jpg"
+  },
+  {
+    "name": "FLOOR",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Yoğun parfümlü sert zemin temizleyicisi. Kir ve lekeleri iz veya yapışkanlık bırakmadan temizlemeye yardımcı olur; durulama gerektirmez.",
+    "meta": "5 L · 5 kg",
+    "code": "32001220",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "FLOOR",
+    "variant": "5 L · 5 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "7–8"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "5–15 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001220"
+      }
+    ],
+    "features": [
+      "Yoğun parfümlü sert zemin temizleyicisi. Kir ve lekeleri iz veya yapışkanlık bırakmadan temizlemeye yardımcı olur; durulama gerektirmez."
+    ]
+  },
+  {
+    "name": "POLIMER SHINE",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Yüksek parlaklık sağlayan polimer cila. Ahşap hariç karo taş, mozaik, PVC, marley ve linolyum yüzeylerde kullanılır; zemine dayanıklılık kazandırır ve günlük temizliği kolaylaştırır.",
+    "meta": "5 L · 5,25 kg",
+    "code": "32001644",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "POLIMER SHINE",
+    "variant": "5 L · 5,25 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "8–9"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Ürün direkt kullanılır"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,25 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001644"
+      }
+    ],
+    "features": [
+      "Yüksek parlaklık sağlayan polimer cila. Ahşap hariç karo taş, mozaik, PVC, marley ve linolyum yüzeylerde kullanılır; zemine dayanıklılık kazandırır ve günlük temizliği kolaylaştırır."
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-polimer-shine-5lt-525kg-4-genel-alan-temizlik-ve-hijyen-nilco-158-27-B.jpg"
+  },
+  {
+    "name": "RIGHT",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Cilalı ve suya dayanıklı yüzeyler için ekstra polimer katkılı bakım ürünü. Doğal parlaklığı korumaya yardımcı olur; durulama ve kurulama gerektirmez.",
+    "meta": "5 L · 4,9 kg",
+    "code": "32001841",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "RIGHT",
+    "variant": "5 L · 4,9 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "Nötr"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 4,9 kg PE bidon"
+      }
+    ],
+    "features": [
+      "Cilalı ve suya dayanıklı yüzeyler için ekstra polimer katkılı bakım ürünü. Doğal parlaklığı korumaya yardımcı olur; durulama ve kurulama gerektirmez."
+    ]
+  },
+  {
+    "name": "STARK",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Ağır ve karbonize kirler ile endüstriyel yağların temizliğine yönelik, köpüğü kontrollü çok amaçlı temizleyici. Temizlik makinelerinde kullanıma uygundur.",
+    "meta": "20 L · 22 kg",
+    "code": "32001613",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "STARK",
+    "variant": "20 L · 22 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "10–25 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 22 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001613"
+      }
+    ],
+    "features": [
+      "Ağır ve karbonize kirler ile endüstriyel yağların temizliğine yönelik, köpüğü kontrollü çok amaçlı temizleyici. Temizlik makinelerinde kullanıma uygundur."
+    ]
+  },
+  {
+    "name": "STRIP",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Kir ve cila sökücü. Zemin bakımında eski cila ve birikmiş kir tabakalarının giderilmesi amacıyla kullanılır.",
+    "meta": "5 L · 5,33 kg",
+    "code": "32000105",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "STRIP",
+    "variant": "5 L · 5,33 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,33 kg PE bidon"
+      }
+    ],
+    "features": [
+      "Kir ve cila sökücü. Zemin bakımında eski cila ve birikmiş kir tabakalarının giderilmesi amacıyla kullanılır."
+    ]
+  },
+  {
+    "name": "CLEANER",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Çok amaçlı genel yüzey temizleyici. Yer, duvar ve genel ekipman temizliğinde kullanılır; yüzeyi çizmeden temizler, kolay durulanır ve hoş koku bırakır.",
+    "meta": "20 L · 20 kg",
+    "code": "32000092",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "CLEANER",
+    "variant": "20 L · 20 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "7–8"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "5–10 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000092"
+      }
+    ],
+    "features": [
+      "Çok amaçlı genel yüzey temizleyici. Yer, duvar ve genel ekipman temizliğinde kullanılır; yüzeyi çizmeden temizler, kolay durulanır ve hoş koku bırakır."
+    ]
+  },
+  {
+    "name": "CORVET",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Konsantre çok amaçlı genel temizlik ürünü. Zor ve inatçı lekelerin temizliğinde, duvar, zemin ve mobilya gibi farklı yüzeylerde kullanılır.",
+    "meta": "1 L · 1,02 kg",
+    "code": "32001158",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "CORVET",
+    "variant": "1 L · 1,02 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "9–10"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "2–5 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1 L / 1,02 kg PE şişe"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001158"
+      }
+    ],
+    "features": [
+      "Konsantre çok amaçlı genel temizlik ürünü. Zor ve inatçı lekelerin temizliğinde, duvar, zemin ve mobilya gibi farklı yüzeylerde kullanılır."
+    ],
+    "imageUrl": "https://www.ixirtemizlik.com/idea/ha/02/myassets/products/036/corvet.png?revision=1697143329"
+  },
+  {
+    "name": "GLASS",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Cam temizleme ürünü. Cam ve parlak yüzeylerin temizliği için sunulur.",
+    "meta": "1 L · 1 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GLASS",
+    "variant": "1 L · 1 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1 L / 1 kg"
+      }
+    ],
+    "features": [
+      "Cam temizleme ürünü. Cam ve parlak yüzeylerin temizliği için sunulur."
+    ]
+  },
+  {
+    "name": "KREM AMONYAKLI",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Mineralli ovma maddesi. Uygun sert yüzeylerde ovma yoluyla temizlik amacıyla kullanılır.",
+    "meta": "800 ml · 1.200 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "KREM AMONYAKLI",
+    "variant": "800 ml · 1.200 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 1.200 g"
+      }
+    ],
+    "features": [
+      "Mineralli ovma maddesi. Uygun sert yüzeylerde ovma yoluyla temizlik amacıyla kullanılır."
+    ]
+  },
+  {
+    "name": "GREEN MIX 10",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Konsantre banyo ve WC temizleyicisi. Banyo ve tuvalet alanlarındaki kirlerin temizliği için geliştirilmiştir.",
+    "meta": "1.000 ml · 1.300 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GREEN MIX 10",
+    "variant": "1.000 ml · 1.300 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1.000 ml / 1.300 g"
+      }
+    ],
+    "features": [
+      "Konsantre banyo ve WC temizleyicisi. Banyo ve tuvalet alanlarındaki kirlerin temizliği için geliştirilmiştir."
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-green-mix-10-2l-26-kg3-genel-alan-temizlik-ve-hijyen-nilco-177-24-B.jpg"
+  },
+  {
+    "name": "GREEN MIX 20",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Konsantre çok amaçlı hijyenik sert yüzey temizleyici. Farklı suya dayanıklı sert yüzeylerde genel temizlik amacıyla kullanılır.",
+    "meta": "1.000 ml · 1.030 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GREEN MIX 20",
+    "variant": "1.000 ml · 1.030 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1.000 ml / 1.030 g"
+      }
+    ],
+    "features": [
+      "Konsantre çok amaçlı hijyenik sert yüzey temizleyici. Farklı suya dayanıklı sert yüzeylerde genel temizlik amacıyla kullanılır."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/j53nrcgq/nilco-green-mix-20-1000ml.png"
+  },
+  {
+    "name": "GREEN MIX 30",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Konsantre cam temizleyici. Cam yüzeylerin temizliği için geliştirilmiştir.",
+    "meta": "1.000 ml · 1.000 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GREEN MIX 30",
+    "variant": "1.000 ml · 1.000 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1.000 ml / 1.000 g"
+      }
+    ],
+    "features": [
+      "Konsantre cam temizleyici. Cam yüzeylerin temizliği için geliştirilmiştir."
+    ]
+  },
+  {
+    "name": "GREEN MIX 50",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Konsantre oda parfümü ve hava şartlandırıcı. İç mekânlarda hoş koku sağlamak amacıyla kullanılır.",
+    "meta": "1.000 ml · 1.000 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GREEN MIX 50",
+    "variant": "1.000 ml · 1.000 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1.000 ml / 1.000 g"
+      }
+    ],
+    "features": [
+      "Konsantre oda parfümü ve hava şartlandırıcı. İç mekânlarda hoş koku sağlamak amacıyla kullanılır."
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-green-mix-50-2l-2-kg3-genel-alan-temizlik-ve-hijyen-nilco-174-25-B.jpg"
+  },
+  {
+    "name": "GREEN MIX 100",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Köpüğü kontrollü, nötr karakterli konsantre genel temizlik ürünü. Sert yüzeylerin temizliğinde kullanılır.",
+    "meta": "1.000 ml · 980 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GREEN MIX 100",
+    "variant": "1.000 ml · 980 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "1.000 ml / 980 g"
+      }
+    ],
+    "features": [
+      "Köpüğü kontrollü, nötr karakterli konsantre genel temizlik ürünü. Sert yüzeylerin temizliğinde kullanılır."
+    ]
+  },
+  {
+    "name": "KRİSTALİZATÖR",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Kristalize mermer cilası. Kalsiyum karbonat esaslı zeminlerin kristalizasyon yöntemiyle parlatılması ve korunması için kullanılır.",
+    "meta": "5 L · 5,45 kg",
+    "code": "32000106",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "KRİSTALİZATÖR",
+    "variant": "5 L · 5,45 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "2–3"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Ürün direkt kullanılır"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,45 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000106"
+      }
+    ],
+    "features": [
+      "Kristalize mermer cilası. Kalsiyum karbonat esaslı zeminlerin kristalizasyon yöntemiyle parlatılması ve korunması için kullanılır."
+    ]
+  },
+  {
+    "name": "PARADISE",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Çok amaçlı kalıcı oda ve tekstil parfümü. Kumaş döşemeli mobilya, perde, halı, yatak örtüsü ve çamaşır gibi tekstil yüzeylerde kullanılabilir.",
+    "meta": "800 ml · 768 g",
+    "code": "32001578",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "PARADISE",
+    "variant": "800 ml · 768 g",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "5–7"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "Ürün direkt kullanılır"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 768 g PE şişe"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001578"
+      }
+    ],
+    "features": [
+      "Çok amaçlı kalıcı oda ve tekstil parfümü. Kumaş döşemeli mobilya, perde, halı, yatak örtüsü ve çamaşır gibi tekstil yüzeylerde kullanılabilir."
+    ]
+  },
+  {
+    "name": "FAKIR HALI MATİK",
+    "brand": "FAKIR",
+    "cat": "Halı ve Tekstil Hijyeni",
+    "desc": "Halı yıkama makineleri için köpüğü ayarlı halı şampuanı. Özel yüzey aktif maddeleriyle farklı halı yıkama makinelerinde kullanıma uygundur.",
+    "meta": "5 L · 5 kg",
+    "code": "32000128",
+    "recordType": "Ürün",
+    "manufacturer": "FAKIR",
+    "productFamily": "FAKIR HALI MATİK",
+    "variant": "5 L · 5 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "6–7,5"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "50–100 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000128"
+      }
+    ],
+    "features": [
+      "Halı yıkama makineleri için köpüğü ayarlı halı şampuanı. Özel yüzey aktif maddeleriyle farklı halı yıkama makinelerinde kullanıma uygundur."
+    ]
+  },
+  {
+    "name": "POWER JEL",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Klor katkılı hijyenik yüzey temizleyici. Suya dayanıklı sert yüzeylerde temizlik, parlaklık ve hijyen amacıyla kullanılır.",
+    "meta": "5 L · 5,4 kg",
+    "code": "41003440",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "POWER JEL",
+    "variant": "5 L · 5,4 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "12–13"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "5 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,4 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "41003440"
+      }
+    ],
+    "features": [
+      "Klor katkılı hijyenik yüzey temizleyici. Suya dayanıklı sert yüzeylerde temizlik, parlaklık ve hijyen amacıyla kullanılır."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/3q1jboqj/nilco-power-jel-5l.png"
+  },
+  {
+    "name": "STEROX",
+    "brand": "NILCO",
+    "cat": "Genel Alan Hijyeni",
+    "desc": "Yüzey hijyen spreyi. Yüzey hijyeni amacıyla kullanıma sunulan sprey üründür.",
+    "meta": "800 ml · 800 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "STEROX",
+    "variant": "800 ml · 800 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 800 g"
+      }
+    ],
+    "features": [
+      "Yüzey hijyen spreyi. Yüzey hijyeni amacıyla kullanıma sunulan sprey üründür."
+    ]
+  },
+  {
+    "name": "BIO CLEANER",
+    "brand": "NILCO",
+    "cat": "Mutfak ve Gıda Hijyeni",
+    "desc": "Gider ve kanalizasyon sistemi temizliği için biyolojik temizlik ürünü. Gider hatlarının bakım ve temizliğinde kullanılır.",
+    "meta": "5 L · 5,15 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "BIO CLEANER",
+    "variant": "5 L · 5,15 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,15 kg PE bidon"
+      }
+    ],
+    "features": [
+      "Gider ve kanalizasyon sistemi temizliği için biyolojik temizlik ürünü. Gider hatlarının bakım ve temizliğinde kullanılır."
+    ]
+  },
+  {
+    "name": "LS 406",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Sıvı sistemlerde kullanılan konsantre ana yıkama deterjanı. Çamaşır yıkama prosesinde ana yıkama adımı için geliştirilmiştir.",
+    "meta": "20 L · 23,4 kg",
+    "code": "32000061",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS 406",
+    "variant": "20 L · 23,4 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "pH (%1)",
+        "Değer": "3–4"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "2–7 ml / 1 kg kuru çamaşır"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 22,2 kg PE bidon (katalog)"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32000061"
+      }
+    ],
+    "features": [
+      "Sıvı sistemlerde kullanılan konsantre ana yıkama deterjanı. Çamaşır yıkama prosesinde ana yıkama adımı için geliştirilmiştir."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/kaknh0dg/22.png"
+  },
+  {
+    "name": "LS-N POWER",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Sıvı dozaj sistemleriyle kullanılan konsantre sıvı ana yıkama deterjanı. Beyaz ve renkli çamaşırlarda kullanıma uygundur.",
+    "meta": "20 L · 20,6 kg",
+    "code": "32001850",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS-N POWER",
+    "variant": "20 L · 20,6 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH",
+        "Değer": "8,5–9,5"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "7–12 ml / 1 kg kuru çamaşır"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,8 kg PE bidon (katalog)"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001850"
+      }
+    ],
+    "features": [
+      "Sıvı dozaj sistemleriyle kullanılan konsantre sıvı ana yıkama deterjanı. Beyaz ve renkli çamaşırlarda kullanıma uygundur."
+    ]
+  },
+  {
+    "name": "MATİK",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Ağartıcılı ana yıkama toz deterjanı. Çamaşır yıkama süreçlerinde ana yıkama ürünü olarak kullanılır.",
+    "meta": "20 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "MATİK",
+    "variant": "20 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 kg"
+      }
+    ],
+    "features": [
+      "Ağartıcılı ana yıkama toz deterjanı. Çamaşır yıkama süreçlerinde ana yıkama ürünü olarak kullanılır."
+    ]
+  },
+  {
+    "name": "MATİK KLASİK",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Ağartıcısız ana yıkama toz deterjanı. Çamaşır yıkama süreçlerinde ağartıcı içermeyen ana yıkama alternatifi olarak sunulur.",
+    "meta": "20 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "MATİK KLASİK",
+    "variant": "20 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 kg"
+      }
+    ],
+    "features": [
+      "Ağartıcısız ana yıkama toz deterjanı. Çamaşır yıkama süreçlerinde ağartıcı içermeyen ana yıkama alternatifi olarak sunulur."
+    ]
+  },
+  {
+    "name": "SÜPER MATİK",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Ağartıcılı ve TAED katkılı ana yıkama toz deterjanı. Profesyonel çamaşırhane ana yıkama prosesi için geliştirilmiştir.",
+    "meta": "20 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "SÜPER MATİK",
+    "variant": "20 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 kg"
+      }
+    ],
+    "features": [
+      "Ağartıcılı ve TAED katkılı ana yıkama toz deterjanı. Profesyonel çamaşırhane ana yıkama prosesi için geliştirilmiştir."
+    ]
+  },
+  {
+    "name": "SOFT WHITE",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Çamaşır yumuşatıcısı. Yıkama sonrasında tekstillere yumuşaklık ve hoş koku kazandırmak amacıyla kullanılır.",
+    "meta": "20 L · 19,6 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "SOFT WHITE",
+    "variant": "20 L · 19,6 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 19,6 kg"
+      }
+    ],
+    "features": [
+      "Çamaşır yumuşatıcısı. Yıkama sonrasında tekstillere yumuşaklık ve hoş koku kazandırmak amacıyla kullanılır."
+    ],
+    "imageUrl": "https://www.temizlikdeposu.com/images_buyuk/f29/nilco-soft-white-camasir-yumusat_16529_1.jpg"
+  },
+  {
+    "name": "BLEACH",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Klor bazlı çamaşır suyu. Çamaşır ağartma ve leke giderme amacıyla kullanılır.",
+    "meta": "20 L · 21,6 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "BLEACH",
+    "variant": "20 L · 21,6 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 21,6 kg"
+      }
+    ],
+    "features": [
+      "Klor bazlı çamaşır suyu. Çamaşır ağartma ve leke giderme amacıyla kullanılır."
+    ],
+    "imageUrl": "https://www.ixirtemizlik.com/idea/ha/02/myassets/products/058/bleach-20l.jpg?revision=1697143329"
+  },
+  {
+    "name": "BLEACH",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Klor bazlı çamaşır suyu. 5 litrelik ambalaj seçeneği.",
+    "meta": "5 L · 5,4 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "BLEACH",
+    "variant": "5 L · 5,4 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,4 kg"
+      }
+    ],
+    "features": [
+      "Klor bazlı çamaşır suyu. 5 litrelik ambalaj seçeneği."
+    ],
+    "imageUrl": "https://www.ixirtemizlik.com/idea/ha/02/myassets/products/058/bleach-20l.jpg?revision=1697143329"
+  },
+  {
+    "name": "NILY BLEACH ULTRA",
+    "brand": "NILY",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Kıvamlı klorlu çamaşır ağartıcısı. Çamaşır suyu ve ağartma ürünü olarak sunulur.",
+    "meta": "5 L · 5,4 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILY",
+    "productFamily": "NILY BLEACH ULTRA",
+    "variant": "5 L · 5,4 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,4 kg"
+      }
+    ],
+    "features": [
+      "Kıvamlı klorlu çamaşır ağartıcısı. Çamaşır suyu ve ağartma ürünü olarak sunulur."
+    ]
+  },
+  {
+    "name": "HEAVY",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Ağır kir, kan ve yağ çözücü. Profesyonel çamaşır yıkama proseslerinde yoğun kirlerin giderilmesine yardımcı olur.",
+    "meta": "10 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HEAVY",
+    "variant": "10 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "10 kg"
+      }
+    ],
+    "features": [
+      "Ağır kir, kan ve yağ çözücü. Profesyonel çamaşır yıkama proseslerinde yoğun kirlerin giderilmesine yardımcı olur."
+    ]
+  },
+  {
+    "name": "LS 300",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Konsantre klor bazlı ağartma ve hijyen ürünü. Profesyonel tekstil hijyen proseslerinde kullanılır.",
+    "meta": "20 L · 24 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS 300",
+    "variant": "20 L · 24 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 24 kg"
+      }
+    ],
+    "features": [
+      "Konsantre klor bazlı ağartma ve hijyen ürünü. Profesyonel tekstil hijyen proseslerinde kullanılır."
+    ]
+  },
+  {
+    "name": "LS 505",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Yardımcı durulama ürünü. Profesyonel çamaşır yıkama prosesinin durulama aşamasında kullanılır.",
+    "meta": "20 L · 20,5 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS 505",
+    "variant": "20 L · 20,5 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,5 kg"
+      }
+    ],
+    "features": [
+      "Yardımcı durulama ürünü. Profesyonel çamaşır yıkama prosesinin durulama aşamasında kullanılır."
+    ]
+  },
+  {
+    "name": "LS 802",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Alkali yardımcı yıkama ürünü. Yağ, kir ve kan lekelerinin giderilmesine yönelik profesyonel çamaşırhane kimyasalıdır.",
+    "meta": "20 L · 26,6 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS 802",
+    "variant": "20 L · 26,6 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 26,6 kg"
+      }
+    ],
+    "features": [
+      "Alkali yardımcı yıkama ürünü. Yağ, kir ve kan lekelerinin giderilmesine yönelik profesyonel çamaşırhane kimyasalıdır."
+    ],
+    "imageUrl": "https://saruhankimya.com.tr/media/kmolx12o/18.png"
+  },
+  {
+    "name": "SOL",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Yağ ve kir çözücü yardımcı yıkama ürünü. Profesyonel çamaşır yıkama proseslerinde yardımcı kimyasal olarak kullanılır.",
+    "meta": "20 L · 19,8 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "SOL",
+    "variant": "20 L · 19,8 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 19,8 kg"
+      }
+    ],
+    "features": [
+      "Yağ ve kir çözücü yardımcı yıkama ürünü. Profesyonel çamaşır yıkama proseslerinde yardımcı kimyasal olarak kullanılır."
+    ]
+  },
+  {
+    "name": "CLOR",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Klorlu ağartıcı ve leke çıkarıcı. Çamaşırlarda ağartma ve leke giderme amacıyla kullanılır.",
+    "meta": "10 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "CLOR",
+    "variant": "10 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "10 kg"
+      }
+    ],
+    "features": [
+      "Klorlu ağartıcı ve leke çıkarıcı. Çamaşırlarda ağartma ve leke giderme amacıyla kullanılır."
+    ]
+  },
+  {
+    "name": "LS 600",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Oksijen bazlı ağartma ürünü. Profesyonel çamaşır hijyeninde oksijen bazlı ağartma adımında kullanılır.",
+    "meta": "20 L · 21,6 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS 600",
+    "variant": "20 L · 21,6 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 21,6 kg"
+      }
+    ],
+    "features": [
+      "Oksijen bazlı ağartma ürünü. Profesyonel çamaşır hijyeninde oksijen bazlı ağartma adımında kullanılır."
+    ]
+  },
+  {
+    "name": "LS 606",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Perasetik asit (PAA) bazlı hijyenik ağartıcı. Renkli çamaşırlarda düşük sıcaklıklarda da etkili hijyenik ağartma ve leke giderme amacıyla kullanılır.",
+    "meta": "20 L · 22 kg",
+    "code": "32001560",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LS 606",
+    "variant": "20 L · 22 kg",
+    "productCodeStatus": "Katalog kaydı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "pH (%1)",
+        "Değer": "3–4"
+      },
+      {
+        "Özellik": "Dozaj",
+        "Değer": "2 ml / 1 L su"
+      },
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 22 kg PE bidon"
+      },
+      {
+        "Özellik": "Ürün kodu",
+        "Değer": "32001560"
+      }
+    ],
+    "features": [
+      "Perasetik asit (PAA) bazlı hijyenik ağartıcı. Renkli çamaşırlarda düşük sıcaklıklarda da etkili hijyenik ağartma ve leke giderme amacıyla kullanılır."
+    ]
+  },
+  {
+    "name": "OXY",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Oksijenli ağartıcı ve leke çıkarıcı. Profesyonel çamaşırhane proseslerinde oksijen bazlı ağartma için kullanılır.",
+    "meta": "10 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "OXY",
+    "variant": "10 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "10 kg"
+      }
+    ],
+    "features": [
+      "Oksijenli ağartıcı ve leke çıkarıcı. Profesyonel çamaşırhane proseslerinde oksijen bazlı ağartma için kullanılır."
+    ]
+  },
+  {
+    "name": "MEISTER 1",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Pas çözücü. Tekstil üzerindeki pas kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı.",
+    "meta": "800 ml · 848 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "MEISTER 1",
+    "variant": "800 ml · 848 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 848 g"
+      }
+    ],
+    "features": [
+      "Pas çözücü. Tekstil üzerindeki pas kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı."
+    ]
+  },
+  {
+    "name": "MEISTER 2",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Boya ve yağ çözücü. Tekstil üzerindeki boya ve yağ kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı.",
+    "meta": "800 ml · 808 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "MEISTER 2",
+    "variant": "800 ml · 808 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 808 g"
+      }
+    ],
+    "features": [
+      "Boya ve yağ çözücü. Tekstil üzerindeki boya ve yağ kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı."
+    ]
+  },
+  {
+    "name": "MEISTER 3",
+    "brand": "NILCO",
+    "cat": "Tekstil Hijyeni",
+    "desc": "Tanen çözücü. Tekstil üzerindeki tanen kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı.",
+    "meta": "800 ml · 854 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "MEISTER 3",
+    "variant": "800 ml · 854 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "800 ml / 854 g"
+      }
+    ],
+    "features": [
+      "Tanen çözücü. Tekstil üzerindeki tanen kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı."
+    ]
+  },
+  {
+    "name": "GALA KARTUŞ",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Kremli sıvı el sabunu kartuşu. Kartuş tip dispenserlerde el temizliği amacıyla kullanılır.",
+    "meta": "350 ml · 365 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "GALA KARTUŞ",
+    "variant": "350 ml · 365 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "350 ml / 365 g"
+      }
+    ],
+    "features": [
+      "Kremli sıvı el sabunu kartuşu. Kartuş tip dispenserlerde el temizliği amacıyla kullanılır."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/51whfqjc/nilco-gala-kar-700ml-350ml.png"
+  },
+  {
+    "name": "HANDY",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Pembe sedefli sıvı el sabunu. El temizliği için profesyonel kullanım ambalajı.",
+    "meta": "20 L · 20,6 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY",
+    "variant": "20 L · 20,6 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,6 kg"
+      }
+    ],
+    "features": [
+      "Pembe sedefli sıvı el sabunu. El temizliği için profesyonel kullanım ambalajı."
+    ]
+  },
+  {
+    "name": "HANDY",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Pembe sedefli sıvı el sabunu. El temizliği için 5 litrelik ambalaj.",
+    "meta": "5 L · 5,15 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY",
+    "variant": "5 L · 5,15 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,15 kg"
+      }
+    ],
+    "features": [
+      "Pembe sedefli sıvı el sabunu. El temizliği için 5 litrelik ambalaj."
+    ]
+  },
+  {
+    "name": "HANDY WHITE",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Beyaz sedefli sıvı el sabunu. El temizliği için profesyonel kullanım ambalajı.",
+    "meta": "20 L · 20,6 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY WHITE",
+    "variant": "20 L · 20,6 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,6 kg"
+      }
+    ],
+    "features": [
+      "Beyaz sedefli sıvı el sabunu. El temizliği için profesyonel kullanım ambalajı."
+    ],
+    "imageUrl": "https://akalkurumsal.com.tr/image/cache/catalog/data-new/nilco-deterjan/32000113-650x650h.jpg"
+  },
+  {
+    "name": "HANDY WHITE",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Beyaz sedefli sıvı el sabunu. El temizliği için 5 litrelik ambalaj.",
+    "meta": "5 L · 5,15 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY WHITE",
+    "variant": "5 L · 5,15 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5,15 kg"
+      }
+    ],
+    "features": [
+      "Beyaz sedefli sıvı el sabunu. El temizliği için 5 litrelik ambalaj."
+    ]
+  },
+  {
+    "name": "HANDFORTE PLUS 725",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Hijyenik sıvı sabun. Profesyonel el temizliği uygulamaları için sunulur.",
+    "meta": "20 L · 20 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDFORTE PLUS 725",
+    "variant": "20 L · 20 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20 kg"
+      }
+    ],
+    "features": [
+      "Hijyenik sıvı sabun. Profesyonel el temizliği uygulamaları için sunulur."
+    ]
+  },
+  {
+    "name": "HANDY FOAM KARTUŞ",
+    "brand": "NILY",
+    "cat": "Kişisel Hijyen",
+    "desc": "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır.",
+    "meta": "0,9 L · 0,914 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILY",
+    "productFamily": "HANDY FOAM KARTUŞ",
+    "variant": "0,9 L · 0,914 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "0,9 L / 0,914 kg"
+      }
+    ],
+    "features": [
+      "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/d0vgmvym/nilco-handy-foam-20-l-5l-700ml.png"
+  },
+  {
+    "name": "HANDY FOAM",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Köpük sabun. Köpük sabun dispenserleriyle kullanıma yönelik profesyonel ambalaj.",
+    "meta": "20 L · 20 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY FOAM",
+    "variant": "20 L · 20 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20 kg"
+      }
+    ],
+    "features": [
+      "Köpük sabun. Köpük sabun dispenserleriyle kullanıma yönelik profesyonel ambalaj."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/d0vgmvym/nilco-handy-foam-20-l-5l-700ml.png"
+  },
+  {
+    "name": "HANDY FOAM",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Köpük sabun. Köpük sabun dispenserleriyle kullanıma yönelik 5 litrelik ambalaj.",
+    "meta": "5 L · 5 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY FOAM",
+    "variant": "5 L · 5 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L / 5 kg"
+      }
+    ],
+    "features": [
+      "Köpük sabun. Köpük sabun dispenserleriyle kullanıma yönelik 5 litrelik ambalaj."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/d0vgmvym/nilco-handy-foam-20-l-5l-700ml.png"
+  },
+  {
+    "name": "HANDY FOAM KARTUŞ",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır.",
+    "meta": "700 ml · 700 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "HANDY FOAM KARTUŞ",
+    "variant": "700 ml · 700 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "700 ml / 700 g"
+      }
+    ],
+    "features": [
+      "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/d0vgmvym/nilco-handy-foam-20-l-5l-700ml.png"
+  },
+  {
+    "name": "IVI",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Beyaz opak, özel parfümlü saç ve vücut şampuanı. Profesyonel duş ve kişisel hijyen alanlarında kullanılır.",
+    "meta": "20 L · 20,7 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "IVI",
+    "variant": "20 L · 20,7 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,7 kg"
+      }
+    ],
+    "features": [
+      "Beyaz opak, özel parfümlü saç ve vücut şampuanı. Profesyonel duş ve kişisel hijyen alanlarında kullanılır."
+    ]
+  },
+  {
+    "name": "IVI KARTUŞ",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Beyaz opak, özel parfümlü saç ve vücut şampuanı kartuşu.",
+    "meta": "350 ml · 362 g",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "IVI KARTUŞ",
+    "variant": "350 ml · 362 g",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "350 ml / 362 g"
+      }
+    ],
+    "features": [
+      "Beyaz opak, özel parfümlü saç ve vücut şampuanı kartuşu."
+    ]
+  },
+  {
+    "name": "LUNA",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Özel parfümlü saç şampuanı. Profesyonel kişisel hijyen ve duş alanları için sunulur.",
+    "meta": "20 L · 20,7 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "LUNA",
+    "variant": "20 L · 20,7 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,7 kg"
+      }
+    ],
+    "features": [
+      "Özel parfümlü saç şampuanı. Profesyonel kişisel hijyen ve duş alanları için sunulur."
+    ]
+  },
+  {
+    "name": "RELAX",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Özel parfümlü vücut jeli. Profesyonel duş ve kişisel hijyen alanlarında kullanılır.",
+    "meta": "20 L · 20,7 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "RELAX",
+    "variant": "20 L · 20,7 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Görsel bekleniyor",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 20,7 kg"
+      }
+    ],
+    "features": [
+      "Özel parfümlü vücut jeli. Profesyonel duş ve kişisel hijyen alanlarında kullanılır."
+    ]
+  },
+  {
+    "name": "SANISEPT S711",
+    "brand": "NILCO",
+    "cat": "Kişisel Hijyen",
+    "desc": "Alkol bazlı el ve cilt dezenfektanı. Biyosidal ürün olarak listelenmiştir; ürünün etiketi ve ruhsat bilgileri esas alınmalıdır.",
+    "meta": "5 L · 5 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "SANISEPT S711",
+    "variant": "5 L · 5 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "5 L"
+      }
+    ],
+    "features": [
+      "Alkol bazlı el ve cilt dezenfektanı. Biyosidal ürün olarak listelenmiştir; ürünün etiketi ve ruhsat bilgileri esas alınmalıdır."
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-sanisept-h711-5l-435kg4-kisisel-temizlik-ve-hijyen-nilco-187-24-B.jpg"
+  },
+  {
+    "name": "ACIP 501",
+    "brand": "NILCO",
+    "cat": "Gıda Hijyeni",
+    "desc": "Asidik CIP temizlik ürünü. Yerinde temizlik (CIP) sistemlerinde kullanılmak üzere sunulur.",
+    "meta": "20 L · 26 kg",
+    "code": "",
+    "recordType": "Ürün",
+    "manufacturer": "NILCO",
+    "productFamily": "ACIP 501",
+    "variant": "20 L · 26 kg",
+    "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
+    "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
+    "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
+    "photoStatus": "Üretici / ürün görseli",
+    "specs": [
+      {
+        "Özellik": "Ambalaj",
+        "Değer": "20 L / 26 kg PE bidon"
+      }
+    ],
+    "features": [
+      "Asidik CIP temizlik ürünü. Yerinde temizlik (CIP) sistemlerinde kullanılmak üzere sunulur."
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/nbuhu4ek/nilco-acip-501-20-l.png"
   }
 ]
