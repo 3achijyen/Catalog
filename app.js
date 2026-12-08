@@ -7,7 +7,7 @@ const CONFIG = {
   address: 'Gürselpaşa Mah. A. Yaşar Bayboğan Cd. Akgül 15 Sitesi E Blok, 01200 Seyhan / Adana',
   site: '3achijyen.github.io/Catalog',
   api: (window.API_URL || '').replace(/\/$/, ''), // assets/config.js — doldurulunca talepler yönetici paneline düşer
-  dataVersion: '44'
+  dataVersion: '45'
 };
 
 const GROUPS = {
