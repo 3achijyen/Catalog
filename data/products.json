@@ -3779,7 +3779,7 @@
     "productCodeStatus": "Katalog kaydı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "pH",
@@ -3800,7 +3800,8 @@
     ],
     "features": [
       "Çok amaçlı genel yüzey temizleyici. Yer, duvar ve genel ekipman temizliğinde kullanılır; yüzeyi çizmeden temizler, kolay durulanır ve hoş koku bırakır."
-    ]
+    ],
+    "imageUrl": "https://www.ixirtemizlik.com/idea/ha/02/myassets/products/038/cleaner20.png?revision=1697143329"
   },
   {
     "name": "CORVET",
@@ -4342,7 +4343,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4351,7 +4352,8 @@
     ],
     "features": [
       "Ağartıcısız ana yıkama toz deterjanı. Çamaşır yıkama süreçlerinde ağartıcı içermeyen ana yıkama alternatifi olarak sunulur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/tjzmh41e/matik-klasik-5.png"
   },
   {
     "name": "SÜPER MATİK",
@@ -4367,7 +4369,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4376,7 +4378,8 @@
     ],
     "features": [
       "Ağartıcılı ve TAED katkılı ana yıkama toz deterjanı. Profesyonel çamaşırhane ana yıkama prosesi için geliştirilmiştir."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/5knjuuxv/nilco-su-per-matik-20kg.png"
   },
   {
     "name": "SOFT WHITE",
@@ -4470,7 +4473,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4479,7 +4482,8 @@
     ],
     "features": [
       "Kıvamlı klorlu çamaşır ağartıcısı. Çamaşır suyu ve ağartma ürünü olarak sunulur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/xyeb25cr/nily_bleach_ultra_5l.png"
   },
   {
     "name": "HEAVY",
@@ -4495,7 +4499,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4504,7 +4508,8 @@
     ],
     "features": [
       "Ağır kir, kan ve yağ çözücü. Profesyonel çamaşır yıkama proseslerinde yoğun kirlerin giderilmesine yardımcı olur."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/crzfsui5/6.png"
   },
   {
     "name": "LS 300",
@@ -4623,7 +4628,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4632,7 +4637,8 @@
     ],
     "features": [
       "Klorlu ağartıcı ve leke çıkarıcı. Çamaşırlarda ağartma ve leke giderme amacıyla kullanılır."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-clor-10kg-tekstil-temizlik-ve-hijyen-nilco-126-28-B.jpg"
   },
   {
     "name": "LS 600",
@@ -4648,7 +4654,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4657,7 +4663,8 @@
     ],
     "features": [
       "Oksijen bazlı ağartma ürünü. Profesyonel çamaşır hijyeninde oksijen bazlı ağartma adımında kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/shmb2zkl/nilco-ls-600-20lt.png"
   },
   {
     "name": "LS 606",
@@ -4710,7 +4717,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4719,7 +4726,8 @@
     ],
     "features": [
       "Oksijenli ağartıcı ve leke çıkarıcı. Profesyonel çamaşırhane proseslerinde oksijen bazlı ağartma için kullanılır."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/cdmbux4p/nilco-oxy-10kg.png"
   },
   {
     "name": "MEISTER 1",
@@ -4735,7 +4743,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4744,7 +4752,8 @@
     ],
     "features": [
       "Pas çözücü. Tekstil üzerindeki pas kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı."
-    ]
+    ],
+    "imageUrl": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251222/16/639f94f1-5338-367a-ac26-5fba548bea3d/1_org_zoom.jpg"
   },
   {
     "name": "MEISTER 2",
@@ -4786,7 +4795,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4795,7 +4804,8 @@
     ],
     "features": [
       "Tanen çözücü. Tekstil üzerindeki tanen kaynaklı lekelerin giderilmesine yönelik özel leke çıkarıcı."
-    ]
+    ],
+    "imageUrl": "https://www.saruhankimya.com.tr/media/mptiyqdx/29.png"
   },
   {
     "name": "GALA KARTUŞ",
@@ -4941,7 +4951,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4950,7 +4960,8 @@
     ],
     "features": [
       "Hijyenik sıvı sabun. Profesyonel el temizliği uygulamaları için sunulur."
-    ]
+    ],
+    "imageUrl": "https://akalkurumsal.com.tr/image/cache/catalog/data-new/nilco-deterjan/32000203-500x500.jpg"
   },
   {
     "name": "HANDY FOAM KARTUŞ",
@@ -4966,7 +4977,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "0,9 L kartuş görseli bekleniyor",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4975,7 +4986,8 @@
     ],
     "features": [
       "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-handy-foam-700ml-700g12-kisisel-temizlik-ve-hijyen-nilco-193-23-B.jpg"
   },
   {
     "name": "HANDY FOAM",
@@ -5043,7 +5055,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Üretici / ürün görseli",
+    "photoStatus": "Ürün ambalajıyla eşleşen üretici / yetkili satıcı görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5053,7 +5065,7 @@
     "features": [
       "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır."
     ],
-    "imageUrl": "https://www.saruhankimya.com.tr/media/d0vgmvym/nilco-handy-foam-20-l-5l-700ml.png"
+    "imageUrl": "https://nilco.com.tr/nilco-handy-foam-700ml-700g12-kisisel-temizlik-ve-hijyen-nilco-193-23-B.jpg"
   },
   {
     "name": "IVI",
