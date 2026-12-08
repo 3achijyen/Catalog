@@ -3880,7 +3880,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Görsel bekleniyor",
+    "photoStatus": "Üretici ürün görseli",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -3889,7 +3889,8 @@
     ],
     "features": [
       "Mineralli ovma maddesi. Uygun sert yüzeylerde ovma yoluyla temizlik amacıyla kullanılır."
-    ]
+    ],
+    "imageUrl": "https://nilco.com.tr/nilco-krem-amonyakli-800ml-1200g6-genel-alan-temizlik-ve-hijyen-nilco-168-26-B.jpg"
   },
   {
     "name": "GREEN MIX 10",
@@ -4956,7 +4957,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Üretici / ürün görseli",
+    "photoStatus": "0,9 L kartuş görseli bekleniyor",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -4965,8 +4966,7 @@
     ],
     "features": [
       "Köpük sabun kartuşu. Uyumlu köpük sabun dispenserlerinde kullanılır."
-    ],
-    "imageUrl": "https://www.saruhankimya.com.tr/media/d0vgmvym/nilco-handy-foam-20-l-5l-700ml.png"
+    ]
   },
   {
     "name": "HANDY FOAM",
@@ -5162,7 +5162,7 @@
     "productCodeStatus": "Ürün kodu ayrıca doğrulanmalı",
     "sourcePage": "NILCO ürün kataloğu / üretici ürün sayfası",
     "sourceFile": "Nilco profesyonel temizlik kimyasalları ürün kataloğu",
-    "photoStatus": "Üretici / ürün görseli",
+    "photoStatus": "Doğru S711 ambalaj görseli bekleniyor",
     "specs": [
       {
         "Özellik": "Ambalaj",
@@ -5171,8 +5171,7 @@
     ],
     "features": [
       "Alkol bazlı el ve cilt dezenfektanı. Biyosidal ürün olarak listelenmiştir; ürünün etiketi ve ruhsat bilgileri esas alınmalıdır."
-    ],
-    "imageUrl": "https://nilco.com.tr/nilco-sanisept-h711-5l-435kg4-kisisel-temizlik-ve-hijyen-nilco-187-24-B.jpg"
+    ]
   },
   {
     "name": "ACIP 501",
