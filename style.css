@@ -28,6 +28,7 @@ em{font-style:normal;color:var(--orange)}
 .logo span{font-size:9px;line-height:1.35;font-weight:700;letter-spacing:.06em;color:#cfd6dc;border-left:2px solid var(--orange);padding-left:9px}
 .nav nav{display:flex;gap:20px;flex:1;min-width:0}
 .nav nav a{font-size:14px;color:#d5dbe0;white-space:nowrap;transition:color .2s}.nav nav a:hover{color:#fff}
+.nav nav a.admin-entry{color:var(--orange);font-weight:700}.nav nav a.admin-entry:hover{color:#ffad5c}
 .nav-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
 .icon-btn{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;color:#fff}.icon-btn:hover{background:#ffffff14}
 .quote-btn{display:flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:14px;padding:9px 14px;border-radius:6px}
